@@ -1,0 +1,7 @@
+{
+  "solver": "Lingeling",
+  "n_vars": 100,
+  "n_instances": 250,
+  "alpha": 4.26,
+  "data": []
+}

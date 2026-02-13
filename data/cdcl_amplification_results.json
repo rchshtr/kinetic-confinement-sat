@@ -1,0 +1,64 @@
+{
+  "measured_cliffs": {
+    "MiniSat22": {
+      "100": 204.3,
+      "200": 14346.393034825873,
+      "300": 1472664.3300970874
+    },
+    "Glucose3": {
+      "100": 239.2,
+      "200": 11731.722772277228,
+      "300": 302663.4776119403
+    },
+    "CaDiCaL153": {
+      "100": 554.3,
+      "200": 19756.455445544554,
+      "300": 833500.8431372548
+    }
+  },
+  "solver_characteristics": {
+    "MiniSat22": {
+      "name": "MiniSat22",
+      "description": "Reference CDCL (2009 competition version)",
+      "learning_aggressiveness": 1.0,
+      "features": [
+        "VSIDS",
+        "Basic learning",
+        "Geometric restarts"
+      ]
+    },
+    "Glucose3": {
+      "name": "Glucose3",
+      "description": "LBD-based clause management",
+      "learning_aggressiveness": 2.5,
+      "features": [
+        "VSIDS",
+        "LBD deletion",
+        "Glucose restarts",
+        "Blocking literals"
+      ]
+    },
+    "CaDiCaL153": {
+      "name": "CaDiCaL153",
+      "description": "Modern state-of-the-art (2017-2019)",
+      "learning_aggressiveness": 4.0,
+      "features": [
+        "VMTF",
+        "Aggressive deletion",
+        "Chrono backtracking",
+        "Inprocessing"
+      ]
+    }
+  },
+  "problem_sizes": [
+    100,
+    200,
+    300
+  ],
+  "aggressiveness_order": [
+    "MiniSat22",
+    "Glucose3",
+    "CaDiCaL153"
+  ],
+  "all_monotonic": false
+}

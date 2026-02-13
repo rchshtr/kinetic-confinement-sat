@@ -1,0 +1,5095 @@
+{
+  "n=100": [
+    {
+      "instance_seed": 1,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 688,
+          "conflicts": 529,
+          "propagations": 11779,
+          "time": 0.0028650760650634766,
+          "fixpoint_depth": 0.22
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 688,
+          "conflicts": 529,
+          "propagations": 11779,
+          "time": 0.0032062530517578125,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 337,
+          "conflicts": 306,
+          "propagations": 6628,
+          "time": 0.002699136734008789,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0013179779052734375,
+          "solve_time": 0.0012726783752441406,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4242,
+          "conflicts": 4015,
+          "propagations": 87212,
+          "time": 0.021818161010742188,
+          "polarity_attempts": 11,
+          "variable_resets": 0,
+          "mab_time": 0.002065896987915039,
+          "solve_time": 0.019579410552978516,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 5333,
+          "conflicts": 5079,
+          "propagations": 107346,
+          "time": 0.03189516067504883,
+          "polarity_attempts": 51,
+          "variable_resets": 0,
+          "mab_time": 0.004286050796508789,
+          "solve_time": 0.027384281158447266,
+          "mab_decisions": 8,
+          "determined_after_mab": 12,
+          "fixpoint_depth": 0.25
+        }
+      }
+    },
+    {
+      "instance_seed": 3,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 174,
+          "conflicts": 148,
+          "propagations": 3276,
+          "time": 0.0007381439208984375,
+          "fixpoint_depth": 0.35
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 174,
+          "conflicts": 148,
+          "propagations": 3276,
+          "time": 0.0006918907165527344,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 888,
+          "conflicts": 787,
+          "propagations": 16927,
+          "time": 0.006058931350708008,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.002222776412963867,
+          "solve_time": 0.0037178993225097656,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.34
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 597,
+          "conflicts": 554,
+          "propagations": 11573,
+          "time": 0.004857778549194336,
+          "polarity_attempts": 5,
+          "variable_resets": 0,
+          "mab_time": 0.0020949840545654297,
+          "solve_time": 0.002650022506713867,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 341,
+          "conflicts": 316,
+          "propagations": 7281,
+          "time": 0.006304025650024414,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.0033369064331054688,
+          "solve_time": 0.0028374195098876953,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.3
+        }
+      }
+    },
+    {
+      "instance_seed": 4,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 34,
+          "conflicts": 6,
+          "propagations": 250,
+          "time": 0.00020384788513183594,
+          "fixpoint_depth": 0.25
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 34,
+          "conflicts": 6,
+          "propagations": 250,
+          "time": 0.000186920166015625,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 285,
+          "conflicts": 249,
+          "propagations": 5667,
+          "time": 0.002501964569091797,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012798309326171875,
+          "solve_time": 0.0011188983917236328,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 195,
+          "conflicts": 161,
+          "propagations": 3503,
+          "time": 0.0031850337982177734,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0020940303802490234,
+          "solve_time": 0.0009899139404296875,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 143,
+          "conflicts": 125,
+          "propagations": 3060,
+          "time": 0.004101991653442383,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.003313779830932617,
+          "solve_time": 0.0006780624389648438,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.29
+        }
+      }
+    },
+    {
+      "instance_seed": 5,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 290,
+          "conflicts": 246,
+          "propagations": 5568,
+          "time": 0.001107931137084961,
+          "fixpoint_depth": 0.36
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 290,
+          "conflicts": 246,
+          "propagations": 5568,
+          "time": 0.001638174057006836,
+          "fixpoint_depth": 0.36
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 119,
+          "conflicts": 99,
+          "propagations": 2227,
+          "time": 0.0019121170043945312,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0013036727905273438,
+          "solve_time": 0.0005030632019042969,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.34
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 126,
+          "conflicts": 104,
+          "propagations": 2205,
+          "time": 0.0029108524322509766,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0023040771484375,
+          "solve_time": 0.0005078315734863281,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 93,
+          "conflicts": 75,
+          "propagations": 1860,
+          "time": 0.004005908966064453,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0034439563751220703,
+          "solve_time": 0.0004589557647705078,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.37
+        }
+      }
+    },
+    {
+      "instance_seed": 6,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 191,
+          "conflicts": 166,
+          "propagations": 3530,
+          "time": 0.0007228851318359375,
+          "fixpoint_depth": 0.34
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 191,
+          "conflicts": 166,
+          "propagations": 3530,
+          "time": 0.0007059574127197266,
+          "fixpoint_depth": 0.34
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 160,
+          "conflicts": 131,
+          "propagations": 2753,
+          "time": 0.002691984176635742,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.001294851303100586,
+          "solve_time": 0.0012938976287841797,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 187,
+          "conflicts": 164,
+          "propagations": 3734,
+          "time": 0.004063129425048828,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0030019283294677734,
+          "solve_time": 0.0009524822235107422,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.38
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1077,
+          "conflicts": 1011,
+          "propagations": 22430,
+          "time": 0.013531923294067383,
+          "polarity_attempts": 16,
+          "variable_resets": 0,
+          "mab_time": 0.003599882125854492,
+          "solve_time": 0.009734153747558594,
+          "mab_decisions": 8,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.24
+        }
+      }
+    },
+    {
+      "instance_seed": 8,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 430,
+          "conflicts": 390,
+          "propagations": 8511,
+          "time": 0.0027399063110351562,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 430,
+          "conflicts": 390,
+          "propagations": 8511,
+          "time": 0.0030269622802734375,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 139,
+          "conflicts": 122,
+          "propagations": 2624,
+          "time": 0.0023069381713867188,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0015380382537841797,
+          "solve_time": 0.0006551742553710938,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.2
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 136,
+          "conflicts": 121,
+          "propagations": 2615,
+          "time": 0.005372285842895508,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.004462003707885742,
+          "solve_time": 0.0006110668182373047,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 255,
+          "conflicts": 237,
+          "propagations": 4787,
+          "time": 0.0054569244384765625,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0034818649291992188,
+          "solve_time": 0.0018351078033447266,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 11,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 1002,
+          "conflicts": 912,
+          "propagations": 20675,
+          "time": 0.008778810501098633,
+          "fixpoint_depth": 0.23
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 1002,
+          "conflicts": 912,
+          "propagations": 20675,
+          "time": 0.007096767425537109,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 3130,
+          "conflicts": 2845,
+          "propagations": 66429,
+          "time": 0.017947912216186523,
+          "polarity_attempts": 8,
+          "variable_resets": 0,
+          "mab_time": 0.0016791820526123047,
+          "solve_time": 0.015959501266479492,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 3194,
+          "conflicts": 2926,
+          "propagations": 66416,
+          "time": 0.017414093017578125,
+          "polarity_attempts": 16,
+          "variable_resets": 0,
+          "mab_time": 0.002094268798828125,
+          "solve_time": 0.015151262283325195,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 9361,
+          "conflicts": 8869,
+          "propagations": 198359,
+          "time": 0.08207893371582031,
+          "polarity_attempts": 129,
+          "variable_resets": 3,
+          "mab_time": 0.01587390899658203,
+          "solve_time": 0.06535649299621582,
+          "mab_decisions": 8,
+          "determined_after_mab": 9
+        }
+      }
+    },
+    {
+      "instance_seed": 12,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 535,
+          "conflicts": 487,
+          "propagations": 10978,
+          "time": 0.0024602413177490234,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 535,
+          "conflicts": 487,
+          "propagations": 10978,
+          "time": 0.003887653350830078,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 533,
+          "conflicts": 376,
+          "propagations": 8136,
+          "time": 0.009684085845947266,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0021300315856933594,
+          "solve_time": 0.007418155670166016,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1504,
+          "conflicts": 1389,
+          "propagations": 29388,
+          "time": 0.01918196678161621,
+          "polarity_attempts": 11,
+          "variable_resets": 0,
+          "mab_time": 0.004731893539428711,
+          "solve_time": 0.014009237289428711,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1667,
+          "conflicts": 1565,
+          "propagations": 32595,
+          "time": 0.11825323104858398,
+          "polarity_attempts": 23,
+          "variable_resets": 0,
+          "mab_time": 0.030719995498657227,
+          "solve_time": 0.08667945861816406,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.32
+        }
+      }
+    },
+    {
+      "instance_seed": 13,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 417,
+          "conflicts": 378,
+          "propagations": 8583,
+          "time": 0.022404909133911133,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 417,
+          "conflicts": 378,
+          "propagations": 8583,
+          "time": 0.005912065505981445,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 531,
+          "conflicts": 482,
+          "propagations": 11068,
+          "time": 0.010419845581054688,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.004626035690307617,
+          "solve_time": 0.005662202835083008,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1892,
+          "conflicts": 1761,
+          "propagations": 38229,
+          "time": 0.030142784118652344,
+          "polarity_attempts": 13,
+          "variable_resets": 0,
+          "mab_time": 0.009337186813354492,
+          "solve_time": 0.020380735397338867,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.19
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 6067,
+          "conflicts": 5692,
+          "propagations": 119703,
+          "time": 0.08910703659057617,
+          "polarity_attempts": 89,
+          "variable_resets": 1,
+          "mab_time": 0.012996673583984375,
+          "solve_time": 0.07513999938964844,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.19
+        }
+      }
+    },
+    {
+      "instance_seed": 15,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 302,
+          "conflicts": 269,
+          "propagations": 5998,
+          "time": 0.0010919570922851562,
+          "fixpoint_depth": 0.25
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 302,
+          "conflicts": 269,
+          "propagations": 5998,
+          "time": 0.0010371208190917969,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1652,
+          "conflicts": 1562,
+          "propagations": 33461,
+          "time": 0.011775016784667969,
+          "polarity_attempts": 5,
+          "variable_resets": 0,
+          "mab_time": 0.0013959407806396484,
+          "solve_time": 0.010222673416137695,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 931,
+          "conflicts": 878,
+          "propagations": 18644,
+          "time": 0.007380008697509766,
+          "polarity_attempts": 5,
+          "variable_resets": 0,
+          "mab_time": 0.0025289058685302734,
+          "solve_time": 0.004725933074951172,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 4225,
+          "conflicts": 4004,
+          "propagations": 85339,
+          "time": 0.03226804733276367,
+          "polarity_attempts": 44,
+          "variable_resets": 0,
+          "mab_time": 0.005378007888793945,
+          "solve_time": 0.026470422744750977,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.25
+        }
+      }
+    },
+    {
+      "instance_seed": 17,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 143,
+          "conflicts": 113,
+          "propagations": 2467,
+          "time": 0.0005602836608886719,
+          "fixpoint_depth": 0.27
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 143,
+          "conflicts": 113,
+          "propagations": 2467,
+          "time": 0.0006542205810546875,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 73,
+          "conflicts": 53,
+          "propagations": 1312,
+          "time": 0.001859903335571289,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.001373291015625,
+          "solve_time": 0.0003781318664550781,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 164,
+          "conflicts": 153,
+          "propagations": 3738,
+          "time": 0.003400087356567383,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0022363662719726562,
+          "solve_time": 0.001055002212524414,
+          "mab_decisions": 5,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.19
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1575,
+          "conflicts": 1449,
+          "propagations": 32786,
+          "time": 0.013042926788330078,
+          "polarity_attempts": 13,
+          "variable_resets": 0,
+          "mab_time": 0.003998994827270508,
+          "solve_time": 0.008880615234375,
+          "mab_decisions": 8,
+          "determined_after_mab": 13,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 18,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 583,
+          "conflicts": 532,
+          "propagations": 12221,
+          "time": 0.0022420883178710938,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 583,
+          "conflicts": 532,
+          "propagations": 12221,
+          "time": 0.0022058486938476562,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 254,
+          "conflicts": 230,
+          "propagations": 5150,
+          "time": 0.003767728805541992,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0018079280853271484,
+          "solve_time": 0.0018529891967773438,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1682,
+          "conflicts": 1602,
+          "propagations": 33800,
+          "time": 0.012810945510864258,
+          "polarity_attempts": 11,
+          "variable_resets": 0,
+          "mab_time": 0.004189968109130859,
+          "solve_time": 0.008240699768066406,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 6732,
+          "conflicts": 6413,
+          "propagations": 138091,
+          "time": 0.06797599792480469,
+          "polarity_attempts": 98,
+          "variable_resets": 1,
+          "mab_time": 0.00824594497680664,
+          "solve_time": 0.05884718894958496,
+          "mab_decisions": 8,
+          "determined_after_mab": 12,
+          "fixpoint_depth": 0.26
+        }
+      }
+    },
+    {
+      "instance_seed": 19,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 1096,
+          "conflicts": 969,
+          "propagations": 22004,
+          "time": 0.005640983581542969,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 1096,
+          "conflicts": 969,
+          "propagations": 22004,
+          "time": 0.005609989166259766,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2053,
+          "conflicts": 1873,
+          "propagations": 42706,
+          "time": 0.014122962951660156,
+          "polarity_attempts": 5,
+          "variable_resets": 0,
+          "mab_time": 0.0030951499938964844,
+          "solve_time": 0.010877132415771484,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 422,
+          "conflicts": 347,
+          "propagations": 8030,
+          "time": 0.0038900375366210938,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.002110004425048828,
+          "solve_time": 0.0016639232635498047,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 222,
+          "conflicts": 197,
+          "propagations": 4555,
+          "time": 0.006453990936279297,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0048749446868896484,
+          "solve_time": 0.0014688968658447266,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.35
+        }
+      }
+    },
+    {
+      "instance_seed": 20,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 607,
+          "conflicts": 558,
+          "propagations": 12535,
+          "time": 0.002923727035522461,
+          "fixpoint_depth": 0.2
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 607,
+          "conflicts": 558,
+          "propagations": 12535,
+          "time": 0.0024979114532470703,
+          "fixpoint_depth": 0.2
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2665,
+          "conflicts": 2513,
+          "propagations": 53655,
+          "time": 0.017492294311523438,
+          "polarity_attempts": 8,
+          "variable_resets": 0,
+          "mab_time": 0.0057811737060546875,
+          "solve_time": 0.011554241180419922,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.19
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4189,
+          "conflicts": 3959,
+          "propagations": 84288,
+          "time": 0.020811080932617188,
+          "polarity_attempts": 18,
+          "variable_resets": 0,
+          "mab_time": 0.0021140575408935547,
+          "solve_time": 0.01853179931640625,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.2
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1024,
+          "conflicts": 959,
+          "propagations": 19912,
+          "time": 0.009450912475585938,
+          "polarity_attempts": 16,
+          "variable_resets": 0,
+          "mab_time": 0.0035409927368164062,
+          "solve_time": 0.005766630172729492,
+          "mab_decisions": 8,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.2
+        }
+      }
+    },
+    {
+      "instance_seed": 22,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 103,
+          "conflicts": 82,
+          "propagations": 2003,
+          "time": 0.00048613548278808594,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 103,
+          "conflicts": 82,
+          "propagations": 2003,
+          "time": 0.0004432201385498047,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 96,
+          "conflicts": 74,
+          "propagations": 1903,
+          "time": 0.0018310546875,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012798309326171875,
+          "solve_time": 0.00044918060302734375,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.36
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 45,
+          "conflicts": 31,
+          "propagations": 814,
+          "time": 0.003782987594604492,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.003370046615600586,
+          "solve_time": 0.0003108978271484375,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.38
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 110,
+          "conflicts": 95,
+          "propagations": 2354,
+          "time": 0.004439830780029297,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.003451824188232422,
+          "solve_time": 0.0008769035339355469,
+          "mab_decisions": 8,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.35
+        }
+      }
+    },
+    {
+      "instance_seed": 23,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 316,
+          "conflicts": 200,
+          "propagations": 5199,
+          "time": 0.000904083251953125,
+          "fixpoint_depth": 0.32
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 316,
+          "conflicts": 200,
+          "propagations": 5199,
+          "time": 0.0008580684661865234,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 263,
+          "conflicts": 229,
+          "propagations": 5029,
+          "time": 0.0023660659790039062,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012831687927246094,
+          "solve_time": 0.0009799003601074219,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 109,
+          "conflicts": 81,
+          "propagations": 1827,
+          "time": 0.0027360916137695312,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0021839141845703125,
+          "solve_time": 0.00045108795166015625,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.21
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 139,
+          "conflicts": 113,
+          "propagations": 2510,
+          "time": 0.007593870162963867,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.006876945495605469,
+          "solve_time": 0.0006129741668701172,
+          "mab_decisions": 8,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.31
+        }
+      }
+    },
+    {
+      "instance_seed": 25,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 458,
+          "conflicts": 411,
+          "propagations": 9896,
+          "time": 0.0017838478088378906,
+          "fixpoint_depth": 0.2
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 458,
+          "conflicts": 411,
+          "propagations": 9896,
+          "time": 0.0017199516296386719,
+          "fixpoint_depth": 0.2
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 887,
+          "conflicts": 823,
+          "propagations": 19643,
+          "time": 0.008075952529907227,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0012850761413574219,
+          "solve_time": 0.0066301822662353516,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4636,
+          "conflicts": 4359,
+          "propagations": 99214,
+          "time": 0.02267313003540039,
+          "polarity_attempts": 12,
+          "variable_resets": 0,
+          "mab_time": 0.0020880699157714844,
+          "solve_time": 0.02043318748474121,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.21
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 4357,
+          "conflicts": 4068,
+          "propagations": 88077,
+          "time": 0.02679300308227539,
+          "polarity_attempts": 26,
+          "variable_resets": 0,
+          "mab_time": 0.003919124603271484,
+          "solve_time": 0.02253866195678711,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.22
+        }
+      }
+    },
+    {
+      "instance_seed": 26,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 193,
+          "conflicts": 163,
+          "propagations": 3788,
+          "time": 0.0007741451263427734,
+          "fixpoint_depth": 0.28
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 193,
+          "conflicts": 163,
+          "propagations": 3788,
+          "time": 0.0007340908050537109,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 58,
+          "conflicts": 41,
+          "propagations": 1055,
+          "time": 0.0017101764678955078,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012891292572021484,
+          "solve_time": 0.00031495094299316406,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1348,
+          "conflicts": 1263,
+          "propagations": 28421,
+          "time": 0.011174201965332031,
+          "polarity_attempts": 10,
+          "variable_resets": 0,
+          "mab_time": 0.00228118896484375,
+          "solve_time": 0.008733510971069336,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1448,
+          "conflicts": 1367,
+          "propagations": 29909,
+          "time": 0.014164209365844727,
+          "polarity_attempts": 25,
+          "variable_resets": 0,
+          "mab_time": 0.0034339427947998047,
+          "solve_time": 0.010505914688110352,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.27
+        }
+      }
+    },
+    {
+      "instance_seed": 30,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 340,
+          "conflicts": 287,
+          "propagations": 6134,
+          "time": 0.0011358261108398438,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 340,
+          "conflicts": 287,
+          "propagations": 6134,
+          "time": 0.0010602474212646484,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 97,
+          "conflicts": 72,
+          "propagations": 1705,
+          "time": 0.0019872188568115234,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.001291036605834961,
+          "solve_time": 0.0005910396575927734,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 854,
+          "conflicts": 809,
+          "propagations": 17912,
+          "time": 0.0062448978424072266,
+          "polarity_attempts": 7,
+          "variable_resets": 0,
+          "mab_time": 0.002063751220703125,
+          "solve_time": 0.004060506820678711,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 954,
+          "conflicts": 837,
+          "propagations": 18151,
+          "time": 0.00996708869934082,
+          "polarity_attempts": 8,
+          "variable_resets": 0,
+          "mab_time": 0.005446910858154297,
+          "solve_time": 0.0043981075286865234,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 31,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 555,
+          "conflicts": 485,
+          "propagations": 11607,
+          "time": 0.002180814743041992,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 555,
+          "conflicts": 485,
+          "propagations": 11607,
+          "time": 0.002130270004272461,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 246,
+          "conflicts": 229,
+          "propagations": 5578,
+          "time": 0.0034732818603515625,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0016460418701171875,
+          "solve_time": 0.0017139911651611328,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 3378,
+          "conflicts": 3045,
+          "propagations": 70066,
+          "time": 0.020256996154785156,
+          "polarity_attempts": 12,
+          "variable_resets": 0,
+          "mab_time": 0.0028772354125976562,
+          "solve_time": 0.01722097396850586,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1451,
+          "conflicts": 1352,
+          "propagations": 31204,
+          "time": 0.015360116958618164,
+          "polarity_attempts": 23,
+          "variable_resets": 0,
+          "mab_time": 0.00421595573425293,
+          "solve_time": 0.010900735855102539,
+          "mab_decisions": 8,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.3
+        }
+      }
+    },
+    {
+      "instance_seed": 32,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 410,
+          "conflicts": 372,
+          "propagations": 8466,
+          "time": 0.0017151832580566406,
+          "fixpoint_depth": 0.23
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 410,
+          "conflicts": 372,
+          "propagations": 8466,
+          "time": 0.00185394287109375,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 239,
+          "conflicts": 204,
+          "propagations": 4678,
+          "time": 0.0026519298553466797,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0016021728515625,
+          "solve_time": 0.0009391307830810547,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.42
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 129,
+          "conflicts": 117,
+          "propagations": 2669,
+          "time": 0.0029098987579345703,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0021910667419433594,
+          "solve_time": 0.0006120204925537109,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 579,
+          "conflicts": 545,
+          "propagations": 11321,
+          "time": 0.012048006057739258,
+          "polarity_attempts": 14,
+          "variable_resets": 0,
+          "mab_time": 0.005325794219970703,
+          "solve_time": 0.006405830383300781,
+          "mab_decisions": 8,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.23
+        }
+      }
+    },
+    {
+      "instance_seed": 33,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 344,
+          "conflicts": 318,
+          "propagations": 7067,
+          "time": 0.002309083938598633,
+          "fixpoint_depth": 0.28
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 344,
+          "conflicts": 318,
+          "propagations": 7067,
+          "time": 0.0027909278869628906,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1623,
+          "conflicts": 1404,
+          "propagations": 32584,
+          "time": 0.008343935012817383,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.00133514404296875,
+          "solve_time": 0.006891012191772461,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 406,
+          "conflicts": 376,
+          "propagations": 8412,
+          "time": 0.010129213333129883,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.00640106201171875,
+          "solve_time": 0.003586292266845703,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 213,
+          "conflicts": 194,
+          "propagations": 4275,
+          "time": 0.013509988784790039,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.011412858963012695,
+          "solve_time": 0.0018711090087890625,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.22
+        }
+      }
+    },
+    {
+      "instance_seed": 34,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 467,
+          "conflicts": 418,
+          "propagations": 9077,
+          "time": 0.002696990966796875,
+          "fixpoint_depth": 0.28
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 467,
+          "conflicts": 418,
+          "propagations": 9077,
+          "time": 0.003662109375,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1425,
+          "conflicts": 1323,
+          "propagations": 29033,
+          "time": 0.015624046325683594,
+          "polarity_attempts": 5,
+          "variable_resets": 0,
+          "mab_time": 0.003366708755493164,
+          "solve_time": 0.011987447738647461,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 607,
+          "conflicts": 562,
+          "propagations": 12417,
+          "time": 0.012274980545043945,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.006453990936279297,
+          "solve_time": 0.00557708740234375,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 302,
+          "conflicts": 274,
+          "propagations": 5801,
+          "time": 0.010024070739746094,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.008145809173583984,
+          "solve_time": 0.0015540122985839844,
+          "mab_decisions": 8,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.29
+        }
+      }
+    },
+    {
+      "instance_seed": 36,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 262,
+          "conflicts": 232,
+          "propagations": 5082,
+          "time": 0.001007080078125,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 262,
+          "conflicts": 232,
+          "propagations": 5082,
+          "time": 0.001809835433959961,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 162,
+          "conflicts": 134,
+          "propagations": 3023,
+          "time": 0.006317138671875,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0026738643646240234,
+          "solve_time": 0.0034401416778564453,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 201,
+          "conflicts": 168,
+          "propagations": 3757,
+          "time": 0.00498199462890625,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0031528472900390625,
+          "solve_time": 0.0017180442810058594,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.33
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 2574,
+          "conflicts": 2344,
+          "propagations": 50312,
+          "time": 0.022454023361206055,
+          "polarity_attempts": 22,
+          "variable_resets": 0,
+          "mab_time": 0.005624055862426758,
+          "solve_time": 0.016478538513183594,
+          "mab_decisions": 8,
+          "determined_after_mab": 12,
+          "fixpoint_depth": 0.25
+        }
+      }
+    },
+    {
+      "instance_seed": 37,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 267,
+          "conflicts": 245,
+          "propagations": 5662,
+          "time": 0.002574920654296875,
+          "fixpoint_depth": 0.23
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 267,
+          "conflicts": 245,
+          "propagations": 5662,
+          "time": 0.0010759830474853516,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1480,
+          "conflicts": 1390,
+          "propagations": 30211,
+          "time": 0.015048980712890625,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0033659934997558594,
+          "solve_time": 0.011553764343261719,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4045,
+          "conflicts": 3678,
+          "propagations": 79456,
+          "time": 0.025315046310424805,
+          "polarity_attempts": 13,
+          "variable_resets": 0,
+          "mab_time": 0.002516031265258789,
+          "solve_time": 0.022600412368774414,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.19
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 2534,
+          "conflicts": 2291,
+          "propagations": 48727,
+          "time": 0.029021263122558594,
+          "polarity_attempts": 19,
+          "variable_resets": 0,
+          "mab_time": 0.006391763687133789,
+          "solve_time": 0.022348403930664062,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.23
+        }
+      }
+    },
+    {
+      "instance_seed": 38,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 473,
+          "conflicts": 430,
+          "propagations": 9939,
+          "time": 0.0019152164459228516,
+          "fixpoint_depth": 0.18
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 473,
+          "conflicts": 430,
+          "propagations": 9939,
+          "time": 0.002215862274169922,
+          "fixpoint_depth": 0.18
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 546,
+          "conflicts": 436,
+          "propagations": 10509,
+          "time": 0.005986928939819336,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.00267791748046875,
+          "solve_time": 0.0030024051666259766,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 3238,
+          "conflicts": 2967,
+          "propagations": 64460,
+          "time": 0.024299144744873047,
+          "polarity_attempts": 22,
+          "variable_resets": 0,
+          "mab_time": 0.003155946731567383,
+          "solve_time": 0.020711898803710938,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 5702,
+          "conflicts": 5256,
+          "propagations": 114337,
+          "time": 0.06811285018920898,
+          "polarity_attempts": 71,
+          "variable_resets": 1,
+          "mab_time": 0.01692676544189453,
+          "solve_time": 0.05056953430175781,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.23
+        }
+      }
+    },
+    {
+      "instance_seed": 40,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 379,
+          "conflicts": 342,
+          "propagations": 7730,
+          "time": 0.0025360584259033203,
+          "fixpoint_depth": 0.36
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 379,
+          "conflicts": 342,
+          "propagations": 7730,
+          "time": 0.0017728805541992188,
+          "fixpoint_depth": 0.36
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 143,
+          "conflicts": 114,
+          "propagations": 2584,
+          "time": 0.004212141036987305,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.002299785614013672,
+          "solve_time": 0.001692056655883789,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 257,
+          "conflicts": 220,
+          "propagations": 4775,
+          "time": 0.00850987434387207,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.005486726760864258,
+          "solve_time": 0.002690553665161133,
+          "mab_decisions": 5,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.4
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 49,
+          "conflicts": 36,
+          "propagations": 933,
+          "time": 0.004297018051147461,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0035331249237060547,
+          "solve_time": 0.0006499290466308594,
+          "mab_decisions": 8,
+          "determined_after_mab": 18,
+          "fixpoint_depth": 0.35
+        }
+      }
+    },
+    {
+      "instance_seed": 46,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 877,
+          "conflicts": 761,
+          "propagations": 18317,
+          "time": 0.0031528472900390625,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 877,
+          "conflicts": 761,
+          "propagations": 18317,
+          "time": 0.004529237747192383,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 494,
+          "conflicts": 454,
+          "propagations": 10885,
+          "time": 0.005559682846069336,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.002340078353881836,
+          "solve_time": 0.0030050277709960938,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 191,
+          "conflicts": 170,
+          "propagations": 3874,
+          "time": 0.007113933563232422,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.00526118278503418,
+          "solve_time": 0.0015070438385009766,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 2246,
+          "conflicts": 2077,
+          "propagations": 46146,
+          "time": 0.02178502082824707,
+          "polarity_attempts": 21,
+          "variable_resets": 0,
+          "mab_time": 0.005263090133666992,
+          "solve_time": 0.0162661075592041,
+          "mab_decisions": 8,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.25
+        }
+      }
+    },
+    {
+      "instance_seed": 47,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 708,
+          "conflicts": 657,
+          "propagations": 13229,
+          "time": 0.003428220748901367,
+          "fixpoint_depth": 0.28
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 708,
+          "conflicts": 657,
+          "propagations": 13229,
+          "time": 0.002460002899169922,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1052,
+          "conflicts": 989,
+          "propagations": 20913,
+          "time": 0.012340068817138672,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.003179788589477539,
+          "solve_time": 0.00888204574584961,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 503,
+          "conflicts": 461,
+          "propagations": 9391,
+          "time": 0.01296377182006836,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0055468082427978516,
+          "solve_time": 0.00714111328125,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 660,
+          "conflicts": 617,
+          "propagations": 12183,
+          "time": 0.017117977142333984,
+          "polarity_attempts": 5,
+          "variable_resets": 0,
+          "mab_time": 0.010626792907714844,
+          "solve_time": 0.006016731262207031,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 48,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 135,
+          "conflicts": 87,
+          "propagations": 2290,
+          "time": 0.0010149478912353516,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 135,
+          "conflicts": 87,
+          "propagations": 2290,
+          "time": 0.0006530284881591797,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 166,
+          "conflicts": 145,
+          "propagations": 3467,
+          "time": 0.003893136978149414,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0021877288818359375,
+          "solve_time": 0.0014879703521728516,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.36
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 162,
+          "conflicts": 143,
+          "propagations": 3436,
+          "time": 0.003545999526977539,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0026853084564208984,
+          "solve_time": 0.0007500648498535156,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 127,
+          "conflicts": 106,
+          "propagations": 2592,
+          "time": 0.009140968322753906,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.007956981658935547,
+          "solve_time": 0.0010733604431152344,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.35
+        }
+      }
+    },
+    {
+      "instance_seed": 49,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 805,
+          "conflicts": 759,
+          "propagations": 17214,
+          "time": 0.00533294677734375,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 805,
+          "conflicts": 759,
+          "propagations": 17214,
+          "time": 0.005231142044067383,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2181,
+          "conflicts": 2004,
+          "propagations": 44515,
+          "time": 0.02254486083984375,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.0034728050231933594,
+          "solve_time": 0.018804550170898438,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 3400,
+          "conflicts": 3218,
+          "propagations": 70705,
+          "time": 0.03236579895019531,
+          "polarity_attempts": 14,
+          "variable_resets": 0,
+          "mab_time": 0.004849910736083984,
+          "solve_time": 0.027229785919189453,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 12675,
+          "conflicts": 12073,
+          "propagations": 263705,
+          "time": 0.1257610321044922,
+          "polarity_attempts": 150,
+          "variable_resets": 3,
+          "mab_time": 0.027931928634643555,
+          "solve_time": 0.09676122665405273,
+          "mab_decisions": 8,
+          "determined_after_mab": 8
+        }
+      }
+    },
+    {
+      "instance_seed": 54,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 205,
+          "conflicts": 180,
+          "propagations": 3866,
+          "time": 0.0008189678192138672,
+          "fixpoint_depth": 0.22
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 205,
+          "conflicts": 180,
+          "propagations": 3866,
+          "time": 0.0007143020629882812,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 80,
+          "conflicts": 58,
+          "propagations": 1292,
+          "time": 0.0018038749694824219,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.001318216323852539,
+          "solve_time": 0.00037407875061035156,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 92,
+          "conflicts": 77,
+          "propagations": 1715,
+          "time": 0.004477262496948242,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.003718852996826172,
+          "solve_time": 0.00048613548278808594,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 65,
+          "conflicts": 50,
+          "propagations": 1156,
+          "time": 0.004166126251220703,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.003694772720336914,
+          "solve_time": 0.0003662109375,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.29
+        }
+      }
+    },
+    {
+      "instance_seed": 56,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 97,
+          "conflicts": 79,
+          "propagations": 1923,
+          "time": 0.0004627704620361328,
+          "fixpoint_depth": 0.31
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 97,
+          "conflicts": 79,
+          "propagations": 1923,
+          "time": 0.0004401206970214844,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 494,
+          "conflicts": 451,
+          "propagations": 9890,
+          "time": 0.005525827407836914,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0012860298156738281,
+          "solve_time": 0.004113197326660156,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 426,
+          "conflicts": 395,
+          "propagations": 9156,
+          "time": 0.004591941833496094,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.0022530555725097656,
+          "solve_time": 0.0021228790283203125,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 836,
+          "conflicts": 775,
+          "propagations": 17163,
+          "time": 0.009965181350708008,
+          "polarity_attempts": 12,
+          "variable_resets": 0,
+          "mab_time": 0.003365039825439453,
+          "solve_time": 0.0064508914947509766,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.34
+        }
+      }
+    },
+    {
+      "instance_seed": 59,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 147,
+          "conflicts": 113,
+          "propagations": 2745,
+          "time": 0.0005743503570556641,
+          "fixpoint_depth": 0.32
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 147,
+          "conflicts": 113,
+          "propagations": 2745,
+          "time": 0.0005381107330322266,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 617,
+          "conflicts": 561,
+          "propagations": 12457,
+          "time": 0.0038728713989257812,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0012862682342529297,
+          "solve_time": 0.0024766921997070312,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 848,
+          "conflicts": 736,
+          "propagations": 16076,
+          "time": 0.006990194320678711,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.0022001266479492188,
+          "solve_time": 0.0046634674072265625,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 6176,
+          "conflicts": 5669,
+          "propagations": 120485,
+          "time": 0.039672136306762695,
+          "polarity_attempts": 69,
+          "variable_resets": 1,
+          "mab_time": 0.007724761962890625,
+          "solve_time": 0.031640052795410156,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.31
+        }
+      }
+    },
+    {
+      "instance_seed": 60,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 481,
+          "conflicts": 435,
+          "propagations": 10175,
+          "time": 0.0018267631530761719,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 481,
+          "conflicts": 435,
+          "propagations": 10175,
+          "time": 0.0017049312591552734,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 267,
+          "conflicts": 235,
+          "propagations": 5287,
+          "time": 0.003119945526123047,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012938976287841797,
+          "solve_time": 0.0017180442810058594,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 570,
+          "conflicts": 526,
+          "propagations": 11694,
+          "time": 0.006533145904541016,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.00368499755859375,
+          "solve_time": 0.002605438232421875,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 2426,
+          "conflicts": 2295,
+          "propagations": 48926,
+          "time": 0.01830291748046875,
+          "polarity_attempts": 33,
+          "variable_resets": 0,
+          "mab_time": 0.003364086151123047,
+          "solve_time": 0.014755487442016602,
+          "mab_decisions": 8,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.29
+        }
+      }
+    },
+    {
+      "instance_seed": 69,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 557,
+          "conflicts": 504,
+          "propagations": 12161,
+          "time": 0.0021529197692871094,
+          "fixpoint_depth": 0.29
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 557,
+          "conflicts": 504,
+          "propagations": 12161,
+          "time": 0.002096891403198242,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 248,
+          "conflicts": 208,
+          "propagations": 4969,
+          "time": 0.005172252655029297,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0034780502319335938,
+          "solve_time": 0.0015840530395507812,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 752,
+          "conflicts": 707,
+          "propagations": 15317,
+          "time": 0.005923271179199219,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.002360820770263672,
+          "solve_time": 0.0034394264221191406,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1681,
+          "conflicts": 1596,
+          "propagations": 34082,
+          "time": 0.014113187789916992,
+          "polarity_attempts": 17,
+          "variable_resets": 0,
+          "mab_time": 0.0033600330352783203,
+          "solve_time": 0.010565996170043945,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 70,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 70,
+          "conflicts": 51,
+          "propagations": 1222,
+          "time": 0.0003330707550048828,
+          "fixpoint_depth": 0.33
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 70,
+          "conflicts": 51,
+          "propagations": 1222,
+          "time": 0.00030493736267089844,
+          "fixpoint_depth": 0.33
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 266,
+          "conflicts": 233,
+          "propagations": 5283,
+          "time": 0.002396106719970703,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012900829315185547,
+          "solve_time": 0.001001119613647461,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.37
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 280,
+          "conflicts": 250,
+          "propagations": 5262,
+          "time": 0.005114078521728516,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.0028908252716064453,
+          "solve_time": 0.0021009445190429688,
+          "mab_decisions": 5,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.38
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 324,
+          "conflicts": 285,
+          "propagations": 6146,
+          "time": 0.006741046905517578,
+          "polarity_attempts": 9,
+          "variable_resets": 0,
+          "mab_time": 0.0035278797149658203,
+          "solve_time": 0.003070831298828125,
+          "mab_decisions": 8,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.38
+        }
+      }
+    },
+    {
+      "instance_seed": 71,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 436,
+          "conflicts": 409,
+          "propagations": 8936,
+          "time": 0.0020952224731445312,
+          "fixpoint_depth": 0.29
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 436,
+          "conflicts": 409,
+          "propagations": 8936,
+          "time": 0.0026030540466308594,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 309,
+          "conflicts": 287,
+          "propagations": 6243,
+          "time": 0.004802227020263672,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.002435922622680664,
+          "solve_time": 0.002174854278564453,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 152,
+          "conflicts": 141,
+          "propagations": 2986,
+          "time": 0.0028641223907470703,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.002088308334350586,
+          "solve_time": 0.0006690025329589844,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 2564,
+          "conflicts": 2445,
+          "propagations": 52502,
+          "time": 0.0189208984375,
+          "polarity_attempts": 34,
+          "variable_resets": 0,
+          "mab_time": 0.0033409595489501953,
+          "solve_time": 0.015366792678833008,
+          "mab_decisions": 8,
+          "determined_after_mab": 12,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 72,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 63,
+          "conflicts": 45,
+          "propagations": 1030,
+          "time": 0.00034117698669433594,
+          "fixpoint_depth": 0.29
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 63,
+          "conflicts": 45,
+          "propagations": 1030,
+          "time": 0.0003268718719482422,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 48,
+          "conflicts": 32,
+          "propagations": 803,
+          "time": 0.001773834228515625,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0013589859008789062,
+          "solve_time": 0.0003018379211425781,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.33
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 36,
+          "conflicts": 21,
+          "propagations": 566,
+          "time": 0.003777027130126953,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.003403902053833008,
+          "solve_time": 0.00027108192443847656,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.36
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 312,
+          "conflicts": 284,
+          "propagations": 6419,
+          "time": 0.006640911102294922,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.0033431053161621094,
+          "solve_time": 0.003184795379638672,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.29
+        }
+      }
+    },
+    {
+      "instance_seed": 74,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 73,
+          "conflicts": 48,
+          "propagations": 1132,
+          "time": 0.0003566741943359375,
+          "fixpoint_depth": 0.34
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 73,
+          "conflicts": 48,
+          "propagations": 1132,
+          "time": 0.00031304359436035156,
+          "fixpoint_depth": 0.34
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 55,
+          "conflicts": 41,
+          "propagations": 954,
+          "time": 0.0016980171203613281,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012826919555664062,
+          "solve_time": 0.00031304359436035156,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.33
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 157,
+          "conflicts": 123,
+          "propagations": 2683,
+          "time": 0.004152774810791016,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0034301280975341797,
+          "solve_time": 0.0006206035614013672,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.36
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 156,
+          "conflicts": 137,
+          "propagations": 2920,
+          "time": 0.005083322525024414,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.004188060760498047,
+          "solve_time": 0.0006511211395263672,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.31
+        }
+      }
+    },
+    {
+      "instance_seed": 76,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 38,
+          "conflicts": 21,
+          "propagations": 512,
+          "time": 0.00027108192443847656,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 38,
+          "conflicts": 21,
+          "propagations": 512,
+          "time": 0.00022912025451660156,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 30,
+          "conflicts": 12,
+          "propagations": 334,
+          "time": 0.0016109943389892578,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012900829315185547,
+          "solve_time": 0.0002148151397705078,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 34,
+          "conflicts": 15,
+          "propagations": 345,
+          "time": 0.002385854721069336,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.002070903778076172,
+          "solve_time": 0.00021505355834960938,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 8086,
+          "conflicts": 7789,
+          "propagations": 167848,
+          "time": 0.07123565673828125,
+          "polarity_attempts": 141,
+          "variable_resets": 2,
+          "mab_time": 0.014144182205200195,
+          "solve_time": 0.05630612373352051,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.26
+        }
+      }
+    },
+    {
+      "instance_seed": 77,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 123,
+          "conflicts": 98,
+          "propagations": 2286,
+          "time": 0.0005269050598144531,
+          "fixpoint_depth": 0.37
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 123,
+          "conflicts": 98,
+          "propagations": 2286,
+          "time": 0.0005118846893310547,
+          "fixpoint_depth": 0.37
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 492,
+          "conflicts": 461,
+          "propagations": 10000,
+          "time": 0.003401041030883789,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0013730525970458984,
+          "solve_time": 0.001912832260131836,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.2
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 426,
+          "conflicts": 393,
+          "propagations": 8323,
+          "time": 0.004224061965942383,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0021500587463378906,
+          "solve_time": 0.0019638538360595703,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 431,
+          "conflicts": 379,
+          "propagations": 8113,
+          "time": 0.006736278533935547,
+          "polarity_attempts": 7,
+          "variable_resets": 0,
+          "mab_time": 0.004086017608642578,
+          "solve_time": 0.002527475357055664,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 78,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 183,
+          "conflicts": 161,
+          "propagations": 3845,
+          "time": 0.0008280277252197266,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 183,
+          "conflicts": 161,
+          "propagations": 3845,
+          "time": 0.0007672309875488281,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1185,
+          "conflicts": 1097,
+          "propagations": 25230,
+          "time": 0.006268024444580078,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0012857913970947266,
+          "solve_time": 0.004872322082519531,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.21
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 243,
+          "conflicts": 217,
+          "propagations": 5304,
+          "time": 0.0045740604400634766,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0027649402618408203,
+          "solve_time": 0.0016961097717285156,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 871,
+          "conflicts": 813,
+          "propagations": 17511,
+          "time": 0.008905887603759766,
+          "polarity_attempts": 16,
+          "variable_resets": 0,
+          "mab_time": 0.0033538341522216797,
+          "solve_time": 0.005411624908447266,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.22
+        }
+      }
+    },
+    {
+      "instance_seed": 86,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 495,
+          "conflicts": 448,
+          "propagations": 10717,
+          "time": 0.0020439624786376953,
+          "fixpoint_depth": 0.31
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 495,
+          "conflicts": 448,
+          "propagations": 10717,
+          "time": 0.0025908946990966797,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 217,
+          "conflicts": 181,
+          "propagations": 4098,
+          "time": 0.002403736114501953,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0014491081237792969,
+          "solve_time": 0.000843048095703125,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.37
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1745,
+          "conflicts": 1604,
+          "propagations": 36062,
+          "time": 0.01063394546508789,
+          "polarity_attempts": 11,
+          "variable_resets": 0,
+          "mab_time": 0.0020821094512939453,
+          "solve_time": 0.008404254913330078,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.34
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 631,
+          "conflicts": 572,
+          "propagations": 13691,
+          "time": 0.009104013442993164,
+          "polarity_attempts": 12,
+          "variable_resets": 0,
+          "mab_time": 0.004968404769897461,
+          "solve_time": 0.003997802734375,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.33
+        }
+      }
+    },
+    {
+      "instance_seed": 88,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 487,
+          "conflicts": 407,
+          "propagations": 10332,
+          "time": 0.0016100406646728516,
+          "fixpoint_depth": 0.32
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 487,
+          "conflicts": 407,
+          "propagations": 10332,
+          "time": 0.0015671253204345703,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 307,
+          "conflicts": 280,
+          "propagations": 6774,
+          "time": 0.002805948257446289,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0012822151184082031,
+          "solve_time": 0.0014200210571289062,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1364,
+          "conflicts": 1277,
+          "propagations": 28558,
+          "time": 0.008310079574584961,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.002371072769165039,
+          "solve_time": 0.005674123764038086,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 2387,
+          "conflicts": 2264,
+          "propagations": 48899,
+          "time": 0.015339136123657227,
+          "polarity_attempts": 20,
+          "variable_resets": 0,
+          "mab_time": 0.0034389495849609375,
+          "solve_time": 0.011721372604370117,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.28
+        }
+      }
+    },
+    {
+      "instance_seed": 89,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 121,
+          "conflicts": 97,
+          "propagations": 2446,
+          "time": 0.0005249977111816406,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 121,
+          "conflicts": 97,
+          "propagations": 2446,
+          "time": 0.0004978179931640625,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 108,
+          "conflicts": 89,
+          "propagations": 1932,
+          "time": 0.0018932819366455078,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0013091564178466797,
+          "solve_time": 0.00047779083251953125,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.32
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 485,
+          "conflicts": 444,
+          "propagations": 10007,
+          "time": 0.006499052047729492,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.002273082733154297,
+          "solve_time": 0.0040700435638427734,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1382,
+          "conflicts": 1323,
+          "propagations": 28177,
+          "time": 0.014577150344848633,
+          "polarity_attempts": 34,
+          "variable_resets": 0,
+          "mab_time": 0.003458261489868164,
+          "solve_time": 0.010868072509765625,
+          "mab_decisions": 8,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.32
+        }
+      }
+    },
+    {
+      "instance_seed": 92,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 326,
+          "conflicts": 298,
+          "propagations": 7063,
+          "time": 0.0013778209686279297,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 326,
+          "conflicts": 298,
+          "propagations": 7063,
+          "time": 0.0013120174407958984,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 521,
+          "conflicts": 484,
+          "propagations": 10962,
+          "time": 0.004380941390991211,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0013289451599121094,
+          "solve_time": 0.002933979034423828,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 598,
+          "conflicts": 571,
+          "propagations": 12835,
+          "time": 0.0056569576263427734,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.002092123031616211,
+          "solve_time": 0.0034477710723876953,
+          "mab_decisions": 5,
+          "determined_after_mab": 5,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 1193,
+          "conflicts": 1124,
+          "propagations": 25215,
+          "time": 0.010420083999633789,
+          "polarity_attempts": 15,
+          "variable_resets": 0,
+          "mab_time": 0.003726959228515625,
+          "solve_time": 0.006420612335205078,
+          "mab_decisions": 8,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.26
+        }
+      }
+    },
+    {
+      "instance_seed": 94,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 105,
+          "conflicts": 81,
+          "propagations": 1777,
+          "time": 0.0004279613494873047,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 105,
+          "conflicts": 81,
+          "propagations": 1777,
+          "time": 0.000396728515625,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 144,
+          "conflicts": 120,
+          "propagations": 2550,
+          "time": 0.0032320022583007812,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0012798309326171875,
+          "solve_time": 0.0018308162689208984,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.33
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 232,
+          "conflicts": 205,
+          "propagations": 4487,
+          "time": 0.005139350891113281,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0038237571716308594,
+          "solve_time": 0.0012059211730957031,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 4823,
+          "conflicts": 4491,
+          "propagations": 91308,
+          "time": 0.03719019889831543,
+          "polarity_attempts": 77,
+          "variable_resets": 1,
+          "mab_time": 0.007832050323486328,
+          "solve_time": 0.02902078628540039,
+          "mab_decisions": 8,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.22
+        }
+      }
+    },
+    {
+      "instance_seed": 95,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 236,
+          "conflicts": 205,
+          "propagations": 4466,
+          "time": 0.0009357929229736328,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 236,
+          "conflicts": 205,
+          "propagations": 4466,
+          "time": 0.0008959770202636719,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2098,
+          "conflicts": 1902,
+          "propagations": 42067,
+          "time": 0.011825799942016602,
+          "polarity_attempts": 7,
+          "variable_resets": 0,
+          "mab_time": 0.0013728141784667969,
+          "solve_time": 0.010284185409545898,
+          "mab_decisions": 3,
+          "determined_after_mab": 4,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4848,
+          "conflicts": 4413,
+          "propagations": 95640,
+          "time": 0.0244748592376709,
+          "polarity_attempts": 17,
+          "variable_resets": 0,
+          "mab_time": 0.0021491050720214844,
+          "solve_time": 0.022163867950439453,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 3443,
+          "conflicts": 3200,
+          "propagations": 69296,
+          "time": 0.021319150924682617,
+          "polarity_attempts": 33,
+          "variable_resets": 0,
+          "mab_time": 0.003438711166381836,
+          "solve_time": 0.017604589462280273,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.3
+        }
+      }
+    },
+    {
+      "instance_seed": 97,
+      "n": 100,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 62,
+          "conflicts": 44,
+          "propagations": 1052,
+          "time": 0.00038886070251464844,
+          "fixpoint_depth": 0.29
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 62,
+          "conflicts": 44,
+          "propagations": 1052,
+          "time": 0.0003457069396972656,
+          "fixpoint_depth": 0.29
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 256,
+          "conflicts": 235,
+          "propagations": 5603,
+          "time": 0.0026853084564208984,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0014238357543945312,
+          "solve_time": 0.0011501312255859375,
+          "mab_decisions": 3,
+          "determined_after_mab": 3,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 95,
+          "conflicts": 75,
+          "propagations": 1960,
+          "time": 0.0029609203338623047,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0023589134216308594,
+          "solve_time": 0.00047588348388671875,
+          "mab_decisions": 5,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.31
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 828,
+          "conflicts": 772,
+          "propagations": 16818,
+          "time": 0.00949406623840332,
+          "polarity_attempts": 10,
+          "variable_resets": 0,
+          "mab_time": 0.00490117073059082,
+          "solve_time": 0.004349946975708008,
+          "mab_decisions": 8,
+          "determined_after_mab": 9,
+          "fixpoint_depth": 0.28
+        }
+      }
+    }
+  ],
+  "n=200": [
+    {
+      "instance_seed": 0,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 10857,
+          "conflicts": 9435,
+          "propagations": 348097,
+          "time": 0.10419130325317383,
+          "fixpoint_depth": 0.235
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 10857,
+          "conflicts": 9435,
+          "propagations": 348097,
+          "time": 0.10028386116027832,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2650,
+          "conflicts": 2330,
+          "propagations": 85772,
+          "time": 0.022697925567626953,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.005069732666015625,
+          "solve_time": 0.017422199249267578,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 1409,
+          "conflicts": 1250,
+          "propagations": 43986,
+          "time": 0.017986059188842773,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.009444952011108398,
+          "solve_time": 0.008343219757080078,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.265
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 14406,
+          "conflicts": 11137,
+          "propagations": 397478,
+          "time": 0.10270905494689941,
+          "polarity_attempts": 16,
+          "variable_resets": 0,
+          "mab_time": 0.01887798309326172,
+          "solve_time": 0.0835409164428711,
+          "mab_decisions": 16,
+          "determined_after_mab": 19,
+          "fixpoint_depth": 0.245
+        }
+      }
+    },
+    {
+      "instance_seed": 2,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 36674,
+          "conflicts": 28222,
+          "propagations": 1129367,
+          "time": 0.30980706214904785,
+          "fixpoint_depth": 0.215
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 36674,
+          "conflicts": 28222,
+          "propagations": 1129367,
+          "time": 0.34418630599975586,
+          "fixpoint_depth": 0.215
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 644389,
+          "conflicts": 475958,
+          "propagations": 17300313,
+          "time": 4.941439151763916,
+          "polarity_attempts": 62,
+          "variable_resets": 1,
+          "mab_time": 0.014666080474853516,
+          "solve_time": 4.925717830657959,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.215
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 761484,
+          "conflicts": 567406,
+          "propagations": 20410203,
+          "time": 5.311800956726074,
+          "polarity_attempts": 158,
+          "variable_resets": 2,
+          "mab_time": 0.029284000396728516,
+          "solve_time": 5.280407428741455,
+          "mab_decisions": 10,
+          "determined_after_mab": 13,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 125840,
+          "conflicts": 104464,
+          "propagations": 3616423,
+          "time": 0.8231348991394043,
+          "polarity_attempts": 178,
+          "variable_resets": 3,
+          "mab_time": 0.05059027671813965,
+          "solve_time": 0.7713513374328613,
+          "mab_decisions": 16,
+          "determined_after_mab": 35
+        }
+      }
+    },
+    {
+      "instance_seed": 3,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 26256,
+          "conflicts": 21012,
+          "propagations": 772061,
+          "time": 0.23292970657348633,
+          "fixpoint_depth": 0.27
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 26256,
+          "conflicts": 21012,
+          "propagations": 772061,
+          "time": 0.22707676887512207,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 108097,
+          "conflicts": 76402,
+          "propagations": 2757190,
+          "time": 0.7485241889953613,
+          "polarity_attempts": 10,
+          "variable_resets": 0,
+          "mab_time": 0.004967927932739258,
+          "solve_time": 0.7432289123535156,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.21
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 600200,
+          "conflicts": 462435,
+          "propagations": 16638922,
+          "time": 3.9480321407318115,
+          "polarity_attempts": 165,
+          "variable_resets": 3,
+          "mab_time": 0.027605056762695312,
+          "solve_time": 3.918426513671875,
+          "mab_decisions": 10,
+          "determined_after_mab": 12
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 122454,
+          "conflicts": 99657,
+          "propagations": 3459838,
+          "time": 0.7732491493225098,
+          "polarity_attempts": 187,
+          "variable_resets": 3,
+          "mab_time": 0.04888772964477539,
+          "solve_time": 0.722754716873169,
+          "mab_decisions": 16,
+          "determined_after_mab": 18
+        }
+      }
+    },
+    {
+      "instance_seed": 4,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 3098,
+          "conflicts": 2709,
+          "propagations": 99581,
+          "time": 0.021749019622802734,
+          "fixpoint_depth": 0.255
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 3098,
+          "conflicts": 2709,
+          "propagations": 99581,
+          "time": 0.020219087600708008,
+          "fixpoint_depth": 0.255
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2947,
+          "conflicts": 2637,
+          "propagations": 95341,
+          "time": 0.024856090545654297,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.004952192306518555,
+          "solve_time": 0.0196993350982666,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 902090,
+          "conflicts": 648998,
+          "propagations": 23709116,
+          "time": 6.054888963699341,
+          "polarity_attempts": 169,
+          "variable_resets": 3,
+          "mab_time": 0.030577898025512695,
+          "solve_time": 6.022127389907837,
+          "mab_decisions": 10,
+          "determined_after_mab": 10
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 169272,
+          "conflicts": 124333,
+          "propagations": 4419337,
+          "time": 1.069770097732544,
+          "polarity_attempts": 106,
+          "variable_resets": 1,
+          "mab_time": 0.030028343200683594,
+          "solve_time": 1.0384368896484375,
+          "mab_decisions": 16,
+          "determined_after_mab": 16,
+          "fixpoint_depth": 0.245
+        }
+      }
+    },
+    {
+      "instance_seed": 6,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 27431,
+          "conflicts": 21012,
+          "propagations": 801433,
+          "time": 0.23942899703979492,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 27431,
+          "conflicts": 21012,
+          "propagations": 801433,
+          "time": 0.23370099067687988,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 81971,
+          "conflicts": 53667,
+          "propagations": 2027145,
+          "time": 0.5666921138763428,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.00586390495300293,
+          "solve_time": 0.5605659484863281,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 508091,
+          "conflicts": 382126,
+          "propagations": 13856040,
+          "time": 5.0994648933410645,
+          "polarity_attempts": 141,
+          "variable_resets": 2,
+          "mab_time": 0.028086423873901367,
+          "solve_time": 5.0688982009887695,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.225
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 143883,
+          "conflicts": 115286,
+          "propagations": 3984212,
+          "time": 0.964148998260498,
+          "polarity_attempts": 179,
+          "variable_resets": 3,
+          "mab_time": 0.0575098991394043,
+          "solve_time": 0.9049992561340332,
+          "mab_decisions": 16,
+          "determined_after_mab": 17
+        }
+      }
+    },
+    {
+      "instance_seed": 7,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 11561,
+          "conflicts": 10043,
+          "propagations": 359757,
+          "time": 0.10096120834350586,
+          "fixpoint_depth": 0.21
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 11561,
+          "conflicts": 10043,
+          "propagations": 359757,
+          "time": 0.10710501670837402,
+          "fixpoint_depth": 0.21
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2073,
+          "conflicts": 1846,
+          "propagations": 65165,
+          "time": 0.018326759338378906,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.004968881607055664,
+          "solve_time": 0.013153791427612305,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 51624,
+          "conflicts": 45110,
+          "propagations": 1567170,
+          "time": 0.3772871494293213,
+          "polarity_attempts": 17,
+          "variable_resets": 0,
+          "mab_time": 0.009001970291137695,
+          "solve_time": 0.3679020404815674,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.205
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 47662,
+          "conflicts": 40217,
+          "propagations": 1353804,
+          "time": 0.3738112449645996,
+          "polarity_attempts": 56,
+          "variable_resets": 0,
+          "mab_time": 0.015832185745239258,
+          "solve_time": 0.3572211265563965,
+          "mab_decisions": 16,
+          "determined_after_mab": 18,
+          "fixpoint_depth": 0.235
+        }
+      }
+    },
+    {
+      "instance_seed": 8,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 18094,
+          "conflicts": 12647,
+          "propagations": 481999,
+          "time": 0.14873790740966797,
+          "fixpoint_depth": 0.3
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 18094,
+          "conflicts": 12647,
+          "propagations": 481999,
+          "time": 0.13326311111450195,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 43974,
+          "conflicts": 31318,
+          "propagations": 1147761,
+          "time": 0.32460999488830566,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.006352901458740234,
+          "solve_time": 0.31803035736083984,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 488845,
+          "conflicts": 341880,
+          "propagations": 12536344,
+          "time": 3.0700368881225586,
+          "polarity_attempts": 109,
+          "variable_resets": 1,
+          "mab_time": 0.021193981170654297,
+          "solve_time": 3.0476160049438477,
+          "mab_decisions": 10,
+          "determined_after_mab": 16,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 124047,
+          "conflicts": 92348,
+          "propagations": 3268530,
+          "time": 0.7971227169036865,
+          "polarity_attempts": 176,
+          "variable_resets": 3,
+          "mab_time": 0.055886268615722656,
+          "solve_time": 0.7396633625030518,
+          "mab_decisions": 16,
+          "determined_after_mab": 24
+        }
+      }
+    },
+    {
+      "instance_seed": 10,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 15597,
+          "conflicts": 13468,
+          "propagations": 483279,
+          "time": 0.13330507278442383,
+          "fixpoint_depth": 0.22
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 15597,
+          "conflicts": 13468,
+          "propagations": 483279,
+          "time": 0.12967514991760254,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 674,
+          "conflicts": 603,
+          "propagations": 22213,
+          "time": 0.009272098541259766,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.005164146423339844,
+          "solve_time": 0.003876209259033203,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.215
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 399883,
+          "conflicts": 311458,
+          "propagations": 10926105,
+          "time": 2.43955397605896,
+          "polarity_attempts": 160,
+          "variable_resets": 3,
+          "mab_time": 0.027959108352661133,
+          "solve_time": 2.4099600315093994,
+          "mab_decisions": 10,
+          "determined_after_mab": 10
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 151401,
+          "conflicts": 110960,
+          "propagations": 3809399,
+          "time": 0.927741289138794,
+          "polarity_attempts": 178,
+          "variable_resets": 3,
+          "mab_time": 0.04632067680358887,
+          "solve_time": 0.879631757736206,
+          "mab_decisions": 16,
+          "determined_after_mab": 16
+        }
+      }
+    },
+    {
+      "instance_seed": 13,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 4212,
+          "conflicts": 3529,
+          "propagations": 127742,
+          "time": 0.03263425827026367,
+          "fixpoint_depth": 0.2
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 4212,
+          "conflicts": 3529,
+          "propagations": 127742,
+          "time": 0.030647754669189453,
+          "fixpoint_depth": 0.2
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 66846,
+          "conflicts": 47586,
+          "propagations": 1759787,
+          "time": 0.6067497730255127,
+          "polarity_attempts": 6,
+          "variable_resets": 0,
+          "mab_time": 0.007016181945800781,
+          "solve_time": 0.5991983413696289,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.18
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 478197,
+          "conflicts": 333777,
+          "propagations": 12303361,
+          "time": 3.0558998584747314,
+          "polarity_attempts": 94,
+          "variable_resets": 1,
+          "mab_time": 0.021461963653564453,
+          "solve_time": 3.033003091812134,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 162756,
+          "conflicts": 123335,
+          "propagations": 4318531,
+          "time": 0.954740047454834,
+          "polarity_attempts": 182,
+          "variable_resets": 3,
+          "mab_time": 0.050908803939819336,
+          "solve_time": 0.9024713039398193,
+          "mab_decisions": 16,
+          "determined_after_mab": 20
+        }
+      }
+    },
+    {
+      "instance_seed": 14,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 15343,
+          "conflicts": 13155,
+          "propagations": 485951,
+          "time": 0.12701106071472168,
+          "fixpoint_depth": 0.255
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 15343,
+          "conflicts": 13155,
+          "propagations": 485951,
+          "time": 0.13919568061828613,
+          "fixpoint_depth": 0.255
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 394244,
+          "conflicts": 294912,
+          "propagations": 11201433,
+          "time": 3.473047971725464,
+          "polarity_attempts": 18,
+          "variable_resets": 0,
+          "mab_time": 0.0053026676177978516,
+          "solve_time": 3.4672861099243164,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 1209462,
+          "conflicts": 871421,
+          "propagations": 31865898,
+          "time": 9.63602089881897,
+          "polarity_attempts": 167,
+          "variable_resets": 3,
+          "mab_time": 0.027921676635742188,
+          "solve_time": 9.60538649559021,
+          "mab_decisions": 10,
+          "determined_after_mab": 10
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 193015,
+          "conflicts": 156136,
+          "propagations": 5515963,
+          "time": 1.245229959487915,
+          "polarity_attempts": 178,
+          "variable_resets": 3,
+          "mab_time": 0.047431230545043945,
+          "solve_time": 1.1963422298431396,
+          "mab_decisions": 16,
+          "determined_after_mab": 17
+        }
+      }
+    },
+    {
+      "instance_seed": 17,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 3535,
+          "conflicts": 2773,
+          "propagations": 102647,
+          "time": 0.022830724716186523,
+          "fixpoint_depth": 0.23
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 3535,
+          "conflicts": 2773,
+          "propagations": 102647,
+          "time": 0.02325296401977539,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 20965,
+          "conflicts": 14516,
+          "propagations": 547512,
+          "time": 0.15180110931396484,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.004995822906494141,
+          "solve_time": 0.1465907096862793,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.255
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 18642,
+          "conflicts": 12586,
+          "propagations": 463139,
+          "time": 0.13226795196533203,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.008592844009399414,
+          "solve_time": 0.12343668937683105,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.285
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 64199,
+          "conflicts": 47774,
+          "propagations": 1749480,
+          "time": 0.4234001636505127,
+          "polarity_attempts": 42,
+          "variable_resets": 0,
+          "mab_time": 0.026566028594970703,
+          "solve_time": 0.3963649272918701,
+          "mab_decisions": 16,
+          "determined_after_mab": 16,
+          "fixpoint_depth": 0.355
+        }
+      }
+    },
+    {
+      "instance_seed": 18,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 35068,
+          "conflicts": 26418,
+          "propagations": 1092690,
+          "time": 0.3012690544128418,
+          "fixpoint_depth": 0.185
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 35068,
+          "conflicts": 26418,
+          "propagations": 1092690,
+          "time": 0.3056068420410156,
+          "fixpoint_depth": 0.185
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 119991,
+          "conflicts": 91344,
+          "propagations": 3359370,
+          "time": 0.8932669162750244,
+          "polarity_attempts": 15,
+          "variable_resets": 0,
+          "mab_time": 0.007779121398925781,
+          "solve_time": 0.8849079608917236,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 89127,
+          "conflicts": 72936,
+          "propagations": 2631309,
+          "time": 0.7181520462036133,
+          "polarity_attempts": 31,
+          "variable_resets": 0,
+          "mab_time": 0.009104013442993164,
+          "solve_time": 0.7080035209655762,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 86057,
+          "conflicts": 70034,
+          "propagations": 2389938,
+          "time": 0.5593280792236328,
+          "polarity_attempts": 181,
+          "variable_resets": 3,
+          "mab_time": 0.051753997802734375,
+          "solve_time": 0.5062575340270996,
+          "mab_decisions": 16,
+          "determined_after_mab": 19
+        }
+      }
+    },
+    {
+      "instance_seed": 21,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 17417,
+          "conflicts": 13963,
+          "propagations": 509552,
+          "time": 0.13980793952941895,
+          "fixpoint_depth": 0.315
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 17417,
+          "conflicts": 13963,
+          "propagations": 509552,
+          "time": 0.14276504516601562,
+          "fixpoint_depth": 0.315
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 16124,
+          "conflicts": 12316,
+          "propagations": 450791,
+          "time": 0.1355891227722168,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.006407976150512695,
+          "solve_time": 0.1289522647857666,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 57631,
+          "conflicts": 37704,
+          "propagations": 1377838,
+          "time": 0.3979358673095703,
+          "polarity_attempts": 8,
+          "variable_resets": 0,
+          "mab_time": 0.008692026138305664,
+          "solve_time": 0.38895487785339355,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 200697,
+          "conflicts": 162315,
+          "propagations": 5587989,
+          "time": 1.2615370750427246,
+          "polarity_attempts": 180,
+          "variable_resets": 3,
+          "mab_time": 0.04906344413757324,
+          "solve_time": 1.2110226154327393,
+          "mab_decisions": 16,
+          "determined_after_mab": 17
+        }
+      }
+    },
+    {
+      "instance_seed": 22,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 1745,
+          "conflicts": 1455,
+          "propagations": 53911,
+          "time": 0.012670278549194336,
+          "fixpoint_depth": 0.295
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 1745,
+          "conflicts": 1455,
+          "propagations": 53911,
+          "time": 0.011285066604614258,
+          "fixpoint_depth": 0.295
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 2621,
+          "conflicts": 2214,
+          "propagations": 81984,
+          "time": 0.022146940231323242,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.004973888397216797,
+          "solve_time": 0.016973018646240234,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 26877,
+          "conflicts": 17909,
+          "propagations": 670667,
+          "time": 0.18822503089904785,
+          "polarity_attempts": 4,
+          "variable_resets": 0,
+          "mab_time": 0.009426355361938477,
+          "solve_time": 0.17856884002685547,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 57799,
+          "conflicts": 45060,
+          "propagations": 1584713,
+          "time": 0.36940693855285645,
+          "polarity_attempts": 66,
+          "variable_resets": 1,
+          "mab_time": 0.031549930572509766,
+          "solve_time": 0.33719587326049805,
+          "mab_decisions": 16,
+          "determined_after_mab": 16,
+          "fixpoint_depth": 0.27
+        }
+      }
+    },
+    {
+      "instance_seed": 23,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 10364,
+          "conflicts": 7004,
+          "propagations": 271670,
+          "time": 0.06585192680358887,
+          "fixpoint_depth": 0.35
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 10364,
+          "conflicts": 7004,
+          "propagations": 271670,
+          "time": 0.06395816802978516,
+          "fixpoint_depth": 0.35
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 134443,
+          "conflicts": 93585,
+          "propagations": 3489739,
+          "time": 0.9389169216156006,
+          "polarity_attempts": 14,
+          "variable_resets": 0,
+          "mab_time": 0.0051000118255615234,
+          "solve_time": 0.9334092140197754,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 202615,
+          "conflicts": 140191,
+          "propagations": 5251316,
+          "time": 1.327341079711914,
+          "polarity_attempts": 33,
+          "variable_resets": 0,
+          "mab_time": 0.00956273078918457,
+          "solve_time": 1.3172202110290527,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.345
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 153861,
+          "conflicts": 122047,
+          "propagations": 4292917,
+          "time": 0.9344241619110107,
+          "polarity_attempts": 178,
+          "variable_resets": 3,
+          "mab_time": 0.049662113189697266,
+          "solve_time": 0.8834385871887207,
+          "mab_decisions": 16,
+          "determined_after_mab": 22
+        }
+      }
+    },
+    {
+      "instance_seed": 24,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 998,
+          "conflicts": 893,
+          "propagations": 32302,
+          "time": 0.005400180816650391,
+          "fixpoint_depth": 0.275
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 998,
+          "conflicts": 893,
+          "propagations": 32302,
+          "time": 0.0061092376708984375,
+          "fixpoint_depth": 0.275
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 12199,
+          "conflicts": 7127,
+          "propagations": 266038,
+          "time": 0.07954716682434082,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.0066487789154052734,
+          "solve_time": 0.07269811630249023,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.245
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 42209,
+          "conflicts": 31738,
+          "propagations": 1143917,
+          "time": 0.2805662155151367,
+          "polarity_attempts": 10,
+          "variable_resets": 0,
+          "mab_time": 0.008611917495727539,
+          "solve_time": 0.27166295051574707,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 65778,
+          "conflicts": 57663,
+          "propagations": 1938741,
+          "time": 0.45795512199401855,
+          "polarity_attempts": 181,
+          "variable_resets": 3,
+          "mab_time": 0.04885292053222656,
+          "solve_time": 0.40798139572143555,
+          "mab_decisions": 16,
+          "determined_after_mab": 18
+        }
+      }
+    },
+    {
+      "instance_seed": 25,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 2383,
+          "conflicts": 2173,
+          "propagations": 79891,
+          "time": 0.015737295150756836,
+          "fixpoint_depth": 0.22
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 2383,
+          "conflicts": 2173,
+          "propagations": 79891,
+          "time": 0.016415119171142578,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 97293,
+          "conflicts": 80920,
+          "propagations": 2919775,
+          "time": 0.7013630867004395,
+          "polarity_attempts": 19,
+          "variable_resets": 0,
+          "mab_time": 0.005007028579711914,
+          "solve_time": 0.6959648132324219,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 294711,
+          "conflicts": 243503,
+          "propagations": 8665042,
+          "time": 1.9205310344696045,
+          "polarity_attempts": 128,
+          "variable_resets": 2,
+          "mab_time": 0.030980348587036133,
+          "solve_time": 1.8883492946624756,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.3
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 147509,
+          "conflicts": 118374,
+          "propagations": 4138158,
+          "time": 0.8945109844207764,
+          "polarity_attempts": 184,
+          "variable_resets": 3,
+          "mab_time": 0.0449831485748291,
+          "solve_time": 0.8481941223144531,
+          "mab_decisions": 16,
+          "determined_after_mab": 18
+        }
+      }
+    },
+    {
+      "instance_seed": 26,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 12373,
+          "conflicts": 8774,
+          "propagations": 327863,
+          "time": 0.08480119705200195,
+          "fixpoint_depth": 0.255
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 12373,
+          "conflicts": 8774,
+          "propagations": 327863,
+          "time": 0.07911491394042969,
+          "fixpoint_depth": 0.255
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 45580,
+          "conflicts": 30966,
+          "propagations": 1152479,
+          "time": 0.32525014877319336,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0057981014251708984,
+          "solve_time": 0.3192274570465088,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 97314,
+          "conflicts": 64124,
+          "propagations": 2342854,
+          "time": 0.5959749221801758,
+          "polarity_attempts": 14,
+          "variable_resets": 0,
+          "mab_time": 0.009020328521728516,
+          "solve_time": 0.5865983963012695,
+          "mab_decisions": 10,
+          "determined_after_mab": 12,
+          "fixpoint_depth": 0.295
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 118694,
+          "conflicts": 83667,
+          "propagations": 2923693,
+          "time": 0.6493659019470215,
+          "polarity_attempts": 182,
+          "variable_resets": 3,
+          "mab_time": 0.049130916595458984,
+          "solve_time": 0.5991215705871582,
+          "mab_decisions": 16,
+          "determined_after_mab": 19
+        }
+      }
+    },
+    {
+      "instance_seed": 27,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 14466,
+          "conflicts": 12107,
+          "propagations": 446467,
+          "time": 0.11422395706176758,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 14466,
+          "conflicts": 12107,
+          "propagations": 446467,
+          "time": 0.11620187759399414,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 26337,
+          "conflicts": 18130,
+          "propagations": 661630,
+          "time": 0.19342398643493652,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.0050029754638671875,
+          "solve_time": 0.1881875991821289,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 216467,
+          "conflicts": 163724,
+          "propagations": 5917245,
+          "time": 1.42232084274292,
+          "polarity_attempts": 63,
+          "variable_resets": 1,
+          "mab_time": 0.020358800888061523,
+          "solve_time": 1.4011013507843018,
+          "mab_decisions": 10,
+          "determined_after_mab": 12,
+          "fixpoint_depth": 0.33
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 144481,
+          "conflicts": 107861,
+          "propagations": 3735995,
+          "time": 0.8211078643798828,
+          "polarity_attempts": 180,
+          "variable_resets": 3,
+          "mab_time": 0.04830765724182129,
+          "solve_time": 0.7715344429016113,
+          "mab_decisions": 16,
+          "determined_after_mab": 20
+        }
+      }
+    },
+    {
+      "instance_seed": 34,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 2411,
+          "conflicts": 2116,
+          "propagations": 77762,
+          "time": 0.017906904220581055,
+          "fixpoint_depth": 0.24
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 2411,
+          "conflicts": 2116,
+          "propagations": 77762,
+          "time": 0.01520395278930664,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 28360,
+          "conflicts": 21303,
+          "propagations": 766286,
+          "time": 0.20510005950927734,
+          "polarity_attempts": 3,
+          "variable_resets": 0,
+          "mab_time": 0.004994869232177734,
+          "solve_time": 0.19988584518432617,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.205
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 494647,
+          "conflicts": 363655,
+          "propagations": 12834817,
+          "time": 3.249616861343384,
+          "polarity_attempts": 107,
+          "variable_resets": 1,
+          "mab_time": 0.01883101463317871,
+          "solve_time": 3.229508399963379,
+          "mab_decisions": 10,
+          "determined_after_mab": 13,
+          "fixpoint_depth": 0.25
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 116747,
+          "conflicts": 99416,
+          "propagations": 3401015,
+          "time": 0.757127046585083,
+          "polarity_attempts": 173,
+          "variable_resets": 2,
+          "mab_time": 0.04981088638305664,
+          "solve_time": 0.7060806751251221,
+          "mab_decisions": 16,
+          "determined_after_mab": 22,
+          "fixpoint_depth": 0.29
+        }
+      }
+    },
+    {
+      "instance_seed": 35,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 26044,
+          "conflicts": 21048,
+          "propagations": 885245,
+          "time": 0.22382807731628418,
+          "fixpoint_depth": 0.275
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 26044,
+          "conflicts": 21048,
+          "propagations": 885245,
+          "time": 0.2156968116760254,
+          "fixpoint_depth": 0.275
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 96303,
+          "conflicts": 74802,
+          "propagations": 2744219,
+          "time": 0.741337776184082,
+          "polarity_attempts": 8,
+          "variable_resets": 0,
+          "mab_time": 0.006134033203125,
+          "solve_time": 0.7349092960357666,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.235
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 805083,
+          "conflicts": 598632,
+          "propagations": 21812609,
+          "time": 5.454627752304077,
+          "polarity_attempts": 167,
+          "variable_resets": 3,
+          "mab_time": 0.026730060577392578,
+          "solve_time": 5.425390243530273,
+          "mab_decisions": 10,
+          "determined_after_mab": 10
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 103465,
+          "conflicts": 86498,
+          "propagations": 3020115,
+          "time": 0.6755232810974121,
+          "polarity_attempts": 176,
+          "variable_resets": 3,
+          "mab_time": 0.04797101020812988,
+          "solve_time": 0.6263172626495361,
+          "mab_decisions": 16,
+          "determined_after_mab": 17
+        }
+      }
+    },
+    {
+      "instance_seed": 36,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 9746,
+          "conflicts": 6662,
+          "propagations": 258393,
+          "time": 0.06858587265014648,
+          "fixpoint_depth": 0.23
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 9746,
+          "conflicts": 6662,
+          "propagations": 258393,
+          "time": 0.07187604904174805,
+          "fixpoint_depth": 0.23
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 166126,
+          "conflicts": 130201,
+          "propagations": 4813584,
+          "time": 1.3713951110839844,
+          "polarity_attempts": 17,
+          "variable_resets": 0,
+          "mab_time": 0.005874156951904297,
+          "solve_time": 1.3651256561279297,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.24
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 546022,
+          "conflicts": 438167,
+          "propagations": 15947009,
+          "time": 3.8459789752960205,
+          "polarity_attempts": 156,
+          "variable_resets": 3,
+          "mab_time": 0.031476497650146484,
+          "solve_time": 3.81243634223938,
+          "mab_decisions": 10,
+          "determined_after_mab": 10
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 208529,
+          "conflicts": 161545,
+          "propagations": 5554806,
+          "time": 1.2124500274658203,
+          "polarity_attempts": 180,
+          "variable_resets": 3,
+          "mab_time": 0.04627346992492676,
+          "solve_time": 1.1648244857788086,
+          "mab_decisions": 16,
+          "determined_after_mab": 19
+        }
+      }
+    },
+    {
+      "instance_seed": 38,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 4924,
+          "conflicts": 4087,
+          "propagations": 150853,
+          "time": 0.03189682960510254,
+          "fixpoint_depth": 0.295
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 4924,
+          "conflicts": 4087,
+          "propagations": 150853,
+          "time": 0.03160977363586426,
+          "fixpoint_depth": 0.295
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 229791,
+          "conflicts": 175989,
+          "propagations": 6607541,
+          "time": 1.8794889450073242,
+          "polarity_attempts": 15,
+          "variable_resets": 0,
+          "mab_time": 0.0052509307861328125,
+          "solve_time": 1.873847484588623,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.255
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 147731,
+          "conflicts": 102000,
+          "propagations": 3811591,
+          "time": 1.0405819416046143,
+          "polarity_attempts": 28,
+          "variable_resets": 0,
+          "mab_time": 0.008938074111938477,
+          "solve_time": 1.0311639308929443,
+          "mab_decisions": 10,
+          "determined_after_mab": 14,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 155620,
+          "conflicts": 120497,
+          "propagations": 4336450,
+          "time": 0.9804410934448242,
+          "polarity_attempts": 182,
+          "variable_resets": 3,
+          "mab_time": 0.049881696701049805,
+          "solve_time": 0.9292848110198975,
+          "mab_decisions": 16,
+          "determined_after_mab": 24
+        }
+      }
+    },
+    {
+      "instance_seed": 39,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 10878,
+          "conflicts": 7031,
+          "propagations": 261316,
+          "time": 0.12300896644592285,
+          "fixpoint_depth": 0.22
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 10878,
+          "conflicts": 7031,
+          "propagations": 261316,
+          "time": 0.08243989944458008,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 1537,
+          "conflicts": 1302,
+          "propagations": 46750,
+          "time": 0.015597820281982422,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.006223201751708984,
+          "solve_time": 0.008684158325195312,
+          "mab_decisions": 6,
+          "determined_after_mab": 7,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4075,
+          "conflicts": 2667,
+          "propagations": 97463,
+          "time": 0.02777099609375,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.008731842041015625,
+          "solve_time": 0.018828868865966797,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.215
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 221714,
+          "conflicts": 170229,
+          "propagations": 5918086,
+          "time": 1.2756931781768799,
+          "polarity_attempts": 178,
+          "variable_resets": 3,
+          "mab_time": 0.04821658134460449,
+          "solve_time": 1.226170301437378,
+          "mab_decisions": 16,
+          "determined_after_mab": 17
+        }
+      }
+    },
+    {
+      "instance_seed": 40,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 52823,
+          "conflicts": 36210,
+          "propagations": 1435137,
+          "time": 0.4718780517578125,
+          "fixpoint_depth": 0.285
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 52823,
+          "conflicts": 36210,
+          "propagations": 1435137,
+          "time": 0.48700785636901855,
+          "fixpoint_depth": 0.285
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 502901,
+          "conflicts": 379019,
+          "propagations": 14051614,
+          "time": 4.025899171829224,
+          "polarity_attempts": 31,
+          "variable_resets": 0,
+          "mab_time": 0.005792856216430664,
+          "solve_time": 4.019488573074341,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.275
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 615296,
+          "conflicts": 420572,
+          "propagations": 15460599,
+          "time": 4.316768169403076,
+          "polarity_attempts": 77,
+          "variable_resets": 1,
+          "mab_time": 0.01787590980529785,
+          "solve_time": 4.297779083251953,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.285
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 132629,
+          "conflicts": 110283,
+          "propagations": 3862021,
+          "time": 0.8491759300231934,
+          "polarity_attempts": 181,
+          "variable_resets": 3,
+          "mab_time": 0.049987077713012695,
+          "solve_time": 0.7977848052978516,
+          "mab_decisions": 16,
+          "determined_after_mab": 16
+        }
+      }
+    },
+    {
+      "instance_seed": 45,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 956,
+          "conflicts": 806,
+          "propagations": 29726,
+          "time": 0.005220174789428711,
+          "fixpoint_depth": 0.275
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 956,
+          "conflicts": 806,
+          "propagations": 29726,
+          "time": 0.007966995239257812,
+          "fixpoint_depth": 0.275
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 3537,
+          "conflicts": 3073,
+          "propagations": 118085,
+          "time": 0.03211688995361328,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.005172014236450195,
+          "solve_time": 0.026745080947875977,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 4768,
+          "conflicts": 3815,
+          "propagations": 142628,
+          "time": 0.03833889961242676,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.008502006530761719,
+          "solve_time": 0.029631376266479492,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.365
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 9480,
+          "conflicts": 7502,
+          "propagations": 277248,
+          "time": 0.07424783706665039,
+          "polarity_attempts": 10,
+          "variable_resets": 0,
+          "mab_time": 0.015302896499633789,
+          "solve_time": 0.058698415756225586,
+          "mab_decisions": 16,
+          "determined_after_mab": 19,
+          "fixpoint_depth": 0.32
+        }
+      }
+    },
+    {
+      "instance_seed": 46,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 5464,
+          "conflicts": 4918,
+          "propagations": 183531,
+          "time": 0.04455709457397461,
+          "fixpoint_depth": 0.26
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 5464,
+          "conflicts": 4918,
+          "propagations": 183531,
+          "time": 0.04074692726135254,
+          "fixpoint_depth": 0.26
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 20587,
+          "conflicts": 15343,
+          "propagations": 566527,
+          "time": 0.1515190601348877,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.0050411224365234375,
+          "solve_time": 0.1462688446044922,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.345
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 87779,
+          "conflicts": 66552,
+          "propagations": 2445659,
+          "time": 0.6520209312438965,
+          "polarity_attempts": 21,
+          "variable_resets": 0,
+          "mab_time": 0.009730100631713867,
+          "solve_time": 0.6418676376342773,
+          "mab_decisions": 10,
+          "determined_after_mab": 11,
+          "fixpoint_depth": 0.315
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 32501,
+          "conflicts": 25385,
+          "propagations": 907239,
+          "time": 0.21006321907043457,
+          "polarity_attempts": 22,
+          "variable_resets": 0,
+          "mab_time": 0.017278194427490234,
+          "solve_time": 0.19238519668579102,
+          "mab_decisions": 16,
+          "determined_after_mab": 18,
+          "fixpoint_depth": 0.285
+        }
+      }
+    },
+    {
+      "instance_seed": 48,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 18388,
+          "conflicts": 15897,
+          "propagations": 592649,
+          "time": 0.15788793563842773,
+          "fixpoint_depth": 0.255
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 18388,
+          "conflicts": 15897,
+          "propagations": 592649,
+          "time": 0.15450692176818848,
+          "fixpoint_depth": 0.255
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 105686,
+          "conflicts": 79438,
+          "propagations": 2928570,
+          "time": 1.3033180236816406,
+          "polarity_attempts": 8,
+          "variable_resets": 0,
+          "mab_time": 0.00506591796875,
+          "solve_time": 1.2978875637054443,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.285
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 637033,
+          "conflicts": 517953,
+          "propagations": 18519550,
+          "time": 4.858237266540527,
+          "polarity_attempts": 168,
+          "variable_resets": 3,
+          "mab_time": 0.03682971000671387,
+          "solve_time": 4.8189451694488525,
+          "mab_decisions": 10,
+          "determined_after_mab": 10
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 99776,
+          "conflicts": 83540,
+          "propagations": 2886549,
+          "time": 0.6608340740203857,
+          "polarity_attempts": 172,
+          "variable_resets": 3,
+          "mab_time": 0.05233168601989746,
+          "solve_time": 0.6072328090667725,
+          "mab_decisions": 16,
+          "determined_after_mab": 16
+        }
+      }
+    },
+    {
+      "instance_seed": 53,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 26805,
+          "conflicts": 21021,
+          "propagations": 835766,
+          "time": 0.22739386558532715,
+          "fixpoint_depth": 0.27
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 26805,
+          "conflicts": 21021,
+          "propagations": 835766,
+          "time": 0.24305391311645508,
+          "fixpoint_depth": 0.27
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 8799,
+          "conflicts": 6041,
+          "propagations": 230592,
+          "time": 0.060221195220947266,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.005726337432861328,
+          "solve_time": 0.054289817810058594,
+          "mab_decisions": 6,
+          "determined_after_mab": 8,
+          "fixpoint_depth": 0.22
+        },
+        "K-CDCL-v2-f05": {
+          "status": "UNKNOWN",
+          "decisions": 794123,
+          "conflicts": 588362,
+          "propagations": 21476491,
+          "time": 5.477535009384155,
+          "polarity_attempts": 163,
+          "variable_resets": 3,
+          "mab_time": 0.027327299118041992,
+          "solve_time": 5.448099374771118,
+          "mab_decisions": 10,
+          "determined_after_mab": 12
+        },
+        "K-CDCL-v2-f08": {
+          "status": "UNKNOWN",
+          "decisions": 101053,
+          "conflicts": 84696,
+          "propagations": 2944587,
+          "time": 0.6535639762878418,
+          "polarity_attempts": 181,
+          "variable_resets": 3,
+          "mab_time": 0.04841470718383789,
+          "solve_time": 0.6039328575134277,
+          "mab_decisions": 16,
+          "determined_after_mab": 18
+        }
+      }
+    },
+    {
+      "instance_seed": 54,
+      "n": 200,
+      "results": {
+        "Standard-50K": {
+          "status": "SAT",
+          "decisions": 1119,
+          "conflicts": 923,
+          "propagations": 34015,
+          "time": 0.0057888031005859375,
+          "fixpoint_depth": 0.28
+        },
+        "Standard-250K": {
+          "status": "SAT",
+          "decisions": 1119,
+          "conflicts": 923,
+          "propagations": 34015,
+          "time": 0.007888078689575195,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f03": {
+          "status": "SAT",
+          "decisions": 988,
+          "conflicts": 666,
+          "propagations": 24176,
+          "time": 0.016460657119750977,
+          "polarity_attempts": 1,
+          "variable_resets": 0,
+          "mab_time": 0.010163068771362305,
+          "solve_time": 0.0058972835540771484,
+          "mab_decisions": 6,
+          "determined_after_mab": 6,
+          "fixpoint_depth": 0.295
+        },
+        "K-CDCL-v2-f05": {
+          "status": "SAT",
+          "decisions": 19736,
+          "conflicts": 12251,
+          "propagations": 458215,
+          "time": 0.1307508945465088,
+          "polarity_attempts": 2,
+          "variable_resets": 0,
+          "mab_time": 0.008764982223510742,
+          "solve_time": 0.12177395820617676,
+          "mab_decisions": 10,
+          "determined_after_mab": 10,
+          "fixpoint_depth": 0.28
+        },
+        "K-CDCL-v2-f08": {
+          "status": "SAT",
+          "decisions": 9050,
+          "conflicts": 6631,
+          "propagations": 245693,
+          "time": 0.06172919273376465,
+          "polarity_attempts": 12,
+          "variable_resets": 0,
+          "mab_time": 0.015232086181640625,
+          "solve_time": 0.0462496280670166,
+          "mab_decisions": 16,
+          "determined_after_mab": 17,
+          "fixpoint_depth": 0.315
+        }
+      }
+    }
+  ]
+}

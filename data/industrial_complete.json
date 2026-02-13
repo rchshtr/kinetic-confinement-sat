@@ -1,0 +1,1460 @@
+{
+  "metadata": {
+    "search_dirs": [
+      "./",
+      "../benchmarks",
+      "~/SAT_benchmarks"
+    ],
+    "solvers": [
+      "Glucose",
+      "MiniSat"
+    ],
+    "timeout": 300,
+    "max_instances_per_category": 50,
+    "total_industrial": 0,
+    "total_synthetic": 180
+  },
+  "industrial_results": [],
+  "synthetic_comparison": [
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 3.5762786865234375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.71661376953125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 2.002716064453125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.3113021850585938e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 6,
+      "solve_time": 2.9325485229492188e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 1.71661376953125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 1.9073486328125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 1.9073486328125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.3828277587890625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.7,
+      "decisions": 5,
+      "solve_time": 2.09808349609375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 8,
+      "solve_time": 3.0994415283203125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 7,
+      "solve_time": 2.384185791015625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 24,
+      "solve_time": 3.981590270996094e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 5,
+      "solve_time": 9.059906005859375e-06,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 23,
+      "solve_time": 7.104873657226562e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 6,
+      "solve_time": 2.9325485229492188e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 8,
+      "solve_time": 2.193450927734375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 26,
+      "solve_time": 5.125999450683594e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 8,
+      "solve_time": 3.504753112792969e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.85,
+      "decisions": 10,
+      "solve_time": 4.982948303222656e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 16,
+      "solve_time": 5.793571472167969e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 9,
+      "solve_time": 3.0040740966796875e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 9,
+      "solve_time": 2.5987625122070312e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 20,
+      "solve_time": 3.910064697265625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 33,
+      "solve_time": 4.100799560546875e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 13,
+      "solve_time": 9.083747863769531e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 12,
+      "solve_time": 4.1961669921875e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 14,
+      "solve_time": 4.982948303222656e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 21,
+      "solve_time": 4.506111145019531e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.9,
+      "decisions": 23,
+      "solve_time": 7.104873657226562e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 27,
+      "solve_time": 7.486343383789062e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 27,
+      "solve_time": 7.891654968261719e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 34,
+      "solve_time": 7.295608520507812e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 21,
+      "solve_time": 6.29425048828125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 41,
+      "solve_time": 0.00010585784912109375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 30,
+      "solve_time": 5.3882598876953125e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 35,
+      "solve_time": 9.989738464355469e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 21,
+      "solve_time": 4.1961669921875e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 54,
+      "solve_time": 0.00013494491577148438,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.95,
+      "decisions": 18,
+      "solve_time": 4.076957702636719e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 31,
+      "solve_time": 7.510185241699219e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 89,
+      "solve_time": 0.0002288818359375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 65,
+      "solve_time": 0.00017118453979492188,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 31,
+      "solve_time": 0.00011110305786132812,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 24,
+      "solve_time": 7.224082946777344e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 50,
+      "solve_time": 0.0006649494171142578,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 55,
+      "solve_time": 0.00014495849609375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 12,
+      "solve_time": 2.09808349609375e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 43,
+      "solve_time": 9.799003601074219e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 0.98,
+      "decisions": 28,
+      "solve_time": 5.412101745605469e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 14,
+      "solve_time": 3.2901763916015625e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 78,
+      "solve_time": 0.00018906593322753906,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 23,
+      "solve_time": 4.00543212890625e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 84,
+      "solve_time": 0.00022912025451660156,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 31,
+      "solve_time": 4.00543212890625e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 45,
+      "solve_time": 5.3882598876953125e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 89,
+      "solve_time": 0.00014019012451171875,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 84,
+      "solve_time": 0.00011277198791503906,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 71,
+      "solve_time": 9.393692016601562e-05,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 50,
+      "epsilon": 1.0,
+      "decisions": 92,
+      "solve_time": 0.0002810955047607422,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.2874603271484375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 3.886222839355469e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.5974044799804688e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 3.314018249511719e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 1.5020370483398438e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 8,
+      "solve_time": 6.103515625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 6,
+      "solve_time": 1.6927719116210938e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 3.409385681152344e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 3.2901763916015625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 2.193450927734375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 7,
+      "solve_time": 3.0994415283203125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 13,
+      "solve_time": 9.393692016601562e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 10,
+      "solve_time": 2.288818359375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 34,
+      "solve_time": 0.0001780986785888672,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 42,
+      "solve_time": 0.0001068115234375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 24,
+      "solve_time": 0.00011801719665527344,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 12,
+      "solve_time": 0.00010585784912109375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 29,
+      "solve_time": 8.606910705566406e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 16,
+      "solve_time": 4.315376281738281e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.85,
+      "decisions": 21,
+      "solve_time": 7.581710815429688e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 70,
+      "solve_time": 0.00017881393432617188,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 21,
+      "solve_time": 4.410743713378906e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 36,
+      "solve_time": 8.916854858398438e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 80,
+      "solve_time": 0.00018525123596191406,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 10,
+      "solve_time": 2.384185791015625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 9,
+      "solve_time": 6.079673767089844e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 29,
+      "solve_time": 0.00011181831359863281,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 26,
+      "solve_time": 6.604194641113281e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 37,
+      "solve_time": 8.487701416015625e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.9,
+      "decisions": 52,
+      "solve_time": 0.00031185150146484375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 128,
+      "solve_time": 0.0005881786346435547,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 103,
+      "solve_time": 0.0002200603485107422,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 82,
+      "solve_time": 0.00028204917907714844,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 150,
+      "solve_time": 0.0007688999176025391,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 208,
+      "solve_time": 0.0006611347198486328,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 71,
+      "solve_time": 0.0011208057403564453,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 160,
+      "solve_time": 0.0005321502685546875,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 259,
+      "solve_time": 0.0011370182037353516,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 188,
+      "solve_time": 0.0006620883941650391,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.95,
+      "decisions": 113,
+      "solve_time": 0.0004239082336425781,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 504,
+      "solve_time": 0.002131938934326172,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 608,
+      "solve_time": 0.0023279190063476562,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 335,
+      "solve_time": 0.005318164825439453,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 689,
+      "solve_time": 0.00432586669921875,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 211,
+      "solve_time": 0.0014219284057617188,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 232,
+      "solve_time": 0.0004947185516357422,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 136,
+      "solve_time": 0.0004730224609375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 254,
+      "solve_time": 0.0027701854705810547,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 61,
+      "solve_time": 0.00017786026000976562,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 0.98,
+      "decisions": 316,
+      "solve_time": 0.0015387535095214844,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 1417,
+      "solve_time": 0.017001867294311523,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 735,
+      "solve_time": 0.009490013122558594,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 490,
+      "solve_time": 0.005405902862548828,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 511,
+      "solve_time": 0.0022127628326416016,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 260,
+      "solve_time": 0.0007281303405761719,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 628,
+      "solve_time": 0.007621049880981445,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 135,
+      "solve_time": 0.00042700767517089844,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 986,
+      "solve_time": 0.004820823669433594,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 587,
+      "solve_time": 0.0021347999572753906,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 100,
+      "epsilon": 1.0,
+      "decisions": 69,
+      "solve_time": 0.00020003318786621094,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 3.62396240234375e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 0.008122920989990234,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 5,
+      "solve_time": 4.6253204345703125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 2.3126602172851562e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 3,
+      "solve_time": 4.601478576660156e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 1.5735626220703125e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 3.0279159545898438e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 4,
+      "solve_time": 6.794929504394531e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.7881393432617188e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.7,
+      "decisions": 2,
+      "solve_time": 1.811981201171875e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 14,
+      "solve_time": 3.600120544433594e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 30,
+      "solve_time": 0.00015401840209960938,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 34,
+      "solve_time": 0.00014901161193847656,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 23,
+      "solve_time": 5.507469177246094e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 11,
+      "solve_time": 0.00011801719665527344,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 15,
+      "solve_time": 0.0002608299255371094,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 12,
+      "solve_time": 2.9802322387695312e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 74,
+      "solve_time": 0.00016117095947265625,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 22,
+      "solve_time": 0.00010800361633300781,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.85,
+      "decisions": 25,
+      "solve_time": 0.0001819133758544922,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 127,
+      "solve_time": 0.000469207763671875,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 91,
+      "solve_time": 0.0004088878631591797,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 96,
+      "solve_time": 0.0003409385681152344,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 107,
+      "solve_time": 0.001007080078125,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 68,
+      "solve_time": 0.0003600120544433594,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 128,
+      "solve_time": 0.0005571842193603516,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 89,
+      "solve_time": 0.0005052089691162109,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 284,
+      "solve_time": 0.0012218952178955078,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 36,
+      "solve_time": 6.985664367675781e-05,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.9,
+      "decisions": 89,
+      "solve_time": 0.00019097328186035156,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 164,
+      "solve_time": 0.0005707740783691406,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 614,
+      "solve_time": 0.005822896957397461,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 563,
+      "solve_time": 0.0032138824462890625,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 677,
+      "solve_time": 0.003002166748046875,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 862,
+      "solve_time": 0.005014896392822266,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 592,
+      "solve_time": 0.0028290748596191406,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 610,
+      "solve_time": 0.001682281494140625,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 724,
+      "solve_time": 0.004109859466552734,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 813,
+      "solve_time": 0.0032351016998291016,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.95,
+      "decisions": 509,
+      "solve_time": 0.0015439987182617188,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 677,
+      "solve_time": 0.003506898880004883,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 2464,
+      "solve_time": 0.018077373504638672,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 1996,
+      "solve_time": 0.015610933303833008,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 408,
+      "solve_time": 0.0017783641815185547,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 932,
+      "solve_time": 0.006345987319946289,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 1994,
+      "solve_time": 0.029232025146484375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 1676,
+      "solve_time": 0.03151702880859375,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 1075,
+      "solve_time": 0.005286216735839844,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 167,
+      "solve_time": 0.0003540515899658203,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 0.98,
+      "decisions": 730,
+      "solve_time": 0.005075931549072266,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 5013,
+      "solve_time": 0.04919695854187012,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 1335,
+      "solve_time": 0.008124113082885742,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 1204,
+      "solve_time": 0.010911941528320312,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 3134,
+      "solve_time": 0.029495954513549805,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 8462,
+      "solve_time": 0.08923792839050293,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 5027,
+      "solve_time": 0.034837961196899414,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 8188,
+      "solve_time": 0.08159899711608887,
+      "is_sat": false
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 1940,
+      "solve_time": 0.00988006591796875,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 1981,
+      "solve_time": 0.018947124481201172,
+      "is_sat": true
+    },
+    {
+      "type": "synthetic",
+      "n_vars": 150,
+      "epsilon": 1.0,
+      "decisions": 3897,
+      "solve_time": 0.024703025817871094,
+      "is_sat": true
+    }
+  ]
+}

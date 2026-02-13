@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "analysis": "replica_symmetry_breaking",
+    "method": "survey_propagation",
+    "date": "2026-02-08",
+    "description": "RSB onset detection for (2+\u03b5)-SAT via configurational entropy"
+  },
+  "thresholds": {
+    "epsilon_c_rsb": 0.6964285714285714,
+    "epsilon_c_complexity": 0.67,
+    "match_quality": "excellent",
+    "interpretation": "\u03b5_c marks RSB transition"
+  },
+  "raw_data": {
+    "0.0": {
+      "epsilon": 0.0,
+      "mean_entropy": 0.0029578068690834444,
+      "std_entropy": 0.00574720868410058,
+      "has_clustering": false,
+      "convergence_rate": 0.52,
+      "n_instances": 50
+    },
+    "0.3": {
+      "epsilon": 0.3,
+      "mean_entropy": 0.0006103447242083017,
+      "std_entropy": 0.0025164969376193867,
+      "has_clustering": false,
+      "convergence_rate": 0.72,
+      "n_instances": 50
+    },
+    "0.5": {
+      "epsilon": 0.5,
+      "mean_entropy": 0.000686637243916746,
+      "std_entropy": 0.002659316924438978,
+      "has_clustering": false,
+      "convergence_rate": 0.96,
+      "n_instances": 50
+    },
+    "0.6": {
+      "epsilon": 0.6,
+      "mean_entropy": 0.0009553195959334334,
+      "std_entropy": 0.003095574495392879,
+      "has_clustering": false,
+      "convergence_rate": 0.92,
+      "n_instances": 50
+    },
+    "0.6214285714285714": {
+      "epsilon": 0.6214285714285714,
+      "mean_entropy": 0.000716490838585266,
+      "std_entropy": 0.002712573246643222,
+      "has_clustering": false,
+      "convergence_rate": 0.92,
+      "n_instances": 50
+    },
+    "0.6428571428571428": {
+      "epsilon": 0.6428571428571428,
+      "mean_entropy": 0.0021494633826742646,
+      "std_entropy": 0.004358215849065335,
+      "has_clustering": false,
+      "convergence_rate": 0.92,
+      "n_instances": 50
+    },
+    "0.6642857142857143": {
+      "epsilon": 0.6642857142857143,
+      "mean_entropy": 0.001757784220623272,
+      "std_entropy": 0.004027579159943185,
+      "has_clustering": false,
+      "convergence_rate": 1.0,
+      "n_instances": 50
+    },
+    "0.6857142857142857": {
+      "epsilon": 0.6857142857142857,
+      "mean_entropy": 0.000915514803042072,
+      "std_entropy": 0.003036403946204362,
+      "has_clustering": false,
+      "convergence_rate": 0.96,
+      "n_instances": 50
+    },
+    "0.7071428571428572": {
+      "epsilon": 0.7071428571428572,
+      "mean_entropy": 0.0032724666885028835,
+      "std_entropy": 0.006375776145117615,
+      "has_clustering": false,
+      "convergence_rate": 0.94,
+      "n_instances": 50
+    },
+    "0.7285714285714285": {
+      "epsilon": 0.7285714285714285,
+      "mean_entropy": 0.002337477510799419,
+      "std_entropy": 0.004496218981658085,
+      "has_clustering": false,
+      "convergence_rate": 0.94,
+      "n_instances": 50
+    },
+    "0.75": {
+      "epsilon": 0.75,
+      "mean_entropy": 0.0037352863314660993,
+      "std_entropy": 0.006061313887404585,
+      "has_clustering": false,
+      "convergence_rate": 1.0,
+      "n_instances": 50
+    },
+    "0.8": {
+      "epsilon": 0.8,
+      "mean_entropy": 0.0022420704518500835,
+      "std_entropy": 0.004427725352013672,
+      "has_clustering": false,
+      "convergence_rate": 0.98,
+      "n_instances": 50
+    },
+    "0.9": {
+      "epsilon": 0.9,
+      "mean_entropy": 0.003138896805973819,
+      "std_entropy": 0.00587232966698104,
+      "has_clustering": false,
+      "convergence_rate": 0.98,
+      "n_instances": 50
+    },
+    "1.0": {
+      "epsilon": 1.0,
+      "mean_entropy": 0.0073240864585512174,
+      "std_entropy": 0.007875516839691368,
+      "has_clustering": false,
+      "convergence_rate": 0.96,
+      "n_instances": 50
+    }
+  }
+}

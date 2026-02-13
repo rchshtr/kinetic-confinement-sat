@@ -1,0 +1,183 @@
+{
+  "n_vars": 100,
+  "alpha": 4.26,
+  "n_instances": 250,
+  "data": [
+    {
+      "epsilon": 0.0,
+      "max_depth_mean": 1.04,
+      "max_depth_std": 0.19595917942265426,
+      "max_depth_median": 1.0,
+      "avg_backtrack_depth_mean": 1.02,
+      "avg_backtrack_depth_std": 0.09797958971132713,
+      "decisions_mean": 1.04,
+      "decisions_std": 0.19595917942265426,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.1,
+      "max_depth_mean": 1.06,
+      "max_depth_std": 0.23748684174075835,
+      "max_depth_median": 1.0,
+      "avg_backtrack_depth_mean": 1.03,
+      "avg_backtrack_depth_std": 0.11874342087037917,
+      "decisions_mean": 1.06,
+      "decisions_std": 0.23748684174075835,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.2,
+      "max_depth_mean": 1.084,
+      "max_depth_std": 0.29145153971114995,
+      "max_depth_median": 1.0,
+      "avg_backtrack_depth_mean": 1.042,
+      "avg_backtrack_depth_std": 0.14572576985557498,
+      "decisions_mean": 1.084,
+      "decisions_std": 0.29145153971114995,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.3,
+      "max_depth_mean": 1.12,
+      "max_depth_std": 0.3370459909270544,
+      "max_depth_median": 1.0,
+      "avg_backtrack_depth_mean": 1.06,
+      "avg_backtrack_depth_std": 0.1685229954635272,
+      "decisions_mean": 1.12,
+      "decisions_std": 0.3370459909270544,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.4,
+      "max_depth_mean": 1.18,
+      "max_depth_std": 0.41424630354415964,
+      "max_depth_median": 1.0,
+      "avg_backtrack_depth_mean": 1.0906666666666667,
+      "avg_backtrack_depth_std": 0.20870393703362028,
+      "decisions_mean": 1.184,
+      "decisions_std": 0.4267833173871725,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.5,
+      "max_depth_mean": 1.404,
+      "max_depth_std": 0.7434944518959102,
+      "max_depth_median": 1.0,
+      "avg_backtrack_depth_mean": 1.2075333333333333,
+      "avg_backtrack_depth_std": 0.38213715397020015,
+      "decisions_mean": 1.432,
+      "decisions_std": 0.7983583155450941,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.6,
+      "max_depth_mean": 1.892,
+      "max_depth_std": 1.1697589495276368,
+      "max_depth_median": 2.0,
+      "avg_backtrack_depth_mean": 1.4755051282051284,
+      "avg_backtrack_depth_std": 0.6375179548038935,
+      "decisions_mean": 2.104,
+      "decisions_std": 1.7103169296946108,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.65,
+      "max_depth_mean": 2.328,
+      "max_depth_std": 1.4927879956644883,
+      "max_depth_median": 2.0,
+      "avg_backtrack_depth_mean": 1.7152919589988556,
+      "avg_backtrack_depth_std": 0.8098898099917858,
+      "decisions_mean": 2.828,
+      "decisions_std": 2.736131575783592,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.67,
+      "max_depth_mean": 2.604,
+      "max_depth_std": 1.6514187839551784,
+      "max_depth_median": 2.0,
+      "avg_backtrack_depth_mean": 1.8858659849728816,
+      "avg_backtrack_depth_std": 0.9281360946932669,
+      "decisions_mean": 3.408,
+      "decisions_std": 3.2755970448148837,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.7,
+      "max_depth_mean": 3.22,
+      "max_depth_std": 2.1586106642931235,
+      "max_depth_median": 3.0,
+      "avg_backtrack_depth_mean": 2.2451365895441633,
+      "avg_backtrack_depth_std": 1.22937110726304,
+      "decisions_mean": 4.888,
+      "decisions_std": 5.486297111896147,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.75,
+      "max_depth_mean": 4.896,
+      "max_depth_std": 2.7937759394768937,
+      "max_depth_median": 4.0,
+      "avg_backtrack_depth_mean": 3.227205589797418,
+      "avg_backtrack_depth_std": 1.596107848179325,
+      "decisions_mean": 11.448,
+      "decisions_std": 15.681814180763652,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.8,
+      "max_depth_mean": 7.756,
+      "max_depth_std": 3.6954653292921043,
+      "max_depth_median": 8.0,
+      "avg_backtrack_depth_mean": 4.987027565358838,
+      "avg_backtrack_depth_std": 2.240335618479767,
+      "decisions_mean": 40.32,
+      "decisions_std": 59.54461856456887,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.85,
+      "max_depth_mean": 12.388,
+      "max_depth_std": 4.072033398684249,
+      "max_depth_median": 12.0,
+      "avg_backtrack_depth_mean": 7.661185796687441,
+      "avg_backtrack_depth_std": 2.368578696061778,
+      "decisions_mean": 175.388,
+      "decisions_std": 242.456786780655,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.9,
+      "max_depth_mean": 17.756,
+      "max_depth_std": 4.010045386276818,
+      "max_depth_median": 18.0,
+      "avg_backtrack_depth_mean": 10.84872509085705,
+      "avg_backtrack_depth_std": 2.2419530690909264,
+      "decisions_mean": 1043.556,
+      "decisions_std": 1395.6233871872455,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.95,
+      "max_depth_mean": 24.568,
+      "max_depth_std": 3.5481510678098247,
+      "max_depth_median": 24.0,
+      "avg_backtrack_depth_mean": 14.629618752110366,
+      "avg_backtrack_depth_std": 2.058475206790917,
+      "decisions_mean": 6906.932,
+      "decisions_std": 7877.529279626703,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 1.0,
+      "max_depth_mean": 30.252,
+      "max_depth_std": 3.2882360012626832,
+      "max_depth_median": 30.0,
+      "avg_backtrack_depth_mean": 18.32725883599901,
+      "avg_backtrack_depth_std": 1.9527426596104283,
+      "decisions_mean": 26218.648,
+      "decisions_std": 18987.381605163362,
+      "n_instances": 250
+    }
+  ]
+}

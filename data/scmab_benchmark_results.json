@@ -1,0 +1,4584 @@
+{
+  "n100": {
+    "VSIDS": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 543,
+        "conflicts": 443,
+        "time": 0.04611372947692871
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 131,
+        "conflicts": 85,
+        "time": 0.0071637630462646484
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 107,
+        "conflicts": 73,
+        "time": 0.07424187660217285
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 7,
+        "time": 0.001049041748046875
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 308,
+        "conflicts": 224,
+        "time": 0.032273054122924805
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 186,
+        "conflicts": 142,
+        "time": 0.015292167663574219
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 189,
+        "conflicts": 147,
+        "time": 0.018529653549194336
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 357,
+        "conflicts": 270,
+        "time": 0.02367091178894043
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 6,
+        "time": 0.0007479190826416016
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 110,
+        "time": 0.011696100234985352
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 66,
+        "conflicts": 37,
+        "time": 0.0031158924102783203
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 1139,
+        "conflicts": 933,
+        "time": 0.10378718376159668
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 503,
+        "conflicts": 396,
+        "time": 0.054409027099609375
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 464,
+        "conflicts": 363,
+        "time": 0.03894186019897461
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 57,
+        "conflicts": 27,
+        "time": 0.0027358531951904297
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 708,
+        "conflicts": 573,
+        "time": 0.06069684028625488
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 91,
+        "conflicts": 72,
+        "time": 0.005482912063598633
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 13,
+        "time": 0.0013377666473388672
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 109,
+        "conflicts": 78,
+        "time": 0.008392810821533203
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 1070,
+        "conflicts": 883,
+        "time": 0.3878211975097656
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 190,
+        "conflicts": 139,
+        "time": 0.02574896812438965
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 18,
+        "conflicts": 2,
+        "time": 0.00039005279541015625
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 256,
+        "conflicts": 196,
+        "time": 0.020308971405029297
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 127,
+        "conflicts": 90,
+        "time": 0.008339881896972656
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 225,
+        "time": 0.020447969436645508
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 589,
+        "conflicts": 443,
+        "time": 0.043164968490600586
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 142,
+        "conflicts": 111,
+        "time": 0.023828983306884766
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 793,
+        "conflicts": 617,
+        "time": 0.0764000415802002
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 400,
+        "conflicts": 301,
+        "time": 0.02868199348449707
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 73,
+        "conflicts": 47,
+        "time": 0.00350189208984375
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 793,
+        "conflicts": 612,
+        "time": 0.06842517852783203
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 339,
+        "conflicts": 248,
+        "time": 0.023070812225341797
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 215,
+        "conflicts": 163,
+        "time": 0.016689062118530273
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 564,
+        "conflicts": 445,
+        "time": 0.04995083808898926
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 740,
+        "conflicts": 566,
+        "time": 0.06391501426696777
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 383,
+        "conflicts": 303,
+        "time": 0.031187057495117188
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 84,
+        "conflicts": 56,
+        "time": 0.004260063171386719
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 875,
+        "conflicts": 717,
+        "time": 0.08080792427062988
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 15,
+        "conflicts": 0,
+        "time": 0.00033783912658691406
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 310,
+        "conflicts": 241,
+        "time": 0.029732704162597656
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 41,
+        "time": 0.0035130977630615234
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 445,
+        "conflicts": 350,
+        "time": 0.054322004318237305
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 711,
+        "conflicts": 546,
+        "time": 0.06192922592163086
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 802,
+        "conflicts": 605,
+        "time": 0.06881093978881836
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 221,
+        "conflicts": 166,
+        "time": 0.01767587661743164
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 323,
+        "conflicts": 264,
+        "time": 0.025638103485107422
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 292,
+        "conflicts": 218,
+        "time": 0.028660058975219727
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 218,
+        "conflicts": 147,
+        "time": 0.015330791473388672
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 744,
+        "conflicts": 617,
+        "time": 0.07322072982788086
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 26,
+        "conflicts": 1,
+        "time": 0.0004439353942871094
+      }
+    ],
+    "InverseMAB": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 629,
+        "conflicts": 454,
+        "time": 0.04859185218811035
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 49,
+        "time": 0.005224943161010742
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 36,
+        "conflicts": 9,
+        "time": 0.0103759765625
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 37,
+        "conflicts": 12,
+        "time": 0.0029850006103515625
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 138,
+        "conflicts": 89,
+        "time": 0.010790824890136719
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 101,
+        "conflicts": 64,
+        "time": 0.007185697555541992
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 545,
+        "conflicts": 412,
+        "time": 0.0527491569519043
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 782,
+        "conflicts": 610,
+        "time": 0.06922316551208496
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 13,
+        "time": 0.0013811588287353516
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 146,
+        "conflicts": 113,
+        "time": 0.009648799896240234
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 241,
+        "conflicts": 172,
+        "time": 0.01839900016784668
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 602,
+        "conflicts": 499,
+        "time": 0.05034303665161133
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 312,
+        "conflicts": 229,
+        "time": 0.021893978118896484
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 838,
+        "conflicts": 695,
+        "time": 0.09600210189819336
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 148,
+        "conflicts": 98,
+        "time": 0.011828899383544922
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "time": 0.0005297660827636719
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 113,
+        "conflicts": 79,
+        "time": 0.007423877716064453
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 36,
+        "conflicts": 7,
+        "time": 0.0009698867797851562
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 400,
+        "conflicts": 327,
+        "time": 0.03347468376159668
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 508,
+        "conflicts": 384,
+        "time": 0.10507702827453613
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 272,
+        "conflicts": 210,
+        "time": 0.02817702293395996
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 817,
+        "conflicts": 612,
+        "time": 0.15793824195861816
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 38,
+        "conflicts": 21,
+        "time": 0.002808809280395508
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 47,
+        "conflicts": 23,
+        "time": 0.0019960403442382812
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 217,
+        "conflicts": 163,
+        "time": 0.016456127166748047
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 86,
+        "time": 0.007141828536987305
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 257,
+        "conflicts": 177,
+        "time": 0.032269954681396484
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 527,
+        "conflicts": 357,
+        "time": 0.04058122634887695
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 105,
+        "conflicts": 64,
+        "time": 0.0051729679107666016
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "time": 0.0004792213439941406
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 2,
+        "time": 0.0004711151123046875
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 513,
+        "conflicts": 344,
+        "time": 0.03487586975097656
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 79,
+        "conflicts": 38,
+        "time": 0.0034139156341552734
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 763,
+        "conflicts": 563,
+        "time": 0.06741213798522949
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 376,
+        "conflicts": 283,
+        "time": 0.029172182083129883
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 691,
+        "conflicts": 546,
+        "time": 0.056197166442871094
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 25,
+        "conflicts": 3,
+        "time": 0.0005478858947753906
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 219,
+        "conflicts": 158,
+        "time": 0.0206148624420166
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 83,
+        "conflicts": 51,
+        "time": 0.00972294807434082
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 88,
+        "conflicts": 47,
+        "time": 0.0077190399169921875
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 206,
+        "conflicts": 139,
+        "time": 0.016475915908813477
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 48,
+        "conflicts": 20,
+        "time": 0.004350185394287109
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 56,
+        "conflicts": 22,
+        "time": 0.0019328594207763672
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 23,
+        "time": 0.002318859100341797
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 51,
+        "conflicts": 28,
+        "time": 0.0047109127044677734
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 235,
+        "conflicts": 179,
+        "time": 0.0170748233795166
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 97,
+        "conflicts": 55,
+        "time": 0.00850987434387207
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 172,
+        "conflicts": 113,
+        "time": 0.010888338088989258
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 184,
+        "conflicts": 131,
+        "time": 0.012958049774169922
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 89,
+        "conflicts": 52,
+        "time": 0.005056142807006836
+      }
+    ],
+    "InvMAB-VS(0.10)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 368,
+        "conflicts": 234,
+        "time": 0.02387833595275879
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 131,
+        "conflicts": 71,
+        "time": 0.00962209701538086
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 47,
+        "conflicts": 15,
+        "time": 0.008817911148071289
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 37,
+        "conflicts": 10,
+        "time": 0.0012269020080566406
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 152,
+        "conflicts": 99,
+        "time": 0.009335041046142578
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 62,
+        "conflicts": 30,
+        "time": 0.0027468204498291016
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 662,
+        "conflicts": 536,
+        "time": 0.07280206680297852
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 683,
+        "conflicts": 530,
+        "time": 0.05823779106140137
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 70,
+        "conflicts": 46,
+        "time": 0.0038671493530273438
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 173,
+        "conflicts": 137,
+        "time": 0.012286901473999023
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 33,
+        "conflicts": 11,
+        "time": 0.0010249614715576172
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 483,
+        "conflicts": 401,
+        "time": 0.04063725471496582
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 334,
+        "conflicts": 236,
+        "time": 0.024018049240112305
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 483,
+        "conflicts": 371,
+        "time": 0.042572975158691406
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 138,
+        "conflicts": 83,
+        "time": 0.007596731185913086
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "time": 0.0005211830139160156
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 80,
+        "conflicts": 44,
+        "time": 0.004545927047729492
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 43,
+        "conflicts": 12,
+        "time": 0.0012390613555908203
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 462,
+        "conflicts": 355,
+        "time": 0.038542985916137695
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 729,
+        "conflicts": 538,
+        "time": 0.0849771499633789
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 113,
+        "conflicts": 76,
+        "time": 0.011612892150878906
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 354,
+        "conflicts": 257,
+        "time": 0.17552995681762695
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 60,
+        "conflicts": 35,
+        "time": 0.0037980079650878906
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 68,
+        "conflicts": 34,
+        "time": 0.0029866695404052734
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 248,
+        "conflicts": 171,
+        "time": 0.019665241241455078
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 93,
+        "conflicts": 60,
+        "time": 0.005198240280151367
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 206,
+        "conflicts": 133,
+        "time": 0.017694950103759766
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 468,
+        "conflicts": 320,
+        "time": 0.034142255783081055
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 101,
+        "conflicts": 55,
+        "time": 0.004670143127441406
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "time": 0.0004799365997314453
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 36,
+        "conflicts": 3,
+        "time": 0.000576019287109375
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 209,
+        "conflicts": 150,
+        "time": 0.018610000610351562
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 53,
+        "conflicts": 17,
+        "time": 0.0016322135925292969
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 317,
+        "conflicts": 231,
+        "time": 0.026660919189453125
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 542,
+        "conflicts": 391,
+        "time": 0.046099185943603516
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 301,
+        "conflicts": 244,
+        "time": 0.02262091636657715
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 23,
+        "conflicts": 3,
+        "time": 0.0008609294891357422
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 296,
+        "conflicts": 226,
+        "time": 0.026350736618041992
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 102,
+        "conflicts": 67,
+        "time": 0.010246038436889648
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 80,
+        "conflicts": 34,
+        "time": 0.0040740966796875
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 319,
+        "conflicts": 224,
+        "time": 0.020546913146972656
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 26,
+        "conflicts": 4,
+        "time": 0.0007128715515136719
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 75,
+        "conflicts": 30,
+        "time": 0.003988981246948242
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 24,
+        "time": 0.00471806526184082
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 89,
+        "conflicts": 61,
+        "time": 0.007272958755493164
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 309,
+        "conflicts": 241,
+        "time": 0.02138495445251465
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 48,
+        "time": 0.004395961761474609
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 135,
+        "conflicts": 79,
+        "time": 0.010144948959350586
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 129,
+        "conflicts": 94,
+        "time": 0.00920557975769043
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 50,
+        "conflicts": 19,
+        "time": 0.0017437934875488281
+      }
+    ],
+    "SC-MAB(t=0.50)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 366,
+        "conflicts": 279,
+        "time": 0.03769707679748535,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.44751797386865794,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 106,
+        "conflicts": 67,
+        "time": 0.006067991256713867,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5620467010724349,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 9,
+        "time": 0.0013451576232910156,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.17061378672503247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 48,
+        "conflicts": 14,
+        "time": 0.001184701919555664,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.1862079708906349,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 300,
+        "conflicts": 232,
+        "time": 0.022413969039916992,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5077818695337059,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 82,
+        "conflicts": 55,
+        "time": 0.006391048431396484,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5506988554024914,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 744,
+        "conflicts": 578,
+        "time": 0.06496310234069824,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.39715827251196006,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 350,
+        "conflicts": 247,
+        "time": 0.02943587303161621,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.39157901680990004,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 39,
+        "conflicts": 14,
+        "time": 0.001255035400390625,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2731450119882677,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 113,
+        "conflicts": 82,
+        "time": 0.007448911666870117,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.6670057574290043,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 181,
+        "conflicts": 117,
+        "time": 0.009921073913574219,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.43994805289220906,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 543,
+        "conflicts": 436,
+        "time": 0.043154001235961914,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3301232963318462,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 456,
+        "conflicts": 348,
+        "time": 0.035444021224975586,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3872635980736245,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 905,
+        "conflicts": 708,
+        "time": 0.09348773956298828,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4455761707046346,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 146,
+        "conflicts": 93,
+        "time": 0.008204221725463867,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4364337584865715,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "time": 0.000392913818359375,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.051133928571428566,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 79,
+        "conflicts": 57,
+        "time": 0.00449824333190918,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5201404712750752,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 7,
+        "time": 0.0018999576568603516,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.13414382527935603,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 474,
+        "conflicts": 383,
+        "time": 0.04351091384887695,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5444358986348456,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 1328,
+        "conflicts": 1099,
+        "time": 0.1953730583190918,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.41787890336176825,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 162,
+        "conflicts": 114,
+        "time": 0.02626204490661621,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.46329335058868065,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 936,
+        "conflicts": 727,
+        "time": 0.10704302787780762,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.523549916699866,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 41,
+        "conflicts": 22,
+        "time": 0.0020058155059814453,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.25352793675317803,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 40,
+        "conflicts": 15,
+        "time": 0.002991199493408203,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.27642330469866594,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 235,
+        "conflicts": 164,
+        "time": 0.015077829360961914,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.449801579076151,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 95,
+        "time": 0.008459091186523438,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.40960672188060854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 517,
+        "conflicts": 402,
+        "time": 0.041014909744262695,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5124960604033858,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 772,
+        "conflicts": 625,
+        "time": 0.06913304328918457,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3540064893754336,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 112,
+        "conflicts": 69,
+        "time": 0.006101846694946289,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.439506588887628,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "time": 0.001026153564453125,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.00806060606060606,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 2,
+        "time": 0.0003039836883544922,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05229166666666667,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 548,
+        "conflicts": 419,
+        "time": 0.0401148796081543,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.42634905328779055,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 34,
+        "time": 0.0032110214233398438,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3294234268557429,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 475,
+        "conflicts": 362,
+        "time": 0.038130760192871094,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4193689947279914,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 499,
+        "conflicts": 412,
+        "time": 0.044609785079956055,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.6055110173443526,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 723,
+        "conflicts": 584,
+        "time": 0.06151986122131348,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5446063321691069,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 24,
+        "conflicts": 3,
+        "time": 0.0004391670227050781,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05053296703296703,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 500,
+        "conflicts": 389,
+        "time": 0.060246944427490234,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.46013102220827073,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 151,
+        "conflicts": 93,
+        "time": 0.009543895721435547,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.47045992849589663,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 37,
+        "time": 0.003032207489013672,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4052595535393739,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 235,
+        "conflicts": 188,
+        "time": 0.02599811553955078,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5402382538762921,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 43,
+        "conflicts": 14,
+        "time": 0.0012819766998291016,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2104989611456376,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 72,
+        "conflicts": 23,
+        "time": 0.0018770694732666016,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.28134931648474776,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 67,
+        "conflicts": 23,
+        "time": 0.0018439292907714844,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3784656297342915,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 40,
+        "time": 0.0032172203063964844,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3695831865095847,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 427,
+        "conflicts": 347,
+        "time": 0.0332181453704834,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4221668541104494,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 93,
+        "conflicts": 55,
+        "time": 0.0042188167572021484,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4999421263390287,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 136,
+        "conflicts": 95,
+        "time": 0.008362293243408203,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5857886399049735,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 179,
+        "conflicts": 133,
+        "time": 0.01678013801574707,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4994815215444531,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 230,
+        "conflicts": 181,
+        "time": 0.017273902893066406,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3700422636713554,
+        "in_red_cut_at_end": false
+      }
+    ],
+    "SC-MAB(t=0.60)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 366,
+        "conflicts": 279,
+        "time": 0.02680206298828125,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.44751797386865794,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 109,
+        "conflicts": 69,
+        "time": 0.005561113357543945,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.6260884433128405,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 9,
+        "time": 0.001085042953491211,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.17061378672503247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 48,
+        "conflicts": 14,
+        "time": 0.0011730194091796875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.1862079708906349,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 219,
+        "conflicts": 162,
+        "time": 0.014167070388793945,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5111422542475713,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 80,
+        "conflicts": 52,
+        "time": 0.005517005920410156,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5554674877235369,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 1036,
+        "conflicts": 837,
+        "time": 0.10131478309631348,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4813540523546229,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 627,
+        "conflicts": 486,
+        "time": 0.05562114715576172,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.39958663698794566,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 39,
+        "conflicts": 14,
+        "time": 0.0012662410736083984,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2731450119882677,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 143,
+        "conflicts": 109,
+        "time": 0.009168863296508789,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.6228148493764413,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 199,
+        "conflicts": 141,
+        "time": 0.01285409927368164,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5543775882034426,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 727,
+        "conflicts": 579,
+        "time": 0.06224989891052246,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.330296298080737,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 473,
+        "conflicts": 352,
+        "time": 0.038335323333740234,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3505682249440846,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 860,
+        "conflicts": 689,
+        "time": 0.08551597595214844,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.49163366466936925,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 146,
+        "conflicts": 93,
+        "time": 0.007409811019897461,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4364337584865715,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "time": 0.00038933753967285156,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.051133928571428566,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 59,
+        "time": 0.006066322326660156,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4817437625455502,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 7,
+        "time": 0.0007789134979248047,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.13414382527935603,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 587,
+        "conflicts": 494,
+        "time": 0.10291290283203125,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5910140173817162,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 1037,
+        "conflicts": 822,
+        "time": 0.1722729206085205,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.43210339123197866,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 166,
+        "conflicts": 132,
+        "time": 0.015261173248291016,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4911961628750753,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 884,
+        "conflicts": 724,
+        "time": 0.09033679962158203,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.29016247580386106,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 41,
+        "conflicts": 22,
+        "time": 0.00167083740234375,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.25352793675317803,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 40,
+        "conflicts": 15,
+        "time": 0.0018270015716552734,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.27642330469866594,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 292,
+        "conflicts": 201,
+        "time": 0.025798797607421875,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.6058293380561282,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 95,
+        "time": 0.010116100311279297,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.40960672188060854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 122,
+        "conflicts": 87,
+        "time": 0.008553028106689453,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5121823344447247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 657,
+        "conflicts": 544,
+        "time": 0.06159830093383789,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4906270173425009,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 112,
+        "conflicts": 69,
+        "time": 0.004950046539306641,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.439506588887628,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "time": 0.0005500316619873047,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.00806060606060606,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 2,
+        "time": 0.0002989768981933594,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05229166666666667,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 694,
+        "conflicts": 539,
+        "time": 0.06486296653747559,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.38138482487082687,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 34,
+        "time": 0.00392603874206543,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3294234268557429,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 565,
+        "conflicts": 442,
+        "time": 0.04478812217712402,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5371558467595998,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 819,
+        "conflicts": 670,
+        "time": 0.07412409782409668,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4127895364376709,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 539,
+        "conflicts": 437,
+        "time": 0.04479074478149414,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5327353998856881,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 24,
+        "conflicts": 3,
+        "time": 0.0004329681396484375,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05053296703296703,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 183,
+        "conflicts": 125,
+        "time": 0.014423608779907227,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4571761501306821,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 136,
+        "conflicts": 85,
+        "time": 0.006478786468505859,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4903670868075869,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 37,
+        "time": 0.0032110214233398438,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4052595535393739,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 171,
+        "conflicts": 138,
+        "time": 0.01674818992614746,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.604053564543866,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 43,
+        "conflicts": 14,
+        "time": 0.0017139911651611328,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2104989611456376,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 72,
+        "conflicts": 23,
+        "time": 0.0018489360809326172,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.28134931648474776,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 67,
+        "conflicts": 23,
+        "time": 0.0018489360809326172,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3784656297342915,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 40,
+        "time": 0.003326892852783203,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3695831865095847,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 323,
+        "conflicts": 249,
+        "time": 0.02353501319885254,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.48055748928567515,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 46,
+        "time": 0.005733013153076172,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5160592864729946,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 166,
+        "conflicts": 119,
+        "time": 0.01096487045288086,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5938139884068884,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 207,
+        "conflicts": 160,
+        "time": 0.015324115753173828,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5033479227546936,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 87,
+        "time": 0.007547855377197266,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4733077650345418,
+        "in_red_cut_at_end": true
+      }
+    ],
+    "SC-MAB(t=0.70)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 480,
+        "conflicts": 371,
+        "time": 0.03634023666381836,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.43337688035675687,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 114,
+        "conflicts": 68,
+        "time": 0.01223301887512207,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5946195470257248,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 9,
+        "time": 0.03146004676818848,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.17061378672503247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 48,
+        "conflicts": 14,
+        "time": 0.012295961380004883,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.1862079708906349,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 153,
+        "conflicts": 114,
+        "time": 0.009308815002441406,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.516375217881555,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 53,
+        "time": 0.004871845245361328,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5828180617500586,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 923,
+        "conflicts": 771,
+        "time": 0.0979468822479248,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5941549713494995,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 577,
+        "conflicts": 467,
+        "time": 0.05525803565979004,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6166010499923348,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 39,
+        "conflicts": 14,
+        "time": 0.0026738643646240234,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2731450119882677,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 117,
+        "conflicts": 91,
+        "time": 0.008172988891601562,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6608946422932098,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 185,
+        "conflicts": 133,
+        "time": 0.011945962905883789,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6028630523804506,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 523,
+        "conflicts": 446,
+        "time": 0.042813777923583984,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5581849005581467,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 139,
+        "conflicts": 97,
+        "time": 0.010161876678466797,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.557886665060863,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 465,
+        "conflicts": 374,
+        "time": 0.03930997848510742,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.49980277022641356,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 146,
+        "conflicts": 93,
+        "time": 0.008040904998779297,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4364337584865715,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "time": 0.0003876686096191406,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.051133928571428566,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 59,
+        "time": 0.004924297332763672,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4817437625455502,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 7,
+        "time": 0.0007610321044921875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.13414382527935603,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 588,
+        "conflicts": 476,
+        "time": 0.1107180118560791,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.42933682923298216,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 853,
+        "conflicts": 686,
+        "time": 0.10847115516662598,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4579085074356733,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 166,
+        "conflicts": 132,
+        "time": 0.019433975219726562,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4911961628750753,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 1116,
+        "conflicts": 900,
+        "time": 0.13643717765808105,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.42513695799522827,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 41,
+        "conflicts": 22,
+        "time": 0.0015590190887451172,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.25352793675317803,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 40,
+        "conflicts": 15,
+        "time": 0.0015780925750732422,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.27642330469866594,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 202,
+        "time": 0.01981830596923828,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.590922486537937,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 95,
+        "time": 0.013879060745239258,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.40960672188060854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 122,
+        "conflicts": 87,
+        "time": 0.008488893508911133,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5121823344447247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 563,
+        "conflicts": 449,
+        "time": 0.050287723541259766,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4240112924322503,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 112,
+        "conflicts": 69,
+        "time": 0.004956960678100586,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.439506588887628,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "time": 0.0005078315734863281,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.00806060606060606,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 2,
+        "time": 0.0002968311309814453,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05229166666666667,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 204,
+        "time": 0.021022796630859375,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5934197079229235,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 34,
+        "time": 0.002782106399536133,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3294234268557429,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 482,
+        "conflicts": 352,
+        "time": 0.0394597053527832,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6654445051420188,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 594,
+        "conflicts": 473,
+        "time": 0.046103715896606445,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6717204794649002,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 371,
+        "conflicts": 281,
+        "time": 0.02563190460205078,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6134430556369159,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 24,
+        "conflicts": 3,
+        "time": 0.0004279613494873047,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05053296703296703,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 264,
+        "conflicts": 198,
+        "time": 0.01877593994140625,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.6084148516849647,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 136,
+        "conflicts": 85,
+        "time": 0.0077190399169921875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4903670868075869,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 37,
+        "time": 0.004261970520019531,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4052595535393739,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 173,
+        "conflicts": 138,
+        "time": 0.013958215713500977,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6233689492604192,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 43,
+        "conflicts": 14,
+        "time": 0.0018379688262939453,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2104989611456376,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 72,
+        "conflicts": 23,
+        "time": 0.0018551349639892578,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.28134931648474776,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 67,
+        "conflicts": 23,
+        "time": 0.0018439292907714844,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3784656297342915,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 40,
+        "time": 0.0030710697174072266,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3695831865095847,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 444,
+        "conflicts": 358,
+        "time": 0.042510271072387695,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.47469779404134466,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 46,
+        "time": 0.004252195358276367,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5160592864729946,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 140,
+        "conflicts": 102,
+        "time": 0.008537769317626953,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6693925006998869,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 207,
+        "conflicts": 160,
+        "time": 0.013869047164916992,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5033479227546936,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 87,
+        "time": 0.0068988800048828125,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4733077650345418,
+        "in_red_cut_at_end": true
+      }
+    ],
+    "SC-MAB(t=0.80)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 445,
+        "conflicts": 339,
+        "time": 0.033881187438964844,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5124926406922065,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 114,
+        "conflicts": 68,
+        "time": 0.012488842010498047,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5946195470257248,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 4,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 9,
+        "time": 0.011830806732177734,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.17061378672503247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 48,
+        "conflicts": 14,
+        "time": 0.0013179779052734375,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.1862079708906349,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 153,
+        "conflicts": 114,
+        "time": 0.011497020721435547,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.516375217881555,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 53,
+        "time": 0.0037889480590820312,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5828180617500586,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 11,
+        "status": "SAT",
+        "decisions": 923,
+        "conflicts": 771,
+        "time": 0.08504080772399902,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5941549713494995,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 577,
+        "conflicts": 467,
+        "time": 0.05549192428588867,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6166010499923348,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 13,
+        "status": "SAT",
+        "decisions": 39,
+        "conflicts": 14,
+        "time": 0.001631021499633789,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2731450119882677,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 15,
+        "status": "SAT",
+        "decisions": 117,
+        "conflicts": 91,
+        "time": 0.007450103759765625,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6608946422932098,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 185,
+        "conflicts": 133,
+        "time": 0.011304855346679688,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6028630523804506,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 523,
+        "conflicts": 446,
+        "time": 0.06832194328308105,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5581849005581467,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 19,
+        "status": "SAT",
+        "decisions": 139,
+        "conflicts": 97,
+        "time": 0.007721900939941406,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.557886665060863,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 20,
+        "status": "SAT",
+        "decisions": 391,
+        "conflicts": 270,
+        "time": 0.02506709098815918,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5166016147814676,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 22,
+        "status": "SAT",
+        "decisions": 146,
+        "conflicts": 93,
+        "time": 0.00740504264831543,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4364337584865715,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 23,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "time": 0.0007719993591308594,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.051133928571428566,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 25,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 59,
+        "time": 0.004305839538574219,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4817437625455502,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 26,
+        "status": "SAT",
+        "decisions": 35,
+        "conflicts": 7,
+        "time": 0.0008530616760253906,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.13414382527935603,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 30,
+        "status": "SAT",
+        "decisions": 424,
+        "conflicts": 356,
+        "time": 0.04422402381896973,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6060553684276163,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 31,
+        "status": "SAT",
+        "decisions": 352,
+        "conflicts": 267,
+        "time": 0.03531336784362793,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6063940694115438,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 166,
+        "conflicts": 132,
+        "time": 0.017873048782348633,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4911961628750753,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 33,
+        "status": "SAT",
+        "decisions": 358,
+        "conflicts": 272,
+        "time": 0.027898788452148438,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6315038778848481,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 41,
+        "conflicts": 22,
+        "time": 0.002869844436645508,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.25352793675317803,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 36,
+        "status": "SAT",
+        "decisions": 40,
+        "conflicts": 15,
+        "time": 0.0016710758209228516,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.27642330469866594,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 202,
+        "time": 0.018796205520629883,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.590922486537937,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 38,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 95,
+        "time": 0.009922027587890625,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.40960672188060854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 40,
+        "status": "SAT",
+        "decisions": 122,
+        "conflicts": 87,
+        "time": 0.0075571537017822266,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5121823344447247,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 46,
+        "status": "SAT",
+        "decisions": 371,
+        "conflicts": 314,
+        "time": 0.03131389617919922,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5863606296379067,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 47,
+        "status": "SAT",
+        "decisions": 112,
+        "conflicts": 69,
+        "time": 0.006335020065307617,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.439506588887628,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 48,
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "time": 0.0006060600280761719,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.00806060606060606,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 49,
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 2,
+        "time": 0.0002989768981933594,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05229166666666667,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 54,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 204,
+        "time": 0.01942610740661621,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5934197079229235,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 56,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 34,
+        "time": 0.0027549266815185547,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3294234268557429,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 59,
+        "status": "SAT",
+        "decisions": 482,
+        "conflicts": 352,
+        "time": 0.03439927101135254,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6654445051420188,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 60,
+        "status": "SAT",
+        "decisions": 594,
+        "conflicts": 473,
+        "time": 0.0488886833190918,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6717204794649002,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 69,
+        "status": "SAT",
+        "decisions": 371,
+        "conflicts": 281,
+        "time": 0.024920940399169922,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6134430556369159,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 70,
+        "status": "SAT",
+        "decisions": 24,
+        "conflicts": 3,
+        "time": 0.0004279613494873047,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.05053296703296703,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 71,
+        "status": "SAT",
+        "decisions": 257,
+        "conflicts": 189,
+        "time": 0.024791717529296875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6865973627236472,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 72,
+        "status": "SAT",
+        "decisions": 136,
+        "conflicts": 85,
+        "time": 0.0064618587493896484,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4903670868075869,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 74,
+        "status": "SAT",
+        "decisions": 74,
+        "conflicts": 37,
+        "time": 0.002949237823486328,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4052595535393739,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 76,
+        "status": "SAT",
+        "decisions": 173,
+        "conflicts": 138,
+        "time": 0.01690196990966797,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6233689492604192,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 77,
+        "status": "SAT",
+        "decisions": 43,
+        "conflicts": 14,
+        "time": 0.0014910697937011719,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.2104989611456376,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 78,
+        "status": "SAT",
+        "decisions": 72,
+        "conflicts": 23,
+        "time": 0.001850128173828125,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.28134931648474776,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 86,
+        "status": "SAT",
+        "decisions": 67,
+        "conflicts": 23,
+        "time": 0.0018377304077148438,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3784656297342915,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 88,
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 40,
+        "time": 0.003064870834350586,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.3695831865095847,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 89,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 234,
+        "time": 0.020050048828125,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5117776580609092,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 92,
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 46,
+        "time": 0.0037708282470703125,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5160592864729946,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 94,
+        "status": "SAT",
+        "decisions": 140,
+        "conflicts": 102,
+        "time": 0.010325908660888672,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6693925006998869,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 95,
+        "status": "SAT",
+        "decisions": 207,
+        "conflicts": 160,
+        "time": 0.015234708786010742,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5033479227546936,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 97,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 87,
+        "time": 0.01163482666015625,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4733077650345418,
+        "in_red_cut_at_end": true
+      }
+    ]
+  },
+  "n150": {
+    "VSIDS": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 5674,
+        "conflicts": 4631,
+        "time": 1.1958279609680176
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 1817,
+        "conflicts": 1449,
+        "time": 0.474498987197876
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 80,
+        "conflicts": 50,
+        "time": 0.005203962326049805
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 1384,
+        "conflicts": 1061,
+        "time": 0.15766000747680664
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 6407,
+        "conflicts": 5181,
+        "time": 1.5055711269378662
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 88,
+        "time": 0.009975910186767578
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 2766,
+        "conflicts": 2110,
+        "time": 0.36207103729248047
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 3525,
+        "conflicts": 2757,
+        "time": 0.7566957473754883
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 2208,
+        "conflicts": 1749,
+        "time": 0.3882720470428467
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 4399,
+        "conflicts": 3540,
+        "time": 0.78855299949646
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 2074,
+        "conflicts": 1674,
+        "time": 0.29502296447753906
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 3292,
+        "conflicts": 2611,
+        "time": 0.5197768211364746
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 1600,
+        "conflicts": 1256,
+        "time": 0.18364310264587402
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 2268,
+        "conflicts": 1896,
+        "time": 0.42391228675842285
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 326,
+        "conflicts": 233,
+        "time": 0.031614065170288086
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 4113,
+        "conflicts": 3271,
+        "time": 0.7076680660247803
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 311,
+        "conflicts": 228,
+        "time": 0.026323318481445312
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 3721,
+        "conflicts": 2966,
+        "time": 0.7194530963897705
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 9191,
+        "conflicts": 7587,
+        "time": 2.6240758895874023
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 10550,
+        "conflicts": 8642,
+        "time": 3.2706408500671387
+      }
+    ],
+    "InverseMAB": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 126,
+        "conflicts": 76,
+        "time": 0.007998943328857422
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 4716,
+        "conflicts": 3749,
+        "time": 1.043837070465088
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 306,
+        "conflicts": 229,
+        "time": 0.033486127853393555
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 3277,
+        "conflicts": 2542,
+        "time": 0.5928280353546143
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 880,
+        "conflicts": 588,
+        "time": 0.09529399871826172
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 1415,
+        "conflicts": 1045,
+        "time": 0.17652201652526855
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 52,
+        "conflicts": 10,
+        "time": 0.0016469955444335938
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 961,
+        "conflicts": 665,
+        "time": 0.10132384300231934
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 3109,
+        "conflicts": 2405,
+        "time": 0.5430281162261963
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 623,
+        "conflicts": 470,
+        "time": 0.059400081634521484
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 4831,
+        "conflicts": 3878,
+        "time": 1.019679069519043
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 142,
+        "conflicts": 66,
+        "time": 0.00798797607421875
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 828,
+        "conflicts": 589,
+        "time": 0.08475399017333984
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 1157,
+        "conflicts": 841,
+        "time": 0.13086795806884766
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 585,
+        "conflicts": 410,
+        "time": 0.053778886795043945
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 3515,
+        "conflicts": 2673,
+        "time": 0.5551159381866455
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 2750,
+        "conflicts": 2106,
+        "time": 0.3895580768585205
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 388,
+        "conflicts": 283,
+        "time": 0.03423786163330078
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 6447,
+        "conflicts": 5131,
+        "time": 1.678312063217163
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 9718,
+        "conflicts": 7516,
+        "time": 2.8089170455932617
+      }
+    ],
+    "InvMAB-VS(0.10)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 2,
+        "time": 0.0007989406585693359
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 2845,
+        "conflicts": 2110,
+        "time": 0.40196990966796875
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 469,
+        "conflicts": 331,
+        "time": 0.04358100891113281
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 1545,
+        "conflicts": 1167,
+        "time": 0.1900651454925537
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 102,
+        "conflicts": 48,
+        "time": 0.00648188591003418
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 6541,
+        "conflicts": 5136,
+        "time": 1.4444260597229004
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 96,
+        "conflicts": 36,
+        "time": 0.004741191864013672
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 1820,
+        "conflicts": 1376,
+        "time": 0.2401289939880371
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 675,
+        "conflicts": 483,
+        "time": 0.06975317001342773
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 4082,
+        "conflicts": 3139,
+        "time": 0.6898801326751709
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 1665,
+        "conflicts": 1304,
+        "time": 0.23905730247497559
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 243,
+        "conflicts": 139,
+        "time": 0.01737189292907715
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 166,
+        "conflicts": 95,
+        "time": 0.01741623878479004
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 2705,
+        "conflicts": 2005,
+        "time": 0.4258880615234375
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 764,
+        "conflicts": 559,
+        "time": 0.08153200149536133
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 2273,
+        "conflicts": 1760,
+        "time": 0.3860948085784912
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 4725,
+        "conflicts": 3616,
+        "time": 0.8974018096923828
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 1609,
+        "conflicts": 1228,
+        "time": 0.19988298416137695
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 902,
+        "conflicts": 662,
+        "time": 0.10386919975280762
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 5628,
+        "conflicts": 4457,
+        "time": 1.198326826095581
+      }
+    ],
+    "SC-MAB(t=0.50)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 1523,
+        "conflicts": 1183,
+        "time": 0.21756815910339355,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3960420590650811,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 5009,
+        "conflicts": 3955,
+        "time": 1.1447539329528809,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.32178693899123073,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 299,
+        "conflicts": 216,
+        "time": 0.026863813400268555,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4462727649138133,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 1291,
+        "conflicts": 970,
+        "time": 0.16090989112854004,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3736974633099858,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 144,
+        "conflicts": 92,
+        "time": 0.01108694076538086,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4626013624058291,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 244,
+        "conflicts": 157,
+        "time": 0.018907785415649414,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4124492127995824,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 52,
+        "conflicts": 13,
+        "time": 0.0023038387298583984,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.22179287834577854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 1619,
+        "conflicts": 1223,
+        "time": 0.20082998275756836,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.32710633895556596,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 4229,
+        "conflicts": 3381,
+        "time": 0.821110725402832,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.35943419273856736,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 582,
+        "conflicts": 423,
+        "time": 0.05729985237121582,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.49387852363371537,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 1621,
+        "conflicts": 1272,
+        "time": 0.2223660945892334,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3596173958051039,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 66,
+        "time": 0.007928133010864258,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.45368836181867767,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 131,
+        "conflicts": 67,
+        "time": 0.017392873764038086,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.49336550792157513,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 304,
+        "conflicts": 206,
+        "time": 0.023893117904663086,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4223933204713436,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 819,
+        "conflicts": 561,
+        "time": 0.08355903625488281,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.339061453949842,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 3363,
+        "conflicts": 2659,
+        "time": 0.5818519592285156,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3899694172138747,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 6423,
+        "conflicts": 5223,
+        "time": 1.578690767288208,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.2696000476777216,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 1600,
+        "conflicts": 1279,
+        "time": 0.21612095832824707,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.33458647963376476,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 315,
+        "conflicts": 216,
+        "time": 0.026057958602905273,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.49755118195606624,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 2567,
+        "conflicts": 2017,
+        "time": 0.3803539276123047,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.217572211719339,
+        "in_red_cut_at_end": false
+      }
+    ],
+    "SC-MAB(t=0.60)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 201,
+        "conflicts": 138,
+        "time": 0.017237186431884766,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.510746020348413,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 5669,
+        "conflicts": 4491,
+        "time": 1.2633130550384521,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3840612177248369,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 728,
+        "conflicts": 530,
+        "time": 0.07533097267150879,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4596960601672845,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 1777,
+        "conflicts": 1394,
+        "time": 0.241318941116333,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.33457050523183013,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 135,
+        "conflicts": 86,
+        "time": 0.011150836944580078,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.46182515302910876,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 403,
+        "conflicts": 270,
+        "time": 0.032463788986206055,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4964237474646259,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 52,
+        "conflicts": 13,
+        "time": 0.0016510486602783203,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.22179287834577854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 859,
+        "conflicts": 604,
+        "time": 0.07949113845825195,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.23213364722212546,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 2105,
+        "conflicts": 1632,
+        "time": 0.34201598167419434,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.30927398180991145,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 860,
+        "conflicts": 661,
+        "time": 0.09813785552978516,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.495823168889221,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 746,
+        "conflicts": 571,
+        "time": 0.07208514213562012,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.46923769912616503,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 66,
+        "time": 0.00807499885559082,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.45368836181867767,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 158,
+        "conflicts": 79,
+        "time": 0.01128387451171875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5377752392155563,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 1265,
+        "conflicts": 947,
+        "time": 0.13223791122436523,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.2909122796880479,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 360,
+        "conflicts": 233,
+        "time": 0.03066396713256836,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4581980605920698,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 1602,
+        "conflicts": 1233,
+        "time": 0.19123506546020508,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3830092684869779,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 6370,
+        "conflicts": 5179,
+        "time": 1.52461576461792,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.31052507115957506,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 4492,
+        "conflicts": 3471,
+        "time": 0.835892915725708,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.29196520480259325,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 890,
+        "conflicts": 676,
+        "time": 0.10905289649963379,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4672712248781374,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 2583,
+        "conflicts": 2124,
+        "time": 0.38898706436157227,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4394158785425162,
+        "in_red_cut_at_end": false
+      }
+    ],
+    "SC-MAB(t=0.70)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 201,
+        "conflicts": 138,
+        "time": 0.02466297149658203,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.510746020348413,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 2431,
+        "conflicts": 1956,
+        "time": 0.438992977142334,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4960415150499936,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 179,
+        "time": 0.019388198852539062,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5266431092745681,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 1878,
+        "conflicts": 1519,
+        "time": 0.27115392684936523,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5631931238759992,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 135,
+        "conflicts": 86,
+        "time": 0.009531021118164062,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.46182515302910876,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 834,
+        "conflicts": 632,
+        "time": 0.09236598014831543,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.4139730377015614,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 52,
+        "conflicts": 13,
+        "time": 0.0016448497772216797,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.22179287834577854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 3304,
+        "conflicts": 2554,
+        "time": 0.579509973526001,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.30111613836560375,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 931,
+        "conflicts": 743,
+        "time": 0.11482691764831543,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6232799939102217,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 5510,
+        "conflicts": 4481,
+        "time": 1.1229887008666992,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.33214745758367825,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 1530,
+        "conflicts": 1148,
+        "time": 0.19974827766418457,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3546361872796287,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 66,
+        "time": 0.007876157760620117,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.45368836181867767,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 158,
+        "conflicts": 79,
+        "time": 0.019542694091796875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5377752392155563,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 2159,
+        "conflicts": 1805,
+        "time": 0.3408222198486328,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5246965494264657,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 922,
+        "conflicts": 660,
+        "time": 0.08906388282775879,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.3979086399439339,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 3194,
+        "conflicts": 2551,
+        "time": 0.5349528789520264,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.273977624719436,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 2873,
+        "conflicts": 2304,
+        "time": 0.492387056350708,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.2765178169705703,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 1167,
+        "conflicts": 946,
+        "time": 0.14594006538391113,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5673067892660191,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 1166,
+        "conflicts": 922,
+        "time": 0.13916683197021484,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4962320760782928,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 5167,
+        "conflicts": 4247,
+        "time": 1.6207060813903809,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.34281884826332193,
+        "in_red_cut_at_end": false
+      }
+    ],
+    "SC-MAB(t=0.80)": [
+      {
+        "seed": 1,
+        "status": "SAT",
+        "decisions": 201,
+        "conflicts": 138,
+        "time": 0.017189741134643555,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.510746020348413,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 2,
+        "status": "SAT",
+        "decisions": 2431,
+        "conflicts": 1956,
+        "time": 0.4336550235748291,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4960415150499936,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 3,
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 179,
+        "time": 0.01990818977355957,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5266431092745681,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 5,
+        "status": "SAT",
+        "decisions": 1878,
+        "conflicts": 1519,
+        "time": 0.27690601348876953,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5631931238759992,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 6,
+        "status": "SAT",
+        "decisions": 135,
+        "conflicts": 86,
+        "time": 0.009245872497558594,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.46182515302910876,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 8,
+        "status": "SAT",
+        "decisions": 4228,
+        "conflicts": 3667,
+        "time": 0.9141392707824707,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5452727865914223,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 9,
+        "status": "SAT",
+        "decisions": 52,
+        "conflicts": 13,
+        "time": 0.00164031982421875,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.22179287834577854,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 12,
+        "status": "SAT",
+        "decisions": 2976,
+        "conflicts": 2436,
+        "time": 0.500128984451294,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5140874580860155,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 16,
+        "status": "SAT",
+        "decisions": 931,
+        "conflicts": 743,
+        "time": 0.10788297653198242,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6232799939102217,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 17,
+        "status": "SAT",
+        "decisions": 5739,
+        "conflicts": 4821,
+        "time": 1.327165126800537,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6831376586942055,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 18,
+        "status": "SAT",
+        "decisions": 1546,
+        "conflicts": 1213,
+        "time": 0.20714282989501953,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6552029122981218,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 27,
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 66,
+        "time": 0.01154470443725586,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.45368836181867767,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 32,
+        "status": "SAT",
+        "decisions": 158,
+        "conflicts": 79,
+        "time": 0.00886392593383789,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5377752392155563,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 34,
+        "status": "SAT",
+        "decisions": 3040,
+        "conflicts": 2730,
+        "time": 0.6206798553466797,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5930949376849737,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 35,
+        "status": "SAT",
+        "decisions": 1012,
+        "conflicts": 741,
+        "time": 0.09624409675598145,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.44430087922636513,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 37,
+        "status": "SAT",
+        "decisions": 2106,
+        "conflicts": 1752,
+        "time": 0.3459811210632324,
+        "dissolves": 1,
+        "recuts": 0,
+        "final_cfi": 0.5359448282785914,
+        "in_red_cut_at_end": false
+      },
+      {
+        "seed": 39,
+        "status": "SAT",
+        "decisions": 3944,
+        "conflicts": 3299,
+        "time": 0.7527379989624023,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.6039378303863016,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 41,
+        "status": "SAT",
+        "decisions": 1167,
+        "conflicts": 946,
+        "time": 0.15071392059326172,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5673067892660191,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 42,
+        "status": "SAT",
+        "decisions": 1166,
+        "conflicts": 922,
+        "time": 0.14177513122558594,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.4962320760782928,
+        "in_red_cut_at_end": true
+      },
+      {
+        "seed": 44,
+        "status": "SAT",
+        "decisions": 2427,
+        "conflicts": 2083,
+        "time": 0.9503171443939209,
+        "dissolves": 0,
+        "recuts": 0,
+        "final_cfi": 0.5463477278366501,
+        "in_red_cut_at_end": true
+      }
+    ]
+  }
+}

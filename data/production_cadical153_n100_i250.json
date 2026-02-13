@@ -1,0 +1,88 @@
+{
+  "solver": "CaDiCaL153",
+  "n_vars": 100,
+  "n_instances": 250,
+  "alpha": 4.26,
+  "data": [
+    {
+      "epsilon": 0.0,
+      "decisions_mean": 1.028,
+      "decisions_std": 0.16497272501841023,
+      "decisions_median": 1.0,
+      "time_ms_mean": 0.14138317108154297,
+      "time_ms_std": 0.054510527732729665,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.2,
+      "decisions_mean": 1.052,
+      "decisions_std": 0.2220270253820467,
+      "decisions_median": 1.0,
+      "time_ms_mean": 0.14152145385742188,
+      "time_ms_std": 0.01962948528872176,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.4,
+      "decisions_mean": 1.168,
+      "decisions_std": 0.460191264584629,
+      "decisions_median": 1.0,
+      "time_ms_mean": 0.15313053131103516,
+      "time_ms_std": 0.04895880085920296,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.6,
+      "decisions_mean": 1.688,
+      "decisions_std": 0.9667760857613308,
+      "decisions_median": 1.0,
+      "time_ms_mean": 0.15966224670410156,
+      "time_ms_std": 0.026607894142735945,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.7,
+      "decisions_mean": 2.716,
+      "decisions_std": 1.800928649336225,
+      "decisions_median": 2.0,
+      "time_ms_mean": 0.16151905059814453,
+      "time_ms_std": 0.03038469119061636,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.8,
+      "decisions_mean": 7.052,
+      "decisions_std": 4.840794976034412,
+      "decisions_median": 6.0,
+      "time_ms_mean": 0.1687164306640625,
+      "time_ms_std": 0.023509982188142754,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.9,
+      "decisions_mean": 48.208,
+      "decisions_std": 27.690372622989386,
+      "decisions_median": 44.0,
+      "time_ms_mean": 0.2886066436767578,
+      "time_ms_std": 0.09471330962078112,
+      "sat_percent": 0.8,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 1.0,
+      "decisions_mean": 569.584,
+      "decisions_std": 328.6891707130005,
+      "decisions_median": 578.5,
+      "time_ms_mean": 2.1005725860595703,
+      "time_ms_std": 1.2379974802118325,
+      "sat_percent": 48.8,
+      "n_instances": 250
+    }
+  ]
+}

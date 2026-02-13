@@ -1,0 +1,245 @@
+{
+  "materials": [
+    {
+      "name": "SiO2",
+      "coordination": 2.4,
+      "epsilon": 0.8,
+      "observed": 0.77,
+      "predicted": 0.658,
+      "error": 0.11199999999999999,
+      "category": "oxide"
+    },
+    {
+      "name": "GeO2",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.67,
+      "predicted": 0.5917,
+      "error": 0.07830000000000004,
+      "category": "oxide"
+    },
+    {
+      "name": "B2O3",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.6,
+      "predicted": 0.5917,
+      "error": 0.008299999999999974,
+      "category": "oxide"
+    },
+    {
+      "name": "As2S3",
+      "coordination": 2.4,
+      "epsilon": 0.8,
+      "observed": 0.64,
+      "predicted": 0.678,
+      "error": 0.038000000000000034,
+      "category": "chalcogenide"
+    },
+    {
+      "name": "As2Se3",
+      "coordination": 2.4,
+      "epsilon": 0.8,
+      "observed": 0.62,
+      "predicted": 0.678,
+      "error": 0.05800000000000005,
+      "category": "chalcogenide"
+    },
+    {
+      "name": "GeSe2",
+      "coordination": 2.67,
+      "epsilon": 0.89,
+      "observed": 0.68,
+      "predicted": 0.7239,
+      "error": 0.04389999999999994,
+      "category": "chalcogenide"
+    },
+    {
+      "name": "Na2O-SiO2 (30%)",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.59,
+      "predicted": 0.5917,
+      "error": 0.0017000000000000348,
+      "category": "oxide"
+    },
+    {
+      "name": "K2O-SiO2 (20%)",
+      "coordination": 2.1,
+      "epsilon": 0.7,
+      "observed": 0.61,
+      "predicted": 0.607,
+      "error": 0.0030000000000000027,
+      "category": "oxide"
+    },
+    {
+      "name": "CaO-Al2O3-SiO2",
+      "coordination": 2.5,
+      "epsilon": 0.83,
+      "observed": 0.72,
+      "predicted": 0.6733,
+      "error": 0.046699999999999964,
+      "category": "oxide"
+    },
+    {
+      "name": "PbO-SiO2",
+      "coordination": 1.8,
+      "epsilon": 0.6,
+      "observed": 0.57,
+      "predicted": 0.556,
+      "error": 0.013999999999999901,
+      "category": "oxide"
+    },
+    {
+      "name": "ZnCl2",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.55,
+      "predicted": 0.55,
+      "error": 0.0,
+      "category": "halide"
+    },
+    {
+      "name": "BeF2",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.64,
+      "predicted": 0.55,
+      "error": 0.08999999999999997,
+      "category": "halide"
+    },
+    {
+      "name": "Zr-Cu-Al (BMG)",
+      "coordination": 2.8,
+      "epsilon": 0.93,
+      "observed": 0.66,
+      "predicted": 0.6743,
+      "error": 0.01429999999999998,
+      "category": "metallic"
+    },
+    {
+      "name": "Pd-Ni-P (BMG)",
+      "coordination": 2.6,
+      "epsilon": 0.87,
+      "observed": 0.65,
+      "predicted": 0.6436999999999999,
+      "error": 0.006300000000000083,
+      "category": "metallic"
+    },
+    {
+      "name": "Fe-B-Si",
+      "coordination": 2.4,
+      "epsilon": 0.8,
+      "observed": 0.63,
+      "predicted": 0.608,
+      "error": 0.02200000000000002,
+      "category": "metallic"
+    },
+    {
+      "name": "La-Al-Ni",
+      "coordination": 2.5,
+      "epsilon": 0.83,
+      "observed": 0.67,
+      "predicted": 0.6233,
+      "error": 0.046700000000000075,
+      "category": "metallic"
+    },
+    {
+      "name": "Mg-Cu-Y",
+      "coordination": 2.7,
+      "epsilon": 0.9,
+      "observed": 0.69,
+      "predicted": 0.659,
+      "error": 0.030999999999999917,
+      "category": "metallic"
+    },
+    {
+      "name": "Glycerol",
+      "coordination": 2.2,
+      "epsilon": 0.73,
+      "observed": 0.62,
+      "predicted": 0.6223000000000001,
+      "error": 0.0023000000000000798,
+      "category": "organic"
+    },
+    {
+      "name": "o-Terphenyl",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.65,
+      "predicted": 0.5917,
+      "error": 0.05830000000000002,
+      "category": "organic"
+    },
+    {
+      "name": "Salol",
+      "coordination": 1.9,
+      "epsilon": 0.63,
+      "observed": 0.63,
+      "predicted": 0.5713,
+      "error": 0.058699999999999974,
+      "category": "organic"
+    },
+    {
+      "name": "Propylene carbonate",
+      "coordination": 2.1,
+      "epsilon": 0.7,
+      "observed": 0.6,
+      "predicted": 0.607,
+      "error": 0.007000000000000006,
+      "category": "organic"
+    },
+    {
+      "name": "Chalcogenide Ge-As-Se",
+      "coordination": 2.5,
+      "epsilon": 0.83,
+      "observed": 0.7,
+      "predicted": 0.6933,
+      "error": 0.006699999999999928,
+      "category": "chalcogenide"
+    },
+    {
+      "name": "P2O5",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.58,
+      "predicted": 0.5917,
+      "error": 0.011700000000000044,
+      "category": "oxide"
+    },
+    {
+      "name": "V2O5-P2O5",
+      "coordination": 2.2,
+      "epsilon": 0.73,
+      "observed": 0.62,
+      "predicted": 0.6223000000000001,
+      "error": 0.0023000000000000798,
+      "category": "oxide"
+    },
+    {
+      "name": "TeO2",
+      "coordination": 2.0,
+      "epsilon": 0.67,
+      "observed": 0.59,
+      "predicted": 0.5917,
+      "error": 0.0017000000000000348,
+      "category": "oxide"
+    }
+  ],
+  "metrics": {
+    "R": 0.6462192159775163,
+    "MAE": 3.0516000000000005,
+    "n_materials": 25
+  },
+  "model": {
+    "intercept": 0.25,
+    "slope": 0.51,
+    "corrections": {
+      "oxide": 0.0,
+      "metallic": -0.05,
+      "chalcogenide": 0.02,
+      "organic": 0.0,
+      "halide": -0.08
+    }
+  }
+}

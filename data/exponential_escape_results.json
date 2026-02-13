@@ -1,0 +1,157 @@
+{
+  "configuration": {
+    "problem_sizes": [
+      100,
+      200,
+      300
+    ],
+    "epsilon_values": [
+      0.0,
+      0.5,
+      0.67,
+      0.8,
+      1.0
+    ],
+    "instances_per_config": 20,
+    "max_decisions_per_run": 100,
+    "max_restarts": 1000
+  },
+  "escape_data": [
+    {
+      "n": 100,
+      "epsilon": 0.0,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 100,
+      "epsilon": 0.5,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 100,
+      "epsilon": 0.67,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 100,
+      "epsilon": 0.8,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 100,
+      "epsilon": 1.0,
+      "escape_probability": 0.5,
+      "cliff_magnitude": 3.6460000000000004,
+      "mean_restarts": 500.5,
+      "solved_count": 10,
+      "total_count": 20
+    },
+    {
+      "n": 200,
+      "epsilon": 0.0,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 200,
+      "epsilon": 0.5,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 200,
+      "epsilon": 0.67,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 200,
+      "epsilon": 0.8,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 200,
+      "epsilon": 1.0,
+      "escape_probability": 0.5,
+      "cliff_magnitude": 90.62200000000001,
+      "mean_restarts": 500.5,
+      "solved_count": 10,
+      "total_count": 20
+    },
+    {
+      "n": 300,
+      "epsilon": 0.0,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 300,
+      "epsilon": 0.5,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 300,
+      "epsilon": 0.67,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 300,
+      "epsilon": 0.8,
+      "escape_probability": 0.0,
+      "cliff_magnitude": NaN,
+      "mean_restarts": 1000.0,
+      "solved_count": 0,
+      "total_count": 20
+    },
+    {
+      "n": 300,
+      "epsilon": 1.0,
+      "escape_probability": 0.55,
+      "cliff_magnitude": 13746.546363636364,
+      "mean_restarts": 6.4,
+      "solved_count": 11,
+      "total_count": 20
+    }
+  ],
+  "exponential_fits": {}
+}

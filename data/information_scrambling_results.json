@@ -1,0 +1,152 @@
+{
+  "problem_sizes": [
+    50,
+    75,
+    100,
+    150,
+    200
+  ],
+  "epsilon": 0.67,
+  "instances": 20,
+  "measurements": [
+    {
+      "n": 50,
+      "mean_decorrelation_time": 13.0,
+      "std_decorrelation_time": 0.0,
+      "decorrelation_times": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ]
+    },
+    {
+      "n": 75,
+      "mean_decorrelation_time": 19.0,
+      "std_decorrelation_time": 0.0,
+      "decorrelation_times": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "n": 100,
+      "mean_decorrelation_time": 26.0,
+      "std_decorrelation_time": 0.0,
+      "decorrelation_times": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "n": 150,
+      "mean_decorrelation_time": 38.0,
+      "std_decorrelation_time": 0.0,
+      "decorrelation_times": [
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38
+      ]
+    },
+    {
+      "n": 200,
+      "mean_decorrelation_time": 51.0,
+      "std_decorrelation_time": 0.0,
+      "decorrelation_times": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ]
+    }
+  ],
+  "power_law_fit": {
+    "alpha": 0.9486578713290543,
+    "interpretation": "black hole (n log n)"
+  }
+}

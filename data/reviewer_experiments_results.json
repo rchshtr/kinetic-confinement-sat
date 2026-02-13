@@ -1,0 +1,5072 @@
+{
+  "exp2_hardness": [
+    {
+      "n": 100,
+      "seed": 0,
+      "depth": 0.27,
+      "decisions": 315,
+      "conflicts": 287,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 1,
+      "depth": 0.25,
+      "decisions": 81,
+      "conflicts": 66,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 2,
+      "depth": 0.34,
+      "decisions": 449,
+      "conflicts": 407,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 4,
+      "depth": 0.32,
+      "decisions": 136,
+      "conflicts": 102,
+      "restarts": 1
+    },
+    {
+      "n": 100,
+      "seed": 5,
+      "depth": 0.3,
+      "decisions": 118,
+      "conflicts": 100,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 10,
+      "depth": 0.31,
+      "decisions": 620,
+      "conflicts": 563,
+      "restarts": 3
+    },
+    {
+      "n": 100,
+      "seed": 12,
+      "depth": 0.28,
+      "decisions": 34,
+      "conflicts": 15,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 13,
+      "depth": 0.43,
+      "decisions": 151,
+      "conflicts": 128,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 14,
+      "depth": 0.28,
+      "decisions": 680,
+      "conflicts": 474,
+      "restarts": 42
+    },
+    {
+      "n": 100,
+      "seed": 15,
+      "depth": 0.22,
+      "decisions": 456,
+      "conflicts": 378,
+      "restarts": 11
+    },
+    {
+      "n": 100,
+      "seed": 17,
+      "depth": 0.28,
+      "decisions": 145,
+      "conflicts": 118,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 18,
+      "depth": 0.35,
+      "decisions": 91,
+      "conflicts": 62,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 19,
+      "depth": 0.41,
+      "decisions": 133,
+      "conflicts": 110,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 22,
+      "depth": 0.25,
+      "decisions": 146,
+      "conflicts": 125,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 24,
+      "depth": 0.32,
+      "decisions": 605,
+      "conflicts": 493,
+      "restarts": 20
+    },
+    {
+      "n": 100,
+      "seed": 27,
+      "depth": 0.28,
+      "decisions": 210,
+      "conflicts": 179,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 29,
+      "depth": 0.3,
+      "decisions": 150,
+      "conflicts": 132,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 30,
+      "depth": 0.31,
+      "decisions": 502,
+      "conflicts": 457,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 32,
+      "depth": 0.36,
+      "decisions": 269,
+      "conflicts": 240,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 34,
+      "depth": 0.3,
+      "decisions": 1046,
+      "conflicts": 873,
+      "restarts": 23
+    },
+    {
+      "n": 100,
+      "seed": 35,
+      "depth": 0.33,
+      "decisions": 440,
+      "conflicts": 393,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 36,
+      "depth": 0.23,
+      "decisions": 395,
+      "conflicts": 356,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 37,
+      "depth": 0.31,
+      "decisions": 137,
+      "conflicts": 107,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 38,
+      "depth": 0.22,
+      "decisions": 291,
+      "conflicts": 266,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 40,
+      "depth": 0.33,
+      "decisions": 83,
+      "conflicts": 53,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 41,
+      "depth": 0.37,
+      "decisions": 750,
+      "conflicts": 479,
+      "restarts": 34
+    },
+    {
+      "n": 100,
+      "seed": 42,
+      "depth": 0.26,
+      "decisions": 613,
+      "conflicts": 473,
+      "restarts": 28
+    },
+    {
+      "n": 100,
+      "seed": 44,
+      "depth": 0.29,
+      "decisions": 190,
+      "conflicts": 169,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 45,
+      "depth": 0.32,
+      "decisions": 588,
+      "conflicts": 474,
+      "restarts": 14
+    },
+    {
+      "n": 100,
+      "seed": 46,
+      "depth": 0.25,
+      "decisions": 445,
+      "conflicts": 403,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 47,
+      "depth": 0.35,
+      "decisions": 519,
+      "conflicts": 477,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 48,
+      "depth": 0.25,
+      "decisions": 322,
+      "conflicts": 285,
+      "restarts": 0
+    },
+    {
+      "n": 100,
+      "seed": 49,
+      "depth": 0.33,
+      "decisions": 447,
+      "conflicts": 404,
+      "restarts": 0
+    },
+    {
+      "n": 200,
+      "seed": 0,
+      "depth": 0.275,
+      "decisions": 14493,
+      "conflicts": 10832,
+      "restarts": 248
+    },
+    {
+      "n": 200,
+      "seed": 2,
+      "depth": 0.22,
+      "decisions": 3002,
+      "conflicts": 2728,
+      "restarts": 2
+    },
+    {
+      "n": 200,
+      "seed": 3,
+      "depth": 0.225,
+      "decisions": 2917,
+      "conflicts": 2488,
+      "restarts": 12
+    },
+    {
+      "n": 200,
+      "seed": 5,
+      "depth": 0.245,
+      "decisions": 1139,
+      "conflicts": 1021,
+      "restarts": 0
+    },
+    {
+      "n": 200,
+      "seed": 9,
+      "depth": 0.28,
+      "decisions": 2027,
+      "conflicts": 1426,
+      "restarts": 23
+    },
+    {
+      "n": 200,
+      "seed": 14,
+      "depth": 0.255,
+      "decisions": 9923,
+      "conflicts": 6042,
+      "restarts": 287
+    },
+    {
+      "n": 200,
+      "seed": 15,
+      "depth": 0.2,
+      "decisions": 1646,
+      "conflicts": 1506,
+      "restarts": 1
+    },
+    {
+      "n": 200,
+      "seed": 18,
+      "depth": 0.33,
+      "decisions": 13838,
+      "conflicts": 11139,
+      "restarts": 141
+    },
+    {
+      "n": 200,
+      "seed": 21,
+      "depth": 0.245,
+      "decisions": 27070,
+      "conflicts": 21164,
+      "restarts": 427
+    },
+    {
+      "n": 200,
+      "seed": 24,
+      "depth": 0.32,
+      "decisions": 2600,
+      "conflicts": 2115,
+      "restarts": 17
+    },
+    {
+      "n": 200,
+      "seed": 25,
+      "depth": 0.255,
+      "decisions": 13294,
+      "conflicts": 11351,
+      "restarts": 83
+    },
+    {
+      "n": 200,
+      "seed": 32,
+      "depth": 0.25,
+      "decisions": 3946,
+      "conflicts": 3394,
+      "restarts": 24
+    },
+    {
+      "n": 200,
+      "seed": 34,
+      "depth": 0.235,
+      "decisions": 55194,
+      "conflicts": 40380,
+      "restarts": 1165
+    },
+    {
+      "n": 200,
+      "seed": 35,
+      "depth": 0.255,
+      "decisions": 17724,
+      "conflicts": 14539,
+      "restarts": 183
+    },
+    {
+      "n": 200,
+      "seed": 38,
+      "depth": 0.2,
+      "decisions": 2268,
+      "conflicts": 2010,
+      "restarts": 4
+    },
+    {
+      "n": 200,
+      "seed": 41,
+      "depth": 0.27,
+      "decisions": 15167,
+      "conflicts": 12154,
+      "restarts": 183
+    },
+    {
+      "n": 200,
+      "seed": 44,
+      "depth": 0.23,
+      "decisions": 13204,
+      "conflicts": 9384,
+      "restarts": 282
+    },
+    {
+      "n": 200,
+      "seed": 45,
+      "depth": 0.31,
+      "decisions": 24742,
+      "conflicts": 21014,
+      "restarts": 220
+    },
+    {
+      "n": 200,
+      "seed": 46,
+      "depth": 0.34,
+      "decisions": 1908,
+      "conflicts": 1683,
+      "restarts": 0
+    },
+    {
+      "n": 200,
+      "seed": 47,
+      "depth": 0.31,
+      "decisions": 25377,
+      "conflicts": 21008,
+      "restarts": 261
+    },
+    {
+      "n": 200,
+      "seed": 49,
+      "depth": 0.225,
+      "decisions": 15815,
+      "conflicts": 14157,
+      "restarts": 51
+    }
+  ],
+  "exp3_backtrack": [
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 0,
+      "result": "SAT",
+      "decisions": 137,
+      "restarts": 0,
+      "conflicts": 116,
+      "propagations": 3018,
+      "dec_per_restart": 137.0,
+      "conf_per_restart": 116.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 1,
+      "result": "SAT",
+      "decisions": 43,
+      "restarts": 0,
+      "conflicts": 16,
+      "propagations": 337,
+      "dec_per_restart": 43.0,
+      "conf_per_restart": 16.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 2,
+      "result": "SAT",
+      "decisions": 230,
+      "restarts": 0,
+      "conflicts": 193,
+      "propagations": 4465,
+      "dec_per_restart": 230.0,
+      "conf_per_restart": 193.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 3,
+      "result": "SAT",
+      "decisions": 0,
+      "restarts": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "dec_per_restart": 0.0,
+      "conf_per_restart": 0.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 4,
+      "result": "SAT",
+      "decisions": 0,
+      "restarts": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "dec_per_restart": 0.0,
+      "conf_per_restart": 0.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 5,
+      "result": "SAT",
+      "decisions": 118,
+      "restarts": 0,
+      "conflicts": 85,
+      "propagations": 2012,
+      "dec_per_restart": 118.0,
+      "conf_per_restart": 85.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 6,
+      "result": "SAT",
+      "decisions": 52,
+      "restarts": 0,
+      "conflicts": 17,
+      "propagations": 405,
+      "dec_per_restart": 52.0,
+      "conf_per_restart": 17.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 7,
+      "result": "SAT",
+      "decisions": 0,
+      "restarts": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "dec_per_restart": 0.0,
+      "conf_per_restart": 0.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 8,
+      "result": "SAT",
+      "decisions": 31,
+      "restarts": 0,
+      "conflicts": 11,
+      "propagations": 397,
+      "dec_per_restart": 31.0,
+      "conf_per_restart": 11.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 9,
+      "result": "SAT",
+      "decisions": 86,
+      "restarts": 0,
+      "conflicts": 60,
+      "propagations": 1442,
+      "dec_per_restart": 86.0,
+      "conf_per_restart": 60.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 10,
+      "result": "SAT",
+      "decisions": 62,
+      "restarts": 0,
+      "conflicts": 34,
+      "propagations": 915,
+      "dec_per_restart": 62.0,
+      "conf_per_restart": 34.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 11,
+      "result": "SAT",
+      "decisions": 158,
+      "restarts": 0,
+      "conflicts": 115,
+      "propagations": 2583,
+      "dec_per_restart": 158.0,
+      "conf_per_restart": 115.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 12,
+      "result": "SAT",
+      "decisions": 33,
+      "restarts": 0,
+      "conflicts": 2,
+      "propagations": 105,
+      "dec_per_restart": 33.0,
+      "conf_per_restart": 2.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 13,
+      "result": "SAT",
+      "decisions": 44,
+      "restarts": 0,
+      "conflicts": 15,
+      "propagations": 378,
+      "dec_per_restart": 44.0,
+      "conf_per_restart": 15.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 14,
+      "result": "SAT",
+      "decisions": 82,
+      "restarts": 0,
+      "conflicts": 63,
+      "propagations": 1655,
+      "dec_per_restart": 82.0,
+      "conf_per_restart": 63.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 15,
+      "result": "SAT",
+      "decisions": 39,
+      "restarts": 0,
+      "conflicts": 11,
+      "propagations": 359,
+      "dec_per_restart": 39.0,
+      "conf_per_restart": 11.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 16,
+      "result": "SAT",
+      "decisions": 40,
+      "restarts": 0,
+      "conflicts": 17,
+      "propagations": 471,
+      "dec_per_restart": 40.0,
+      "conf_per_restart": 17.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 17,
+      "result": "SAT",
+      "decisions": 35,
+      "restarts": 0,
+      "conflicts": 7,
+      "propagations": 234,
+      "dec_per_restart": 35.0,
+      "conf_per_restart": 7.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 18,
+      "result": "SAT",
+      "decisions": 41,
+      "restarts": 0,
+      "conflicts": 22,
+      "propagations": 629,
+      "dec_per_restart": 41.0,
+      "conf_per_restart": 22.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 19,
+      "result": "SAT",
+      "decisions": 70,
+      "restarts": 0,
+      "conflicts": 42,
+      "propagations": 1066,
+      "dec_per_restart": 70.0,
+      "conf_per_restart": 42.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 20,
+      "result": "SAT",
+      "decisions": 36,
+      "restarts": 0,
+      "conflicts": 9,
+      "propagations": 277,
+      "dec_per_restart": 36.0,
+      "conf_per_restart": 9.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 21,
+      "result": "SAT",
+      "decisions": 54,
+      "restarts": 0,
+      "conflicts": 21,
+      "propagations": 704,
+      "dec_per_restart": 54.0,
+      "conf_per_restart": 21.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 22,
+      "result": "SAT",
+      "decisions": 114,
+      "restarts": 0,
+      "conflicts": 73,
+      "propagations": 1783,
+      "dec_per_restart": 114.0,
+      "conf_per_restart": 73.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 23,
+      "result": "SAT",
+      "decisions": 66,
+      "restarts": 0,
+      "conflicts": 37,
+      "propagations": 958,
+      "dec_per_restart": 66.0,
+      "conf_per_restart": 37.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 24,
+      "result": "SAT",
+      "decisions": 60,
+      "restarts": 0,
+      "conflicts": 40,
+      "propagations": 909,
+      "dec_per_restart": 60.0,
+      "conf_per_restart": 40.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 25,
+      "result": "SAT",
+      "decisions": 33,
+      "restarts": 0,
+      "conflicts": 7,
+      "propagations": 266,
+      "dec_per_restart": 33.0,
+      "conf_per_restart": 7.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 26,
+      "result": "SAT",
+      "decisions": 29,
+      "restarts": 0,
+      "conflicts": 4,
+      "propagations": 212,
+      "dec_per_restart": 29.0,
+      "conf_per_restart": 4.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 27,
+      "result": "SAT",
+      "decisions": 125,
+      "restarts": 0,
+      "conflicts": 90,
+      "propagations": 2331,
+      "dec_per_restart": 125.0,
+      "conf_per_restart": 90.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 28,
+      "result": "SAT",
+      "decisions": 27,
+      "restarts": 0,
+      "conflicts": 5,
+      "propagations": 181,
+      "dec_per_restart": 27.0,
+      "conf_per_restart": 5.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 29,
+      "result": "SAT",
+      "decisions": 60,
+      "restarts": 0,
+      "conflicts": 37,
+      "propagations": 952,
+      "dec_per_restart": 60.0,
+      "conf_per_restart": 37.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 30,
+      "result": "SAT",
+      "decisions": 56,
+      "restarts": 0,
+      "conflicts": 29,
+      "propagations": 691,
+      "dec_per_restart": 56.0,
+      "conf_per_restart": 29.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 31,
+      "result": "SAT",
+      "decisions": 138,
+      "restarts": 0,
+      "conflicts": 103,
+      "propagations": 2371,
+      "dec_per_restart": 138.0,
+      "conf_per_restart": 103.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 32,
+      "result": "SAT",
+      "decisions": 64,
+      "restarts": 0,
+      "conflicts": 27,
+      "propagations": 697,
+      "dec_per_restart": 64.0,
+      "conf_per_restart": 27.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 33,
+      "result": "SAT",
+      "decisions": 35,
+      "restarts": 0,
+      "conflicts": 5,
+      "propagations": 184,
+      "dec_per_restart": 35.0,
+      "conf_per_restart": 5.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 34,
+      "result": "SAT",
+      "decisions": 55,
+      "restarts": 0,
+      "conflicts": 25,
+      "propagations": 763,
+      "dec_per_restart": 55.0,
+      "conf_per_restart": 25.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 35,
+      "result": "SAT",
+      "decisions": 36,
+      "restarts": 0,
+      "conflicts": 5,
+      "propagations": 189,
+      "dec_per_restart": 36.0,
+      "conf_per_restart": 5.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 36,
+      "result": "SAT",
+      "decisions": 165,
+      "restarts": 0,
+      "conflicts": 120,
+      "propagations": 2761,
+      "dec_per_restart": 165.0,
+      "conf_per_restart": 120.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 37,
+      "result": "SAT",
+      "decisions": 36,
+      "restarts": 0,
+      "conflicts": 10,
+      "propagations": 275,
+      "dec_per_restart": 36.0,
+      "conf_per_restart": 10.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 38,
+      "result": "SAT",
+      "decisions": 0,
+      "restarts": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "dec_per_restart": 0.0,
+      "conf_per_restart": 0.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 39,
+      "result": "SAT",
+      "decisions": 50,
+      "restarts": 0,
+      "conflicts": 34,
+      "propagations": 787,
+      "dec_per_restart": 50.0,
+      "conf_per_restart": 34.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 40,
+      "result": "SAT",
+      "decisions": 0,
+      "restarts": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "dec_per_restart": 0.0,
+      "conf_per_restart": 0.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 41,
+      "result": "SAT",
+      "decisions": 93,
+      "restarts": 0,
+      "conflicts": 62,
+      "propagations": 1722,
+      "dec_per_restart": 93.0,
+      "conf_per_restart": 62.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 42,
+      "result": "SAT",
+      "decisions": 54,
+      "restarts": 0,
+      "conflicts": 17,
+      "propagations": 599,
+      "dec_per_restart": 54.0,
+      "conf_per_restart": 17.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 43,
+      "result": "SAT",
+      "decisions": 609,
+      "restarts": 32,
+      "conflicts": 364,
+      "propagations": 9164,
+      "dec_per_restart": 19.03125,
+      "conf_per_restart": 11.375
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 44,
+      "result": "SAT",
+      "decisions": 35,
+      "restarts": 0,
+      "conflicts": 4,
+      "propagations": 154,
+      "dec_per_restart": 35.0,
+      "conf_per_restart": 4.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 45,
+      "result": "SAT",
+      "decisions": 102,
+      "restarts": 0,
+      "conflicts": 76,
+      "propagations": 1588,
+      "dec_per_restart": 102.0,
+      "conf_per_restart": 76.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 46,
+      "result": "SAT",
+      "decisions": 30,
+      "restarts": 0,
+      "conflicts": 1,
+      "propagations": 101,
+      "dec_per_restart": 30.0,
+      "conf_per_restart": 1.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 47,
+      "result": "SAT",
+      "decisions": 0,
+      "restarts": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "dec_per_restart": 0.0,
+      "conf_per_restart": 0.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 48,
+      "result": "SAT",
+      "decisions": 41,
+      "restarts": 0,
+      "conflicts": 7,
+      "propagations": 173,
+      "dec_per_restart": 41.0,
+      "conf_per_restart": 7.0
+    },
+    {
+      "n": 100,
+      "alpha": 3.5,
+      "seed": 49,
+      "result": "SAT",
+      "decisions": 52,
+      "restarts": 0,
+      "conflicts": 27,
+      "propagations": 621,
+      "dec_per_restart": 52.0,
+      "conf_per_restart": 27.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 0,
+      "result": "SAT",
+      "decisions": 315,
+      "restarts": 0,
+      "conflicts": 287,
+      "propagations": 6353,
+      "dec_per_restart": 315.0,
+      "conf_per_restart": 287.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 1,
+      "result": "SAT",
+      "decisions": 81,
+      "restarts": 0,
+      "conflicts": 66,
+      "propagations": 1248,
+      "dec_per_restart": 81.0,
+      "conf_per_restart": 66.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 2,
+      "result": "SAT",
+      "decisions": 449,
+      "restarts": 0,
+      "conflicts": 407,
+      "propagations": 9021,
+      "dec_per_restart": 449.0,
+      "conf_per_restart": 407.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 3,
+      "result": "UNSAT",
+      "decisions": 869,
+      "restarts": 18,
+      "conflicts": 758,
+      "propagations": 17446,
+      "dec_per_restart": 48.27777777777778,
+      "conf_per_restart": 42.111111111111114
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 4,
+      "result": "SAT",
+      "decisions": 136,
+      "restarts": 1,
+      "conflicts": 102,
+      "propagations": 2244,
+      "dec_per_restart": 136.0,
+      "conf_per_restart": 102.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 5,
+      "result": "SAT",
+      "decisions": 118,
+      "restarts": 0,
+      "conflicts": 100,
+      "propagations": 2272,
+      "dec_per_restart": 118.0,
+      "conf_per_restart": 100.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 6,
+      "result": "UNSAT",
+      "decisions": 1529,
+      "restarts": 3,
+      "conflicts": 1395,
+      "propagations": 32388,
+      "dec_per_restart": 509.6666666666667,
+      "conf_per_restart": 465.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 7,
+      "result": "UNSAT",
+      "decisions": 1016,
+      "restarts": 0,
+      "conflicts": 972,
+      "propagations": 21955,
+      "dec_per_restart": 1016.0,
+      "conf_per_restart": 972.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 8,
+      "result": "UNSAT",
+      "decisions": 1223,
+      "restarts": 26,
+      "conflicts": 1080,
+      "propagations": 25270,
+      "dec_per_restart": 47.03846153846154,
+      "conf_per_restart": 41.53846153846154
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 9,
+      "result": "UNSAT",
+      "decisions": 870,
+      "restarts": 0,
+      "conflicts": 817,
+      "propagations": 17038,
+      "dec_per_restart": 870.0,
+      "conf_per_restart": 817.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 10,
+      "result": "SAT",
+      "decisions": 620,
+      "restarts": 3,
+      "conflicts": 563,
+      "propagations": 12461,
+      "dec_per_restart": 206.66666666666666,
+      "conf_per_restart": 187.66666666666666
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 11,
+      "result": "UNSAT",
+      "decisions": 930,
+      "restarts": 0,
+      "conflicts": 864,
+      "propagations": 17880,
+      "dec_per_restart": 930.0,
+      "conf_per_restart": 864.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 12,
+      "result": "SAT",
+      "decisions": 34,
+      "restarts": 0,
+      "conflicts": 15,
+      "propagations": 424,
+      "dec_per_restart": 34.0,
+      "conf_per_restart": 15.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 13,
+      "result": "SAT",
+      "decisions": 151,
+      "restarts": 0,
+      "conflicts": 128,
+      "propagations": 3187,
+      "dec_per_restart": 151.0,
+      "conf_per_restart": 128.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 14,
+      "result": "SAT",
+      "decisions": 680,
+      "restarts": 42,
+      "conflicts": 474,
+      "propagations": 11631,
+      "dec_per_restart": 16.19047619047619,
+      "conf_per_restart": 11.285714285714286
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 15,
+      "result": "SAT",
+      "decisions": 456,
+      "restarts": 11,
+      "conflicts": 378,
+      "propagations": 8545,
+      "dec_per_restart": 41.45454545454545,
+      "conf_per_restart": 34.36363636363637
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 16,
+      "result": "UNSAT",
+      "decisions": 859,
+      "restarts": 0,
+      "conflicts": 822,
+      "propagations": 17601,
+      "dec_per_restart": 859.0,
+      "conf_per_restart": 822.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 17,
+      "result": "SAT",
+      "decisions": 145,
+      "restarts": 0,
+      "conflicts": 118,
+      "propagations": 2592,
+      "dec_per_restart": 145.0,
+      "conf_per_restart": 118.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 18,
+      "result": "SAT",
+      "decisions": 91,
+      "restarts": 0,
+      "conflicts": 62,
+      "propagations": 1459,
+      "dec_per_restart": 91.0,
+      "conf_per_restart": 62.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 19,
+      "result": "SAT",
+      "decisions": 133,
+      "restarts": 0,
+      "conflicts": 110,
+      "propagations": 2403,
+      "dec_per_restart": 133.0,
+      "conf_per_restart": 110.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 20,
+      "result": "UNSAT",
+      "decisions": 1524,
+      "restarts": 60,
+      "conflicts": 1223,
+      "propagations": 28727,
+      "dec_per_restart": 25.4,
+      "conf_per_restart": 20.383333333333333
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 21,
+      "result": "UNSAT",
+      "decisions": 674,
+      "restarts": 0,
+      "conflicts": 642,
+      "propagations": 13739,
+      "dec_per_restart": 674.0,
+      "conf_per_restart": 642.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 22,
+      "result": "SAT",
+      "decisions": 146,
+      "restarts": 0,
+      "conflicts": 125,
+      "propagations": 3169,
+      "dec_per_restart": 146.0,
+      "conf_per_restart": 125.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 23,
+      "result": "UNSAT",
+      "decisions": 696,
+      "restarts": 1,
+      "conflicts": 641,
+      "propagations": 13864,
+      "dec_per_restart": 696.0,
+      "conf_per_restart": 641.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 24,
+      "result": "SAT",
+      "decisions": 605,
+      "restarts": 20,
+      "conflicts": 493,
+      "propagations": 11676,
+      "dec_per_restart": 30.25,
+      "conf_per_restart": 24.65
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 25,
+      "result": "UNSAT",
+      "decisions": 803,
+      "restarts": 8,
+      "conflicts": 721,
+      "propagations": 16269,
+      "dec_per_restart": 100.375,
+      "conf_per_restart": 90.125
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 26,
+      "result": "UNSAT",
+      "decisions": 899,
+      "restarts": 0,
+      "conflicts": 853,
+      "propagations": 19249,
+      "dec_per_restart": 899.0,
+      "conf_per_restart": 853.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 27,
+      "result": "SAT",
+      "decisions": 210,
+      "restarts": 0,
+      "conflicts": 179,
+      "propagations": 4164,
+      "dec_per_restart": 210.0,
+      "conf_per_restart": 179.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 28,
+      "result": "UNSAT",
+      "decisions": 907,
+      "restarts": 64,
+      "conflicts": 639,
+      "propagations": 14755,
+      "dec_per_restart": 14.171875,
+      "conf_per_restart": 9.984375
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 29,
+      "result": "SAT",
+      "decisions": 150,
+      "restarts": 0,
+      "conflicts": 132,
+      "propagations": 3151,
+      "dec_per_restart": 150.0,
+      "conf_per_restart": 132.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 30,
+      "result": "SAT",
+      "decisions": 502,
+      "restarts": 0,
+      "conflicts": 457,
+      "propagations": 10394,
+      "dec_per_restart": 502.0,
+      "conf_per_restart": 457.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 31,
+      "result": "UNSAT",
+      "decisions": 487,
+      "restarts": 0,
+      "conflicts": 458,
+      "propagations": 9722,
+      "dec_per_restart": 487.0,
+      "conf_per_restart": 458.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 32,
+      "result": "SAT",
+      "decisions": 269,
+      "restarts": 0,
+      "conflicts": 240,
+      "propagations": 5656,
+      "dec_per_restart": 269.0,
+      "conf_per_restart": 240.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 33,
+      "result": "UNSAT",
+      "decisions": 648,
+      "restarts": 6,
+      "conflicts": 593,
+      "propagations": 13210,
+      "dec_per_restart": 108.0,
+      "conf_per_restart": 98.83333333333333
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 34,
+      "result": "SAT",
+      "decisions": 1046,
+      "restarts": 23,
+      "conflicts": 873,
+      "propagations": 19368,
+      "dec_per_restart": 45.47826086956522,
+      "conf_per_restart": 37.95652173913044
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 35,
+      "result": "SAT",
+      "decisions": 440,
+      "restarts": 0,
+      "conflicts": 393,
+      "propagations": 9073,
+      "dec_per_restart": 440.0,
+      "conf_per_restart": 393.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 36,
+      "result": "SAT",
+      "decisions": 395,
+      "restarts": 0,
+      "conflicts": 356,
+      "propagations": 7466,
+      "dec_per_restart": 395.0,
+      "conf_per_restart": 356.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 37,
+      "result": "SAT",
+      "decisions": 137,
+      "restarts": 0,
+      "conflicts": 107,
+      "propagations": 2283,
+      "dec_per_restart": 137.0,
+      "conf_per_restart": 107.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 38,
+      "result": "SAT",
+      "decisions": 291,
+      "restarts": 0,
+      "conflicts": 266,
+      "propagations": 6460,
+      "dec_per_restart": 291.0,
+      "conf_per_restart": 266.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 39,
+      "result": "UNSAT",
+      "decisions": 530,
+      "restarts": 7,
+      "conflicts": 485,
+      "propagations": 11104,
+      "dec_per_restart": 75.71428571428571,
+      "conf_per_restart": 69.28571428571429
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 40,
+      "result": "SAT",
+      "decisions": 83,
+      "restarts": 0,
+      "conflicts": 53,
+      "propagations": 1499,
+      "dec_per_restart": 83.0,
+      "conf_per_restart": 53.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 41,
+      "result": "SAT",
+      "decisions": 750,
+      "restarts": 34,
+      "conflicts": 479,
+      "propagations": 11448,
+      "dec_per_restart": 22.058823529411764,
+      "conf_per_restart": 14.088235294117647
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 42,
+      "result": "SAT",
+      "decisions": 613,
+      "restarts": 28,
+      "conflicts": 473,
+      "propagations": 11482,
+      "dec_per_restart": 21.892857142857142,
+      "conf_per_restart": 16.892857142857142
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 43,
+      "result": "UNSAT",
+      "decisions": 389,
+      "restarts": 0,
+      "conflicts": 363,
+      "propagations": 7645,
+      "dec_per_restart": 389.0,
+      "conf_per_restart": 363.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 44,
+      "result": "SAT",
+      "decisions": 190,
+      "restarts": 0,
+      "conflicts": 169,
+      "propagations": 3804,
+      "dec_per_restart": 190.0,
+      "conf_per_restart": 169.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 45,
+      "result": "SAT",
+      "decisions": 588,
+      "restarts": 14,
+      "conflicts": 474,
+      "propagations": 10975,
+      "dec_per_restart": 42.0,
+      "conf_per_restart": 33.857142857142854
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 46,
+      "result": "SAT",
+      "decisions": 445,
+      "restarts": 0,
+      "conflicts": 403,
+      "propagations": 8644,
+      "dec_per_restart": 445.0,
+      "conf_per_restart": 403.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 47,
+      "result": "SAT",
+      "decisions": 519,
+      "restarts": 0,
+      "conflicts": 477,
+      "propagations": 10628,
+      "dec_per_restart": 519.0,
+      "conf_per_restart": 477.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 48,
+      "result": "SAT",
+      "decisions": 322,
+      "restarts": 0,
+      "conflicts": 285,
+      "propagations": 6237,
+      "dec_per_restart": 322.0,
+      "conf_per_restart": 285.0
+    },
+    {
+      "n": 100,
+      "alpha": 4.26,
+      "seed": 49,
+      "result": "SAT",
+      "decisions": 447,
+      "restarts": 0,
+      "conflicts": 404,
+      "propagations": 8773,
+      "dec_per_restart": 447.0,
+      "conf_per_restart": 404.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 0,
+      "result": "SAT",
+      "decisions": 87,
+      "restarts": 0,
+      "conflicts": 36,
+      "propagations": 1679,
+      "dec_per_restart": 87.0,
+      "conf_per_restart": 36.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 1,
+      "result": "SAT",
+      "decisions": 404,
+      "restarts": 6,
+      "conflicts": 254,
+      "propagations": 9528,
+      "dec_per_restart": 67.33333333333333,
+      "conf_per_restart": 42.333333333333336
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 2,
+      "result": "SAT",
+      "decisions": 186,
+      "restarts": 0,
+      "conflicts": 123,
+      "propagations": 4513,
+      "dec_per_restart": 186.0,
+      "conf_per_restart": 123.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 3,
+      "result": "SAT",
+      "decisions": 237,
+      "restarts": 1,
+      "conflicts": 156,
+      "propagations": 6478,
+      "dec_per_restart": 237.0,
+      "conf_per_restart": 156.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 4,
+      "result": "SAT",
+      "decisions": 279,
+      "restarts": 1,
+      "conflicts": 188,
+      "propagations": 7734,
+      "dec_per_restart": 279.0,
+      "conf_per_restart": 188.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 5,
+      "result": "SAT",
+      "decisions": 75,
+      "restarts": 0,
+      "conflicts": 12,
+      "propagations": 736,
+      "dec_per_restart": 75.0,
+      "conf_per_restart": 12.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 6,
+      "result": "SAT",
+      "decisions": 249,
+      "restarts": 2,
+      "conflicts": 158,
+      "propagations": 5980,
+      "dec_per_restart": 124.5,
+      "conf_per_restart": 79.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 7,
+      "result": "SAT",
+      "decisions": 94,
+      "restarts": 0,
+      "conflicts": 42,
+      "propagations": 1690,
+      "dec_per_restart": 94.0,
+      "conf_per_restart": 42.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 8,
+      "result": "SAT",
+      "decisions": 48,
+      "restarts": 0,
+      "conflicts": 6,
+      "propagations": 587,
+      "dec_per_restart": 48.0,
+      "conf_per_restart": 6.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 9,
+      "result": "SAT",
+      "decisions": 192,
+      "restarts": 3,
+      "conflicts": 54,
+      "propagations": 2492,
+      "dec_per_restart": 64.0,
+      "conf_per_restart": 18.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 10,
+      "result": "SAT",
+      "decisions": 118,
+      "restarts": 0,
+      "conflicts": 62,
+      "propagations": 2350,
+      "dec_per_restart": 118.0,
+      "conf_per_restart": 62.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 11,
+      "result": "SAT",
+      "decisions": 91,
+      "restarts": 0,
+      "conflicts": 41,
+      "propagations": 1885,
+      "dec_per_restart": 91.0,
+      "conf_per_restart": 41.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 12,
+      "result": "SAT",
+      "decisions": 112,
+      "restarts": 0,
+      "conflicts": 59,
+      "propagations": 2788,
+      "dec_per_restart": 112.0,
+      "conf_per_restart": 59.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 13,
+      "result": "SAT",
+      "decisions": 176,
+      "restarts": 0,
+      "conflicts": 116,
+      "propagations": 5095,
+      "dec_per_restart": 176.0,
+      "conf_per_restart": 116.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 14,
+      "result": "SAT",
+      "decisions": 54,
+      "restarts": 0,
+      "conflicts": 8,
+      "propagations": 487,
+      "dec_per_restart": 54.0,
+      "conf_per_restart": 8.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 15,
+      "result": "SAT",
+      "decisions": 165,
+      "restarts": 0,
+      "conflicts": 116,
+      "propagations": 4561,
+      "dec_per_restart": 165.0,
+      "conf_per_restart": 116.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 16,
+      "result": "SAT",
+      "decisions": 212,
+      "restarts": 0,
+      "conflicts": 161,
+      "propagations": 6335,
+      "dec_per_restart": 212.0,
+      "conf_per_restart": 161.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 17,
+      "result": "SAT",
+      "decisions": 81,
+      "restarts": 0,
+      "conflicts": 33,
+      "propagations": 1267,
+      "dec_per_restart": 81.0,
+      "conf_per_restart": 33.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 18,
+      "result": "SAT",
+      "decisions": 59,
+      "restarts": 0,
+      "conflicts": 6,
+      "propagations": 440,
+      "dec_per_restart": 59.0,
+      "conf_per_restart": 6.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 19,
+      "result": "SAT",
+      "decisions": 322,
+      "restarts": 4,
+      "conflicts": 221,
+      "propagations": 9132,
+      "dec_per_restart": 80.5,
+      "conf_per_restart": 55.25
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 20,
+      "result": "SAT",
+      "decisions": 79,
+      "restarts": 0,
+      "conflicts": 11,
+      "propagations": 759,
+      "dec_per_restart": 79.0,
+      "conf_per_restart": 11.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 21,
+      "result": "SAT",
+      "decisions": 362,
+      "restarts": 0,
+      "conflicts": 286,
+      "propagations": 11788,
+      "dec_per_restart": 362.0,
+      "conf_per_restart": 286.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 22,
+      "result": "SAT",
+      "decisions": 57,
+      "restarts": 0,
+      "conflicts": 12,
+      "propagations": 556,
+      "dec_per_restart": 57.0,
+      "conf_per_restart": 12.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 23,
+      "result": "SAT",
+      "decisions": 183,
+      "restarts": 0,
+      "conflicts": 126,
+      "propagations": 4852,
+      "dec_per_restart": 183.0,
+      "conf_per_restart": 126.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 24,
+      "result": "SAT",
+      "decisions": 170,
+      "restarts": 0,
+      "conflicts": 102,
+      "propagations": 3851,
+      "dec_per_restart": 170.0,
+      "conf_per_restart": 102.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 25,
+      "result": "SAT",
+      "decisions": 101,
+      "restarts": 0,
+      "conflicts": 39,
+      "propagations": 1695,
+      "dec_per_restart": 101.0,
+      "conf_per_restart": 39.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 26,
+      "result": "SAT",
+      "decisions": 79,
+      "restarts": 0,
+      "conflicts": 28,
+      "propagations": 1327,
+      "dec_per_restart": 79.0,
+      "conf_per_restart": 28.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 27,
+      "result": "SAT",
+      "decisions": 355,
+      "restarts": 1,
+      "conflicts": 271,
+      "propagations": 11489,
+      "dec_per_restart": 355.0,
+      "conf_per_restart": 271.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 28,
+      "result": "SAT",
+      "decisions": 53,
+      "restarts": 0,
+      "conflicts": 5,
+      "propagations": 359,
+      "dec_per_restart": 53.0,
+      "conf_per_restart": 5.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 29,
+      "result": "SAT",
+      "decisions": 248,
+      "restarts": 0,
+      "conflicts": 182,
+      "propagations": 7530,
+      "dec_per_restart": 248.0,
+      "conf_per_restart": 182.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 30,
+      "result": "SAT",
+      "decisions": 55,
+      "restarts": 0,
+      "conflicts": 7,
+      "propagations": 370,
+      "dec_per_restart": 55.0,
+      "conf_per_restart": 7.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 31,
+      "result": "SAT",
+      "decisions": 242,
+      "restarts": 1,
+      "conflicts": 169,
+      "propagations": 6806,
+      "dec_per_restart": 242.0,
+      "conf_per_restart": 169.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 32,
+      "result": "SAT",
+      "decisions": 282,
+      "restarts": 3,
+      "conflicts": 163,
+      "propagations": 6469,
+      "dec_per_restart": 94.0,
+      "conf_per_restart": 54.333333333333336
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 33,
+      "result": "SAT",
+      "decisions": 100,
+      "restarts": 0,
+      "conflicts": 57,
+      "propagations": 2289,
+      "dec_per_restart": 100.0,
+      "conf_per_restart": 57.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 34,
+      "result": "SAT",
+      "decisions": 536,
+      "restarts": 2,
+      "conflicts": 394,
+      "propagations": 16306,
+      "dec_per_restart": 268.0,
+      "conf_per_restart": 197.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 35,
+      "result": "SAT",
+      "decisions": 63,
+      "restarts": 0,
+      "conflicts": 6,
+      "propagations": 511,
+      "dec_per_restart": 63.0,
+      "conf_per_restart": 6.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 36,
+      "result": "SAT",
+      "decisions": 895,
+      "restarts": 3,
+      "conflicts": 768,
+      "propagations": 29874,
+      "dec_per_restart": 298.3333333333333,
+      "conf_per_restart": 256.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 37,
+      "result": "SAT",
+      "decisions": 302,
+      "restarts": 6,
+      "conflicts": 142,
+      "propagations": 5847,
+      "dec_per_restart": 50.333333333333336,
+      "conf_per_restart": 23.666666666666668
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 38,
+      "result": "SAT",
+      "decisions": 312,
+      "restarts": 2,
+      "conflicts": 217,
+      "propagations": 9036,
+      "dec_per_restart": 156.0,
+      "conf_per_restart": 108.5
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 39,
+      "result": "SAT",
+      "decisions": 518,
+      "restarts": 6,
+      "conflicts": 347,
+      "propagations": 13873,
+      "dec_per_restart": 86.33333333333333,
+      "conf_per_restart": 57.833333333333336
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 40,
+      "result": "SAT",
+      "decisions": 190,
+      "restarts": 2,
+      "conflicts": 68,
+      "propagations": 2723,
+      "dec_per_restart": 95.0,
+      "conf_per_restart": 34.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 41,
+      "result": "SAT",
+      "decisions": 53,
+      "restarts": 0,
+      "conflicts": 8,
+      "propagations": 474,
+      "dec_per_restart": 53.0,
+      "conf_per_restart": 8.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 42,
+      "result": "SAT",
+      "decisions": 494,
+      "restarts": 4,
+      "conflicts": 361,
+      "propagations": 14927,
+      "dec_per_restart": 123.5,
+      "conf_per_restart": 90.25
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 43,
+      "result": "SAT",
+      "decisions": 92,
+      "restarts": 0,
+      "conflicts": 38,
+      "propagations": 1693,
+      "dec_per_restart": 92.0,
+      "conf_per_restart": 38.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 44,
+      "result": "SAT",
+      "decisions": 89,
+      "restarts": 0,
+      "conflicts": 32,
+      "propagations": 1484,
+      "dec_per_restart": 89.0,
+      "conf_per_restart": 32.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 45,
+      "result": "SAT",
+      "decisions": 269,
+      "restarts": 6,
+      "conflicts": 119,
+      "propagations": 4946,
+      "dec_per_restart": 44.833333333333336,
+      "conf_per_restart": 19.833333333333332
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 46,
+      "result": "SAT",
+      "decisions": 152,
+      "restarts": 0,
+      "conflicts": 89,
+      "propagations": 3400,
+      "dec_per_restart": 152.0,
+      "conf_per_restart": 89.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 47,
+      "result": "SAT",
+      "decisions": 227,
+      "restarts": 1,
+      "conflicts": 150,
+      "propagations": 6301,
+      "dec_per_restart": 227.0,
+      "conf_per_restart": 150.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 48,
+      "result": "SAT",
+      "decisions": 120,
+      "restarts": 0,
+      "conflicts": 61,
+      "propagations": 2667,
+      "dec_per_restart": 120.0,
+      "conf_per_restart": 61.0
+    },
+    {
+      "n": 200,
+      "alpha": 3.5,
+      "seed": 49,
+      "result": "SAT",
+      "decisions": 71,
+      "restarts": 0,
+      "conflicts": 24,
+      "propagations": 1201,
+      "dec_per_restart": 71.0,
+      "conf_per_restart": 24.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 0,
+      "result": "SAT",
+      "decisions": 14493,
+      "restarts": 248,
+      "conflicts": 10832,
+      "propagations": 400847,
+      "dec_per_restart": 58.439516129032256,
+      "conf_per_restart": 43.67741935483871
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 1,
+      "result": "UNSAT",
+      "decisions": 19300,
+      "restarts": 200,
+      "conflicts": 16060,
+      "propagations": 568762,
+      "dec_per_restart": 96.5,
+      "conf_per_restart": 80.3
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 2,
+      "result": "SAT",
+      "decisions": 3002,
+      "restarts": 2,
+      "conflicts": 2728,
+      "propagations": 99120,
+      "dec_per_restart": 1501.0,
+      "conf_per_restart": 1364.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 3,
+      "result": "SAT",
+      "decisions": 2917,
+      "restarts": 12,
+      "conflicts": 2488,
+      "propagations": 98036,
+      "dec_per_restart": 243.08333333333334,
+      "conf_per_restart": 207.33333333333334
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 4,
+      "result": "UNSAT",
+      "decisions": 22858,
+      "restarts": 127,
+      "conflicts": 20014,
+      "propagations": 729638,
+      "dec_per_restart": 179.98425196850394,
+      "conf_per_restart": 157.59055118110237
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 5,
+      "result": "SAT",
+      "decisions": 1139,
+      "restarts": 0,
+      "conflicts": 1021,
+      "propagations": 36693,
+      "dec_per_restart": 1139.0,
+      "conf_per_restart": 1021.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 6,
+      "result": "UNSAT",
+      "decisions": 20561,
+      "restarts": 50,
+      "conflicts": 18484,
+      "propagations": 707150,
+      "dec_per_restart": 411.22,
+      "conf_per_restart": 369.68
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 7,
+      "result": "UNSAT",
+      "decisions": 23695,
+      "restarts": 436,
+      "conflicts": 17676,
+      "propagations": 624540,
+      "dec_per_restart": 54.346330275229356,
+      "conf_per_restart": 40.54128440366973
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 8,
+      "result": "UNSAT",
+      "decisions": 43151,
+      "restarts": 1033,
+      "conflicts": 31061,
+      "propagations": 1244076,
+      "dec_per_restart": 41.772507260406584,
+      "conf_per_restart": 30.068731848983543
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 9,
+      "result": "SAT",
+      "decisions": 2027,
+      "restarts": 23,
+      "conflicts": 1426,
+      "propagations": 57926,
+      "dec_per_restart": 88.1304347826087,
+      "conf_per_restart": 62.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 10,
+      "result": "UNSAT",
+      "decisions": 33891,
+      "restarts": 411,
+      "conflicts": 27921,
+      "propagations": 1122729,
+      "dec_per_restart": 82.45985401459853,
+      "conf_per_restart": 67.93430656934306
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 11,
+      "result": "UNSAT",
+      "decisions": 45355,
+      "restarts": 1082,
+      "conflicts": 32753,
+      "propagations": 1274098,
+      "dec_per_restart": 41.9177449168207,
+      "conf_per_restart": 30.27079482439926
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 12,
+      "result": "UNSAT",
+      "decisions": 17312,
+      "restarts": 58,
+      "conflicts": 15486,
+      "propagations": 560278,
+      "dec_per_restart": 298.48275862068965,
+      "conf_per_restart": 267.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 13,
+      "result": "UNSAT",
+      "decisions": 22307,
+      "restarts": 142,
+      "conflicts": 19599,
+      "propagations": 701540,
+      "dec_per_restart": 157.09154929577466,
+      "conf_per_restart": 138.0211267605634
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 14,
+      "result": "SAT",
+      "decisions": 9923,
+      "restarts": 287,
+      "conflicts": 6042,
+      "propagations": 233441,
+      "dec_per_restart": 34.57491289198606,
+      "conf_per_restart": 21.05226480836237
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 15,
+      "result": "SAT",
+      "decisions": 1646,
+      "restarts": 1,
+      "conflicts": 1506,
+      "propagations": 56433,
+      "dec_per_restart": 1646.0,
+      "conf_per_restart": 1506.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 16,
+      "result": "UNSAT",
+      "decisions": 37509,
+      "restarts": 731,
+      "conflicts": 28331,
+      "propagations": 1167640,
+      "dec_per_restart": 51.31190150478796,
+      "conf_per_restart": 38.75649794801642
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 17,
+      "result": "UNSAT",
+      "decisions": 64824,
+      "restarts": 1380,
+      "conflicts": 47123,
+      "propagations": 1906001,
+      "dec_per_restart": 46.97391304347826,
+      "conf_per_restart": 34.14710144927536
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 18,
+      "result": "SAT",
+      "decisions": 13838,
+      "restarts": 141,
+      "conflicts": 11139,
+      "propagations": 417743,
+      "dec_per_restart": 98.1418439716312,
+      "conf_per_restart": 79.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 19,
+      "result": "UNSAT",
+      "decisions": 21820,
+      "restarts": 247,
+      "conflicts": 17883,
+      "propagations": 645132,
+      "dec_per_restart": 88.34008097165992,
+      "conf_per_restart": 72.40080971659918
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 20,
+      "result": "UNSAT",
+      "decisions": 17737,
+      "restarts": 215,
+      "conflicts": 14510,
+      "propagations": 541904,
+      "dec_per_restart": 82.49767441860465,
+      "conf_per_restart": 67.48837209302326
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 21,
+      "result": "SAT",
+      "decisions": 27070,
+      "restarts": 427,
+      "conflicts": 21164,
+      "propagations": 866641,
+      "dec_per_restart": 63.395784543325526,
+      "conf_per_restart": 49.56440281030445
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 22,
+      "result": "UNSAT",
+      "decisions": 51751,
+      "restarts": 1053,
+      "conflicts": 38684,
+      "propagations": 1518044,
+      "dec_per_restart": 49.14624881291548,
+      "conf_per_restart": 36.736942070275404
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 23,
+      "result": "UNSAT",
+      "decisions": 30675,
+      "restarts": 308,
+      "conflicts": 25255,
+      "propagations": 999497,
+      "dec_per_restart": 99.59415584415585,
+      "conf_per_restart": 81.99675324675324
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 24,
+      "result": "SAT",
+      "decisions": 2600,
+      "restarts": 17,
+      "conflicts": 2115,
+      "propagations": 80246,
+      "dec_per_restart": 152.94117647058823,
+      "conf_per_restart": 124.41176470588235
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 25,
+      "result": "SAT",
+      "decisions": 13294,
+      "restarts": 83,
+      "conflicts": 11351,
+      "propagations": 413785,
+      "dec_per_restart": 160.16867469879517,
+      "conf_per_restart": 136.75903614457832
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 26,
+      "result": "UNSAT",
+      "decisions": 59869,
+      "restarts": 1208,
+      "conflicts": 44349,
+      "propagations": 1645084,
+      "dec_per_restart": 49.56043046357616,
+      "conf_per_restart": 36.71274834437086
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 27,
+      "result": "UNSAT",
+      "decisions": 47332,
+      "restarts": 1192,
+      "conflicts": 33099,
+      "propagations": 1306778,
+      "dec_per_restart": 39.70805369127517,
+      "conf_per_restart": 27.767617449664428
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 28,
+      "result": "UNSAT",
+      "decisions": 41441,
+      "restarts": 722,
+      "conflicts": 32552,
+      "propagations": 1286591,
+      "dec_per_restart": 57.39750692520776,
+      "conf_per_restart": 45.08587257617729
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 29,
+      "result": "UNSAT",
+      "decisions": 50236,
+      "restarts": 1263,
+      "conflicts": 35936,
+      "propagations": 1395242,
+      "dec_per_restart": 39.77513855898654,
+      "conf_per_restart": 28.452889944576405
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 30,
+      "result": "UNSAT",
+      "decisions": 14287,
+      "restarts": 252,
+      "conflicts": 11251,
+      "propagations": 408652,
+      "dec_per_restart": 56.69444444444444,
+      "conf_per_restart": 44.6468253968254
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 31,
+      "result": "UNSAT",
+      "decisions": 20987,
+      "restarts": 187,
+      "conflicts": 17871,
+      "propagations": 645928,
+      "dec_per_restart": 112.22994652406418,
+      "conf_per_restart": 95.56684491978609
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 32,
+      "result": "SAT",
+      "decisions": 3946,
+      "restarts": 24,
+      "conflicts": 3394,
+      "propagations": 124873,
+      "dec_per_restart": 164.41666666666666,
+      "conf_per_restart": 141.41666666666666
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 33,
+      "result": "UNSAT",
+      "decisions": 48108,
+      "restarts": 1029,
+      "conflicts": 35838,
+      "propagations": 1420577,
+      "dec_per_restart": 46.75218658892128,
+      "conf_per_restart": 34.82798833819242
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 34,
+      "result": "SAT",
+      "decisions": 55194,
+      "restarts": 1165,
+      "conflicts": 40380,
+      "propagations": 1606761,
+      "dec_per_restart": 47.37682403433477,
+      "conf_per_restart": 34.66094420600859
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 35,
+      "result": "SAT",
+      "decisions": 17724,
+      "restarts": 183,
+      "conflicts": 14539,
+      "propagations": 540061,
+      "dec_per_restart": 96.85245901639344,
+      "conf_per_restart": 79.44808743169399
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 36,
+      "result": "UNSAT",
+      "decisions": 27766,
+      "restarts": 355,
+      "conflicts": 23025,
+      "propagations": 918022,
+      "dec_per_restart": 78.21408450704226,
+      "conf_per_restart": 64.85915492957747
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 37,
+      "result": "UNSAT",
+      "decisions": 19835,
+      "restarts": 244,
+      "conflicts": 15987,
+      "propagations": 577299,
+      "dec_per_restart": 81.29098360655738,
+      "conf_per_restart": 65.52049180327869
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 38,
+      "result": "SAT",
+      "decisions": 2268,
+      "restarts": 4,
+      "conflicts": 2010,
+      "propagations": 71465,
+      "dec_per_restart": 567.0,
+      "conf_per_restart": 502.5
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 39,
+      "result": "UNSAT",
+      "decisions": 16937,
+      "restarts": 217,
+      "conflicts": 13642,
+      "propagations": 506767,
+      "dec_per_restart": 78.05069124423963,
+      "conf_per_restart": 62.866359447004605
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 40,
+      "result": "UNSAT",
+      "decisions": 51686,
+      "restarts": 1230,
+      "conflicts": 37252,
+      "propagations": 1471681,
+      "dec_per_restart": 42.021138211382116,
+      "conf_per_restart": 30.286178861788617
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 41,
+      "result": "SAT",
+      "decisions": 15167,
+      "restarts": 183,
+      "conflicts": 12154,
+      "propagations": 454205,
+      "dec_per_restart": 82.87978142076503,
+      "conf_per_restart": 66.4153005464481
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 42,
+      "result": "UNSAT",
+      "decisions": 14223,
+      "restarts": 139,
+      "conflicts": 11874,
+      "propagations": 420409,
+      "dec_per_restart": 102.32374100719424,
+      "conf_per_restart": 85.42446043165468
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 43,
+      "result": "UNSAT",
+      "decisions": 37658,
+      "restarts": 716,
+      "conflicts": 29098,
+      "propagations": 1167555,
+      "dec_per_restart": 52.59497206703911,
+      "conf_per_restart": 40.63966480446928
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 44,
+      "result": "SAT",
+      "decisions": 13204,
+      "restarts": 282,
+      "conflicts": 9384,
+      "propagations": 348253,
+      "dec_per_restart": 46.822695035460995,
+      "conf_per_restart": 33.276595744680854
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 45,
+      "result": "SAT",
+      "decisions": 24742,
+      "restarts": 220,
+      "conflicts": 21014,
+      "propagations": 855683,
+      "dec_per_restart": 112.46363636363637,
+      "conf_per_restart": 95.51818181818182
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 46,
+      "result": "SAT",
+      "decisions": 1908,
+      "restarts": 0,
+      "conflicts": 1683,
+      "propagations": 64181,
+      "dec_per_restart": 1908.0,
+      "conf_per_restart": 1683.0
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 47,
+      "result": "SAT",
+      "decisions": 25377,
+      "restarts": 261,
+      "conflicts": 21008,
+      "propagations": 811002,
+      "dec_per_restart": 97.22988505747126,
+      "conf_per_restart": 80.4904214559387
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 48,
+      "result": "UNSAT",
+      "decisions": 23097,
+      "restarts": 457,
+      "conflicts": 16636,
+      "propagations": 611367,
+      "dec_per_restart": 50.540481400437635,
+      "conf_per_restart": 36.40262582056893
+    },
+    {
+      "n": 200,
+      "alpha": 4.26,
+      "seed": 49,
+      "result": "SAT",
+      "decisions": 15815,
+      "restarts": 51,
+      "conflicts": 14157,
+      "propagations": 512630,
+      "dec_per_restart": 310.0980392156863,
+      "conf_per_restart": 277.5882352941176
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 0,
+      "result": "SAT",
+      "decisions": 1800,
+      "restarts": 11,
+      "conflicts": 1279,
+      "propagations": 71426,
+      "dec_per_restart": 163.63636363636363,
+      "conf_per_restart": 116.27272727272727
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 1,
+      "result": "SAT",
+      "decisions": 1110,
+      "restarts": 12,
+      "conflicts": 676,
+      "propagations": 36522,
+      "dec_per_restart": 92.5,
+      "conf_per_restart": 56.333333333333336
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 2,
+      "result": "SAT",
+      "decisions": 530,
+      "restarts": 1,
+      "conflicts": 380,
+      "propagations": 19247,
+      "dec_per_restart": 530.0,
+      "conf_per_restart": 380.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 3,
+      "result": "SAT",
+      "decisions": 183,
+      "restarts": 0,
+      "conflicts": 105,
+      "propagations": 6320,
+      "dec_per_restart": 183.0,
+      "conf_per_restart": 105.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 4,
+      "result": "SAT",
+      "decisions": 503,
+      "restarts": 10,
+      "conflicts": 168,
+      "propagations": 9583,
+      "dec_per_restart": 50.3,
+      "conf_per_restart": 16.8
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 5,
+      "result": "SAT",
+      "decisions": 263,
+      "restarts": 3,
+      "conflicts": 128,
+      "propagations": 6155,
+      "dec_per_restart": 87.66666666666667,
+      "conf_per_restart": 42.666666666666664
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 6,
+      "result": "SAT",
+      "decisions": 212,
+      "restarts": 0,
+      "conflicts": 119,
+      "propagations": 5905,
+      "dec_per_restart": 212.0,
+      "conf_per_restart": 119.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 7,
+      "result": "SAT",
+      "decisions": 194,
+      "restarts": 1,
+      "conflicts": 77,
+      "propagations": 4578,
+      "dec_per_restart": 194.0,
+      "conf_per_restart": 77.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 8,
+      "result": "SAT",
+      "decisions": 727,
+      "restarts": 2,
+      "conflicts": 518,
+      "propagations": 27533,
+      "dec_per_restart": 363.5,
+      "conf_per_restart": 259.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 9,
+      "result": "SAT",
+      "decisions": 1727,
+      "restarts": 20,
+      "conflicts": 985,
+      "propagations": 53296,
+      "dec_per_restart": 86.35,
+      "conf_per_restart": 49.25
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 10,
+      "result": "SAT",
+      "decisions": 310,
+      "restarts": 2,
+      "conflicts": 139,
+      "propagations": 7915,
+      "dec_per_restart": 155.0,
+      "conf_per_restart": 69.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 11,
+      "result": "SAT",
+      "decisions": 626,
+      "restarts": 2,
+      "conflicts": 445,
+      "propagations": 25779,
+      "dec_per_restart": 313.0,
+      "conf_per_restart": 222.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 12,
+      "result": "SAT",
+      "decisions": 640,
+      "restarts": 5,
+      "conflicts": 374,
+      "propagations": 20413,
+      "dec_per_restart": 128.0,
+      "conf_per_restart": 74.8
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 13,
+      "result": "SAT",
+      "decisions": 588,
+      "restarts": 4,
+      "conflicts": 371,
+      "propagations": 19755,
+      "dec_per_restart": 147.0,
+      "conf_per_restart": 92.75
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 14,
+      "result": "SAT",
+      "decisions": 338,
+      "restarts": 3,
+      "conflicts": 109,
+      "propagations": 7264,
+      "dec_per_restart": 112.66666666666667,
+      "conf_per_restart": 36.333333333333336
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 15,
+      "result": "SAT",
+      "decisions": 829,
+      "restarts": 4,
+      "conflicts": 588,
+      "propagations": 33498,
+      "dec_per_restart": 207.25,
+      "conf_per_restart": 147.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 16,
+      "result": "SAT",
+      "decisions": 821,
+      "restarts": 2,
+      "conflicts": 623,
+      "propagations": 33065,
+      "dec_per_restart": 410.5,
+      "conf_per_restart": 311.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 17,
+      "result": "SAT",
+      "decisions": 976,
+      "restarts": 7,
+      "conflicts": 663,
+      "propagations": 37837,
+      "dec_per_restart": 139.42857142857142,
+      "conf_per_restart": 94.71428571428571
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 18,
+      "result": "SAT",
+      "decisions": 929,
+      "restarts": 3,
+      "conflicts": 710,
+      "propagations": 36596,
+      "dec_per_restart": 309.6666666666667,
+      "conf_per_restart": 236.66666666666666
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 19,
+      "result": "SAT",
+      "decisions": 288,
+      "restarts": 3,
+      "conflicts": 102,
+      "propagations": 5810,
+      "dec_per_restart": 96.0,
+      "conf_per_restart": 34.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 20,
+      "result": "SAT",
+      "decisions": 104,
+      "restarts": 0,
+      "conflicts": 34,
+      "propagations": 1999,
+      "dec_per_restart": 104.0,
+      "conf_per_restart": 34.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 21,
+      "result": "SAT",
+      "decisions": 169,
+      "restarts": 1,
+      "conflicts": 62,
+      "propagations": 3451,
+      "dec_per_restart": 169.0,
+      "conf_per_restart": 62.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 22,
+      "result": "SAT",
+      "decisions": 635,
+      "restarts": 2,
+      "conflicts": 457,
+      "propagations": 22825,
+      "dec_per_restart": 317.5,
+      "conf_per_restart": 228.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 23,
+      "result": "SAT",
+      "decisions": 391,
+      "restarts": 4,
+      "conflicts": 177,
+      "propagations": 9693,
+      "dec_per_restart": 97.75,
+      "conf_per_restart": 44.25
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 24,
+      "result": "SAT",
+      "decisions": 1271,
+      "restarts": 9,
+      "conflicts": 845,
+      "propagations": 44419,
+      "dec_per_restart": 141.22222222222223,
+      "conf_per_restart": 93.88888888888889
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 25,
+      "result": "SAT",
+      "decisions": 1520,
+      "restarts": 18,
+      "conflicts": 862,
+      "propagations": 49370,
+      "dec_per_restart": 84.44444444444444,
+      "conf_per_restart": 47.888888888888886
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 26,
+      "result": "SAT",
+      "decisions": 773,
+      "restarts": 5,
+      "conflicts": 494,
+      "propagations": 25602,
+      "dec_per_restart": 154.6,
+      "conf_per_restart": 98.8
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 27,
+      "result": "SAT",
+      "decisions": 498,
+      "restarts": 4,
+      "conflicts": 297,
+      "propagations": 15853,
+      "dec_per_restart": 124.5,
+      "conf_per_restart": 74.25
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 28,
+      "result": "SAT",
+      "decisions": 251,
+      "restarts": 1,
+      "conflicts": 121,
+      "propagations": 6637,
+      "dec_per_restart": 251.0,
+      "conf_per_restart": 121.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 29,
+      "result": "SAT",
+      "decisions": 472,
+      "restarts": 2,
+      "conflicts": 331,
+      "propagations": 19188,
+      "dec_per_restart": 236.0,
+      "conf_per_restart": 165.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 30,
+      "result": "SAT",
+      "decisions": 548,
+      "restarts": 3,
+      "conflicts": 360,
+      "propagations": 20276,
+      "dec_per_restart": 182.66666666666666,
+      "conf_per_restart": 120.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 31,
+      "result": "SAT",
+      "decisions": 1056,
+      "restarts": 4,
+      "conflicts": 798,
+      "propagations": 42102,
+      "dec_per_restart": 264.0,
+      "conf_per_restart": 199.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 32,
+      "result": "SAT",
+      "decisions": 382,
+      "restarts": 3,
+      "conflicts": 210,
+      "propagations": 11323,
+      "dec_per_restart": 127.33333333333333,
+      "conf_per_restart": 70.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 33,
+      "result": "SAT",
+      "decisions": 218,
+      "restarts": 1,
+      "conflicts": 85,
+      "propagations": 4704,
+      "dec_per_restart": 218.0,
+      "conf_per_restart": 85.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 34,
+      "result": "SAT",
+      "decisions": 324,
+      "restarts": 3,
+      "conflicts": 132,
+      "propagations": 7726,
+      "dec_per_restart": 108.0,
+      "conf_per_restart": 44.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 35,
+      "result": "SAT",
+      "decisions": 837,
+      "restarts": 2,
+      "conflicts": 647,
+      "propagations": 35467,
+      "dec_per_restart": 418.5,
+      "conf_per_restart": 323.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 36,
+      "result": "SAT",
+      "decisions": 1856,
+      "restarts": 2,
+      "conflicts": 1569,
+      "propagations": 84644,
+      "dec_per_restart": 928.0,
+      "conf_per_restart": 784.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 37,
+      "result": "SAT",
+      "decisions": 342,
+      "restarts": 3,
+      "conflicts": 161,
+      "propagations": 8260,
+      "dec_per_restart": 114.0,
+      "conf_per_restart": 53.666666666666664
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 38,
+      "result": "SAT",
+      "decisions": 685,
+      "restarts": 3,
+      "conflicts": 475,
+      "propagations": 26434,
+      "dec_per_restart": 228.33333333333334,
+      "conf_per_restart": 158.33333333333334
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 39,
+      "result": "SAT",
+      "decisions": 294,
+      "restarts": 2,
+      "conflicts": 137,
+      "propagations": 6999,
+      "dec_per_restart": 147.0,
+      "conf_per_restart": 68.5
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 40,
+      "result": "SAT",
+      "decisions": 1062,
+      "restarts": 6,
+      "conflicts": 755,
+      "propagations": 41100,
+      "dec_per_restart": 177.0,
+      "conf_per_restart": 125.83333333333333
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 41,
+      "result": "SAT",
+      "decisions": 342,
+      "restarts": 3,
+      "conflicts": 146,
+      "propagations": 8014,
+      "dec_per_restart": 114.0,
+      "conf_per_restart": 48.666666666666664
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 42,
+      "result": "SAT",
+      "decisions": 2248,
+      "restarts": 7,
+      "conflicts": 1816,
+      "propagations": 90756,
+      "dec_per_restart": 321.14285714285717,
+      "conf_per_restart": 259.42857142857144
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 43,
+      "result": "SAT",
+      "decisions": 1023,
+      "restarts": 11,
+      "conflicts": 606,
+      "propagations": 31219,
+      "dec_per_restart": 93.0,
+      "conf_per_restart": 55.09090909090909
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 44,
+      "result": "SAT",
+      "decisions": 699,
+      "restarts": 6,
+      "conflicts": 403,
+      "propagations": 21379,
+      "dec_per_restart": 116.5,
+      "conf_per_restart": 67.16666666666667
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 45,
+      "result": "SAT",
+      "decisions": 1754,
+      "restarts": 8,
+      "conflicts": 1329,
+      "propagations": 67480,
+      "dec_per_restart": 219.25,
+      "conf_per_restart": 166.125
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 46,
+      "result": "SAT",
+      "decisions": 256,
+      "restarts": 1,
+      "conflicts": 145,
+      "propagations": 7469,
+      "dec_per_restart": 256.0,
+      "conf_per_restart": 145.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 47,
+      "result": "SAT",
+      "decisions": 178,
+      "restarts": 0,
+      "conflicts": 100,
+      "propagations": 5577,
+      "dec_per_restart": 178.0,
+      "conf_per_restart": 100.0
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 48,
+      "result": "SAT",
+      "decisions": 1123,
+      "restarts": 16,
+      "conflicts": 578,
+      "propagations": 30942,
+      "dec_per_restart": 70.1875,
+      "conf_per_restart": 36.125
+    },
+    {
+      "n": 300,
+      "alpha": 3.5,
+      "seed": 49,
+      "result": "SAT",
+      "decisions": 633,
+      "restarts": 11,
+      "conflicts": 216,
+      "propagations": 12118,
+      "dec_per_restart": 57.54545454545455,
+      "conf_per_restart": 19.636363636363637
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 0,
+      "result": "SAT",
+      "decisions": 31124,
+      "restarts": 427,
+      "conflicts": 21019,
+      "propagations": 1038471,
+      "dec_per_restart": 72.88992974238876,
+      "conf_per_restart": 49.2248243559719
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 7,
+      "result": "SAT",
+      "decisions": 32003,
+      "restarts": 438,
+      "conflicts": 21008,
+      "propagations": 1099391,
+      "dec_per_restart": 73.0662100456621,
+      "conf_per_restart": 47.9634703196347
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 14,
+      "result": "SAT",
+      "decisions": 52595,
+      "restarts": 966,
+      "conflicts": 31232,
+      "propagations": 1642212,
+      "dec_per_restart": 54.44616977225673,
+      "conf_per_restart": 32.33126293995859
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 15,
+      "result": "SAT",
+      "decisions": 17930,
+      "restarts": 98,
+      "conflicts": 14789,
+      "propagations": 712044,
+      "dec_per_restart": 182.9591836734694,
+      "conf_per_restart": 150.90816326530611
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 17,
+      "result": "SAT",
+      "decisions": 26266,
+      "restarts": 165,
+      "conflicts": 21009,
+      "propagations": 1113785,
+      "dec_per_restart": 159.1878787878788,
+      "conf_per_restart": 127.32727272727273
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 20,
+      "result": "SAT",
+      "decisions": 59768,
+      "restarts": 1133,
+      "conflicts": 36407,
+      "propagations": 1869130,
+      "dec_per_restart": 52.75198587819947,
+      "conf_per_restart": 32.13327449249779
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 27,
+      "result": "SAT",
+      "decisions": 66910,
+      "restarts": 962,
+      "conflicts": 45012,
+      "propagations": 2337453,
+      "dec_per_restart": 69.55301455301455,
+      "conf_per_restart": 46.79002079002079
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 28,
+      "result": "SAT",
+      "decisions": 56980,
+      "restarts": 771,
+      "conflicts": 40132,
+      "propagations": 1995477,
+      "dec_per_restart": 73.90402075226977,
+      "conf_per_restart": 52.05188067444877
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 37,
+      "result": "SAT",
+      "decisions": 64450,
+      "restarts": 806,
+      "conflicts": 45013,
+      "propagations": 2325287,
+      "dec_per_restart": 79.96277915632754,
+      "conf_per_restart": 55.84739454094293
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 40,
+      "result": "SAT",
+      "decisions": 54254,
+      "restarts": 946,
+      "conflicts": 33578,
+      "propagations": 1758655,
+      "dec_per_restart": 57.35095137420719,
+      "conf_per_restart": 35.494714587737846
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 46,
+      "result": "SAT",
+      "decisions": 26523,
+      "restarts": 177,
+      "conflicts": 21014,
+      "propagations": 1087022,
+      "dec_per_restart": 149.84745762711864,
+      "conf_per_restart": 118.7231638418079
+    },
+    {
+      "n": 300,
+      "alpha": 4.26,
+      "seed": 47,
+      "result": "SAT",
+      "decisions": 29822,
+      "restarts": 332,
+      "conflicts": 21011,
+      "propagations": 1077330,
+      "dec_per_restart": 89.82530120481928,
+      "conf_per_restart": 63.286144578313255
+    }
+  ],
+  "exp4_unsat": [
+    {
+      "n": 100,
+      "seed": 0,
+      "status": "SAT",
+      "fixpoint_depth": 0.27,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 1,
+      "status": "SAT",
+      "fixpoint_depth": 0.25,
+      "random_depth": 0.19,
+      "random_contradiction_at": 0.19,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 2,
+      "status": "SAT",
+      "fixpoint_depth": 0.34,
+      "random_depth": 0.19,
+      "random_contradiction_at": 0.2,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 3,
+      "status": "UNSAT",
+      "random_depth": 0.15,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 4,
+      "status": "SAT",
+      "fixpoint_depth": 0.32,
+      "random_depth": 0.18,
+      "random_contradiction_at": 0.18,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 5,
+      "status": "SAT",
+      "fixpoint_depth": 0.3,
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 6,
+      "status": "UNSAT",
+      "random_depth": 0.18,
+      "random_contradiction_at": 0.18,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 7,
+      "status": "UNSAT",
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 8,
+      "status": "UNSAT",
+      "random_depth": 0.16,
+      "random_contradiction_at": 0.16,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 9,
+      "status": "UNSAT",
+      "random_depth": 0.08,
+      "random_contradiction_at": 0.08,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 10,
+      "status": "SAT",
+      "fixpoint_depth": 0.31,
+      "random_depth": 0.2,
+      "random_contradiction_at": 0.2,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 11,
+      "status": "UNSAT",
+      "random_depth": 0.06,
+      "random_contradiction_at": 0.06,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 12,
+      "status": "SAT",
+      "fixpoint_depth": 0.28,
+      "random_depth": 0.15,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 13,
+      "status": "SAT",
+      "fixpoint_depth": 0.43,
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 14,
+      "status": "SAT",
+      "fixpoint_depth": 0.28,
+      "random_depth": 0.14,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 15,
+      "status": "SAT",
+      "fixpoint_depth": 0.22,
+      "random_depth": 0.15,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 16,
+      "status": "UNSAT",
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 17,
+      "status": "SAT",
+      "fixpoint_depth": 0.28,
+      "random_depth": 0.18,
+      "random_contradiction_at": 0.2,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 18,
+      "status": "SAT",
+      "fixpoint_depth": 0.35,
+      "random_depth": 0.21,
+      "random_contradiction_at": 0.22,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 19,
+      "status": "SAT",
+      "fixpoint_depth": 0.41,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 20,
+      "status": "UNSAT",
+      "random_depth": 0.21,
+      "random_contradiction_at": 0.22,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 21,
+      "status": "UNSAT",
+      "random_depth": 0.14,
+      "random_contradiction_at": 0.14,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 22,
+      "status": "SAT",
+      "fixpoint_depth": 0.25,
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.1,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 23,
+      "status": "UNSAT",
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.14,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 24,
+      "status": "SAT",
+      "fixpoint_depth": 0.32,
+      "random_depth": 0.07,
+      "random_contradiction_at": 0.07,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 25,
+      "status": "UNSAT",
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 26,
+      "status": "UNSAT",
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 27,
+      "status": "SAT",
+      "fixpoint_depth": 0.28,
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 28,
+      "status": "UNSAT",
+      "random_depth": 0.09,
+      "random_contradiction_at": 0.09,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 29,
+      "status": "SAT",
+      "fixpoint_depth": 0.3,
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 30,
+      "status": "SAT",
+      "fixpoint_depth": 0.31,
+      "random_depth": 0.14,
+      "random_contradiction_at": 0.14,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 31,
+      "status": "UNSAT",
+      "random_depth": 0.07,
+      "random_contradiction_at": 0.08,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 32,
+      "status": "SAT",
+      "fixpoint_depth": 0.36,
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.13,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 33,
+      "status": "UNSAT",
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 34,
+      "status": "SAT",
+      "fixpoint_depth": 0.3,
+      "random_depth": 0.14,
+      "random_contradiction_at": 0.14,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 35,
+      "status": "SAT",
+      "fixpoint_depth": 0.33,
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 36,
+      "status": "SAT",
+      "fixpoint_depth": 0.23,
+      "random_depth": 0.15,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 37,
+      "status": "SAT",
+      "fixpoint_depth": 0.31,
+      "random_depth": 0.09,
+      "random_contradiction_at": 0.09,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 38,
+      "status": "SAT",
+      "fixpoint_depth": 0.22,
+      "random_depth": 0.09,
+      "random_contradiction_at": 0.09,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 39,
+      "status": "UNSAT",
+      "random_depth": 0.08,
+      "random_contradiction_at": 0.08,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 40,
+      "status": "SAT",
+      "fixpoint_depth": 0.33,
+      "random_depth": 0.19,
+      "random_contradiction_at": 0.2,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 41,
+      "status": "SAT",
+      "fixpoint_depth": 0.37,
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.1,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 42,
+      "status": "SAT",
+      "fixpoint_depth": 0.26,
+      "random_depth": 0.15,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 43,
+      "status": "UNSAT",
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 44,
+      "status": "SAT",
+      "fixpoint_depth": 0.29,
+      "random_depth": 0.14,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 45,
+      "status": "SAT",
+      "fixpoint_depth": 0.32,
+      "random_depth": 0.17,
+      "random_contradiction_at": 0.18,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 46,
+      "status": "SAT",
+      "fixpoint_depth": 0.25,
+      "random_depth": 0.14,
+      "random_contradiction_at": 0.14,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 47,
+      "status": "SAT",
+      "fixpoint_depth": 0.35,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 48,
+      "status": "SAT",
+      "fixpoint_depth": 0.25,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 100,
+      "seed": 49,
+      "status": "SAT",
+      "fixpoint_depth": 0.33,
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 0,
+      "status": "SAT",
+      "fixpoint_depth": 0.275,
+      "random_depth": 0.055,
+      "random_contradiction_at": 0.055,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 1,
+      "status": "UNSAT",
+      "random_depth": 0.105,
+      "random_contradiction_at": 0.105,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 2,
+      "status": "SAT",
+      "fixpoint_depth": 0.22,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 3,
+      "status": "SAT",
+      "fixpoint_depth": 0.225,
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 4,
+      "status": "UNSAT",
+      "random_depth": 0.105,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 5,
+      "status": "SAT",
+      "fixpoint_depth": 0.245,
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 6,
+      "status": "UNSAT",
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 7,
+      "status": "UNSAT",
+      "random_depth": 0.135,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 8,
+      "status": "UNSAT",
+      "random_depth": 0.09,
+      "random_contradiction_at": 0.09,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 9,
+      "status": "SAT",
+      "fixpoint_depth": 0.28,
+      "random_depth": 0.09,
+      "random_contradiction_at": 0.09,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 10,
+      "status": "UNSAT",
+      "random_depth": 0.125,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 11,
+      "status": "UNSAT",
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 12,
+      "status": "UNSAT",
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 13,
+      "status": "UNSAT",
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 14,
+      "status": "SAT",
+      "fixpoint_depth": 0.255,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 15,
+      "status": "SAT",
+      "fixpoint_depth": 0.2,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 16,
+      "status": "UNSAT",
+      "random_depth": 0.065,
+      "random_contradiction_at": 0.07,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 17,
+      "status": "UNSAT",
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 18,
+      "status": "SAT",
+      "fixpoint_depth": 0.33,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 19,
+      "status": "UNSAT",
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 20,
+      "status": "UNSAT",
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 21,
+      "status": "SAT",
+      "fixpoint_depth": 0.245,
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 22,
+      "status": "UNSAT",
+      "random_depth": 0.105,
+      "random_contradiction_at": 0.105,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 23,
+      "status": "UNSAT",
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.1,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 24,
+      "status": "SAT",
+      "fixpoint_depth": 0.32,
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.105,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 25,
+      "status": "SAT",
+      "fixpoint_depth": 0.255,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 26,
+      "status": "UNSAT",
+      "random_depth": 0.145,
+      "random_contradiction_at": 0.15,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 27,
+      "status": "UNSAT",
+      "random_depth": 0.095,
+      "random_contradiction_at": 0.1,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 28,
+      "status": "UNSAT",
+      "random_depth": 0.125,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 29,
+      "status": "UNSAT",
+      "random_depth": 0.135,
+      "random_contradiction_at": 0.135,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 30,
+      "status": "UNSAT",
+      "random_depth": 0.095,
+      "random_contradiction_at": 0.095,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 31,
+      "status": "UNSAT",
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 32,
+      "status": "SAT",
+      "fixpoint_depth": 0.25,
+      "random_depth": 0.125,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 33,
+      "status": "UNSAT",
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 34,
+      "status": "SAT",
+      "fixpoint_depth": 0.235,
+      "random_depth": 0.155,
+      "random_contradiction_at": 0.165,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 35,
+      "status": "SAT",
+      "fixpoint_depth": 0.255,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 36,
+      "status": "UNSAT",
+      "random_depth": 0.085,
+      "random_contradiction_at": 0.085,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 37,
+      "status": "UNSAT",
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.1,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 38,
+      "status": "SAT",
+      "fixpoint_depth": 0.2,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 39,
+      "status": "UNSAT",
+      "random_depth": 0.125,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 40,
+      "status": "UNSAT",
+      "random_depth": 0.11,
+      "random_contradiction_at": 0.11,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 41,
+      "status": "SAT",
+      "fixpoint_depth": 0.27,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 42,
+      "status": "UNSAT",
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.12,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 43,
+      "status": "UNSAT",
+      "random_depth": 0.09,
+      "random_contradiction_at": 0.09,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 44,
+      "status": "SAT",
+      "fixpoint_depth": 0.23,
+      "random_depth": 0.12,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 45,
+      "status": "SAT",
+      "fixpoint_depth": 0.31,
+      "random_depth": 0.1,
+      "random_contradiction_at": 0.1,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 46,
+      "status": "SAT",
+      "fixpoint_depth": 0.34,
+      "random_depth": 0.125,
+      "random_contradiction_at": 0.125,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 47,
+      "status": "SAT",
+      "fixpoint_depth": 0.31,
+      "random_depth": 0.13,
+      "random_contradiction_at": 0.135,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 48,
+      "status": "UNSAT",
+      "random_depth": 0.095,
+      "random_contradiction_at": 0.095,
+      "propagation_reach": 0.0
+    },
+    {
+      "n": 200,
+      "seed": 49,
+      "status": "SAT",
+      "fixpoint_depth": 0.225,
+      "random_depth": 0.115,
+      "random_contradiction_at": 0.115,
+      "propagation_reach": 0.0
+    }
+  ],
+  "exp5_survivorship": [
+    {
+      "budget": 50000,
+      "seed": 0,
+      "depth": 0.25666666666666665,
+      "decisions": 31124,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 1,
+      "status": "BUDGET",
+      "decisions": 78165
+    },
+    {
+      "budget": 50000,
+      "seed": 2,
+      "status": "BUDGET",
+      "decisions": 77241
+    },
+    {
+      "budget": 50000,
+      "seed": 3,
+      "status": "BUDGET",
+      "decisions": 68685
+    },
+    {
+      "budget": 50000,
+      "seed": 4,
+      "status": "BUDGET",
+      "decisions": 64042
+    },
+    {
+      "budget": 50000,
+      "seed": 5,
+      "status": "BUDGET",
+      "decisions": 68818
+    },
+    {
+      "budget": 50000,
+      "seed": 6,
+      "status": "BUDGET",
+      "decisions": 74513
+    },
+    {
+      "budget": 50000,
+      "seed": 7,
+      "depth": 0.29333333333333333,
+      "decisions": 32003,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 8,
+      "status": "BUDGET",
+      "decisions": 63740
+    },
+    {
+      "budget": 50000,
+      "seed": 9,
+      "status": "BUDGET",
+      "decisions": 73225
+    },
+    {
+      "budget": 50000,
+      "seed": 10,
+      "status": "BUDGET",
+      "decisions": 65285
+    },
+    {
+      "budget": 50000,
+      "seed": 11,
+      "status": "BUDGET",
+      "decisions": 84334
+    },
+    {
+      "budget": 50000,
+      "seed": 12,
+      "status": "BUDGET",
+      "decisions": 70511
+    },
+    {
+      "budget": 50000,
+      "seed": 13,
+      "status": "BUDGET",
+      "decisions": 68195
+    },
+    {
+      "budget": 50000,
+      "seed": 14,
+      "depth": 0.25333333333333335,
+      "decisions": 52595,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 15,
+      "depth": 0.26,
+      "decisions": 17930,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 16,
+      "status": "BUDGET",
+      "decisions": 65146
+    },
+    {
+      "budget": 50000,
+      "seed": 17,
+      "depth": 0.3333333333333333,
+      "decisions": 26266,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 18,
+      "status": "BUDGET",
+      "decisions": 77497
+    },
+    {
+      "budget": 50000,
+      "seed": 19,
+      "status": "BUDGET",
+      "decisions": 68275
+    },
+    {
+      "budget": 50000,
+      "seed": 20,
+      "depth": 0.26,
+      "decisions": 59768,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 21,
+      "status": "BUDGET",
+      "decisions": 70300
+    },
+    {
+      "budget": 50000,
+      "seed": 22,
+      "status": "BUDGET",
+      "decisions": 67821
+    },
+    {
+      "budget": 50000,
+      "seed": 23,
+      "status": "BUDGET",
+      "decisions": 77295
+    },
+    {
+      "budget": 50000,
+      "seed": 24,
+      "status": "BUDGET",
+      "decisions": 64387
+    },
+    {
+      "budget": 50000,
+      "seed": 25,
+      "status": "BUDGET",
+      "decisions": 76500
+    },
+    {
+      "budget": 50000,
+      "seed": 26,
+      "status": "BUDGET",
+      "decisions": 70796
+    },
+    {
+      "budget": 50000,
+      "seed": 27,
+      "depth": 0.26,
+      "decisions": 66910,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 28,
+      "depth": 0.22,
+      "decisions": 56980,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 29,
+      "status": "BUDGET",
+      "decisions": 73574
+    },
+    {
+      "budget": 50000,
+      "seed": 30,
+      "status": "BUDGET",
+      "decisions": 66711
+    },
+    {
+      "budget": 50000,
+      "seed": 31,
+      "status": "BUDGET",
+      "decisions": 69010
+    },
+    {
+      "budget": 50000,
+      "seed": 32,
+      "status": "BUDGET",
+      "decisions": 75993
+    },
+    {
+      "budget": 50000,
+      "seed": 33,
+      "status": "BUDGET",
+      "decisions": 70373
+    },
+    {
+      "budget": 50000,
+      "seed": 34,
+      "status": "BUDGET",
+      "decisions": 73013
+    },
+    {
+      "budget": 50000,
+      "seed": 35,
+      "status": "BUDGET",
+      "decisions": 70903
+    },
+    {
+      "budget": 50000,
+      "seed": 36,
+      "status": "BUDGET",
+      "decisions": 71500
+    },
+    {
+      "budget": 50000,
+      "seed": 37,
+      "depth": 0.27,
+      "decisions": 64450,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 38,
+      "status": "BUDGET",
+      "decisions": 77745
+    },
+    {
+      "budget": 50000,
+      "seed": 39,
+      "status": "BUDGET",
+      "decisions": 67192
+    },
+    {
+      "budget": 50000,
+      "seed": 40,
+      "depth": 0.2633333333333333,
+      "decisions": 54254,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 41,
+      "status": "BUDGET",
+      "decisions": 69069
+    },
+    {
+      "budget": 50000,
+      "seed": 42,
+      "status": "BUDGET",
+      "decisions": 59673
+    },
+    {
+      "budget": 50000,
+      "seed": 43,
+      "status": "BUDGET",
+      "decisions": 73101
+    },
+    {
+      "budget": 50000,
+      "seed": 44,
+      "status": "BUDGET",
+      "decisions": 68094
+    },
+    {
+      "budget": 50000,
+      "seed": 45,
+      "status": "BUDGET",
+      "decisions": 66468
+    },
+    {
+      "budget": 50000,
+      "seed": 46,
+      "depth": 0.27666666666666667,
+      "decisions": 26523,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 47,
+      "depth": 0.24,
+      "decisions": 29822,
+      "status": "SAT"
+    },
+    {
+      "budget": 50000,
+      "seed": 48,
+      "status": "BUDGET",
+      "decisions": 74081
+    },
+    {
+      "budget": 50000,
+      "seed": 49,
+      "status": "BUDGET",
+      "decisions": 78060
+    },
+    {
+      "budget": 200000,
+      "seed": 0,
+      "depth": 0.25666666666666665,
+      "decisions": 31124,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 1,
+      "status": "BUDGET",
+      "decisions": 316760
+    },
+    {
+      "budget": 200000,
+      "seed": 2,
+      "status": "BUDGET",
+      "decisions": 326007
+    },
+    {
+      "budget": 200000,
+      "seed": 3,
+      "status": "BUDGET",
+      "decisions": 311079
+    },
+    {
+      "budget": 200000,
+      "seed": 4,
+      "depth": 0.22,
+      "decisions": 235592,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 5,
+      "status": "BUDGET",
+      "decisions": 302898
+    },
+    {
+      "budget": 200000,
+      "seed": 6,
+      "status": "BUDGET",
+      "decisions": 329712
+    },
+    {
+      "budget": 200000,
+      "seed": 7,
+      "depth": 0.29333333333333333,
+      "decisions": 32003,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 8,
+      "status": "BUDGET",
+      "decisions": 298996
+    },
+    {
+      "budget": 200000,
+      "seed": 9,
+      "status": "BUDGET",
+      "decisions": 330575
+    },
+    {
+      "budget": 200000,
+      "seed": 10,
+      "status": "BUDGET",
+      "decisions": 309824
+    },
+    {
+      "budget": 200000,
+      "seed": 11,
+      "status": "BUDGET",
+      "decisions": 328915
+    },
+    {
+      "budget": 200000,
+      "seed": 12,
+      "status": "BUDGET",
+      "decisions": 315021
+    },
+    {
+      "budget": 200000,
+      "seed": 13,
+      "status": "BUDGET",
+      "decisions": 298584
+    },
+    {
+      "budget": 200000,
+      "seed": 14,
+      "depth": 0.25333333333333335,
+      "decisions": 52595,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 15,
+      "depth": 0.26,
+      "decisions": 17930,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 16,
+      "status": "BUDGET",
+      "decisions": 289049
+    },
+    {
+      "budget": 200000,
+      "seed": 17,
+      "depth": 0.3333333333333333,
+      "decisions": 26266,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 18,
+      "status": "BUDGET",
+      "decisions": 328047
+    },
+    {
+      "budget": 200000,
+      "seed": 19,
+      "depth": 0.23666666666666666,
+      "decisions": 68647,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 20,
+      "depth": 0.26,
+      "decisions": 59768,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 21,
+      "status": "BUDGET",
+      "decisions": 320021
+    },
+    {
+      "budget": 200000,
+      "seed": 22,
+      "status": "BUDGET",
+      "decisions": 306876
+    },
+    {
+      "budget": 200000,
+      "seed": 23,
+      "status": "BUDGET",
+      "decisions": 306420
+    },
+    {
+      "budget": 200000,
+      "seed": 24,
+      "depth": 0.30666666666666664,
+      "decisions": 190415,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 25,
+      "depth": 0.22,
+      "decisions": 271897,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 26,
+      "status": "BUDGET",
+      "decisions": 302936
+    },
+    {
+      "budget": 200000,
+      "seed": 27,
+      "depth": 0.26,
+      "decisions": 66910,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 28,
+      "depth": 0.22,
+      "decisions": 56980,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 29,
+      "status": "BUDGET",
+      "decisions": 321808
+    },
+    {
+      "budget": 200000,
+      "seed": 30,
+      "depth": 0.25,
+      "decisions": 111868,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 31,
+      "status": "BUDGET",
+      "decisions": 313427
+    },
+    {
+      "budget": 200000,
+      "seed": 32,
+      "status": "BUDGET",
+      "decisions": 319720
+    },
+    {
+      "budget": 200000,
+      "seed": 33,
+      "status": "BUDGET",
+      "decisions": 308232
+    },
+    {
+      "budget": 200000,
+      "seed": 34,
+      "depth": 0.24333333333333335,
+      "decisions": 228756,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 35,
+      "status": "BUDGET",
+      "decisions": 288066
+    },
+    {
+      "budget": 200000,
+      "seed": 36,
+      "status": "BUDGET",
+      "decisions": 332077
+    },
+    {
+      "budget": 200000,
+      "seed": 37,
+      "depth": 0.27,
+      "decisions": 64450,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 38,
+      "depth": 0.2733333333333333,
+      "decisions": 220854,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 39,
+      "status": "BUDGET",
+      "decisions": 310816
+    },
+    {
+      "budget": 200000,
+      "seed": 40,
+      "depth": 0.2633333333333333,
+      "decisions": 54254,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 41,
+      "status": "BUDGET",
+      "decisions": 292252
+    },
+    {
+      "budget": 200000,
+      "seed": 42,
+      "depth": 0.23666666666666666,
+      "decisions": 262576,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 43,
+      "status": "BUDGET",
+      "decisions": 333999
+    },
+    {
+      "budget": 200000,
+      "seed": 44,
+      "status": "BUDGET",
+      "decisions": 318020
+    },
+    {
+      "budget": 200000,
+      "seed": 45,
+      "status": "BUDGET",
+      "decisions": 317626
+    },
+    {
+      "budget": 200000,
+      "seed": 46,
+      "depth": 0.27666666666666667,
+      "decisions": 26523,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 47,
+      "depth": 0.24,
+      "decisions": 29822,
+      "status": "SAT"
+    },
+    {
+      "budget": 200000,
+      "seed": 48,
+      "status": "BUDGET",
+      "decisions": 304770
+    },
+    {
+      "budget": 200000,
+      "seed": 49,
+      "status": "BUDGET",
+      "decisions": 319852
+    }
+  ]
+}

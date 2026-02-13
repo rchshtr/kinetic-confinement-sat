@@ -1,0 +1,1224 @@
+{
+  "metadata": {
+    "n_vertices": 50,
+    "densities": [
+      0.1,
+      0.2
+    ],
+    "graph_types": [
+      "random",
+      "planted"
+    ],
+    "k_colors": 3,
+    "instances_per_density": 5,
+    "solvers": [
+      "Glucose",
+      "MiniSat",
+      "CaDiCaL"
+    ],
+    "total_experiments": 60,
+    "seed": 42
+  },
+  "results": [
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 560,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 510
+      },
+      "decisions": 42,
+      "propagations": 521,
+      "conflicts": 15,
+      "solve_time": 0.00014591217041015625,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 593,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 543
+      },
+      "decisions": 57,
+      "propagations": 1715,
+      "conflicts": 42,
+      "solve_time": 0.0001888275146484375,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 632,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 582
+      },
+      "decisions": 14,
+      "propagations": 192,
+      "conflicts": 11,
+      "solve_time": 7.581710815429688e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 599,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 549
+      },
+      "decisions": 18,
+      "propagations": 79,
+      "conflicts": 10,
+      "solve_time": 3.933906555175781e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 563,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 513
+      },
+      "decisions": 44,
+      "propagations": 1021,
+      "conflicts": 29,
+      "solve_time": 0.00010895729064941406,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 587,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 537
+      },
+      "decisions": 28,
+      "propagations": 1290,
+      "conflicts": 26,
+      "solve_time": 0.00020313262939453125,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 548,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 498
+      },
+      "decisions": 29,
+      "propagations": 358,
+      "conflicts": 23,
+      "solve_time": 0.0001308917999267578,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 605,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 555
+      },
+      "decisions": 25,
+      "propagations": 192,
+      "conflicts": 11,
+      "solve_time": 2.002716064453125e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 545,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 495
+      },
+      "decisions": 49,
+      "propagations": 2054,
+      "conflicts": 48,
+      "solve_time": 0.00019693374633789062,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 590,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 540
+      },
+      "decisions": 20,
+      "propagations": 366,
+      "conflicts": 16,
+      "solve_time": 4.792213439941406e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 599,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 549
+      },
+      "decisions": 34,
+      "propagations": 1268,
+      "conflicts": 29,
+      "solve_time": 7.224082946777344e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 581,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 531
+      },
+      "decisions": 19,
+      "propagations": 700,
+      "conflicts": 18,
+      "solve_time": 6.222724914550781e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 593,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 543
+      },
+      "decisions": 20,
+      "propagations": 235,
+      "conflicts": 13,
+      "solve_time": 3.1948089599609375e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 569,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 519
+      },
+      "decisions": 28,
+      "propagations": 189,
+      "conflicts": 10,
+      "solve_time": 1.4781951904296875e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 536,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 486
+      },
+      "decisions": 16,
+      "propagations": 488,
+      "conflicts": 15,
+      "solve_time": 4.291534423828125e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 461,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 411
+      },
+      "decisions": 34,
+      "propagations": 159,
+      "conflicts": 1,
+      "solve_time": 1.4066696166992188e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 371,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 321
+      },
+      "decisions": 60,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 7.867813110351562e-06,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 431,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 381
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 1.0967254638671875e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 416,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 366
+      },
+      "decisions": 70,
+      "propagations": 294,
+      "conflicts": 4,
+      "solve_time": 1.7881393432617188e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 443,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 393
+      },
+      "decisions": 35,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 8.821487426757812e-06,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 410,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 360
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 7.152557373046875e-06,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 455,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 405
+      },
+      "decisions": 45,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 1.0013580322265625e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 446,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 396
+      },
+      "decisions": 36,
+      "propagations": 185,
+      "conflicts": 1,
+      "solve_time": 1.2159347534179688e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 470,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 420
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 1.2159347534179688e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 434,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 384
+      },
+      "decisions": 38,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 9.059906005859375e-06,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 464,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 414
+      },
+      "decisions": 40,
+      "propagations": 244,
+      "conflicts": 4,
+      "solve_time": 1.4066696166992188e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 494,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 444
+      },
+      "decisions": 38,
+      "propagations": 858,
+      "conflicts": 18,
+      "solve_time": 7.772445678710938e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 458,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 408
+      },
+      "decisions": 37,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 9.059906005859375e-06,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 464,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 414
+      },
+      "decisions": 36,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 1.1205673217773438e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.1,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 461,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 411
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 8.106231689453125e-06,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 860,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 810
+      },
+      "decisions": 19,
+      "propagations": 144,
+      "conflicts": 12,
+      "solve_time": 2.3126602172851562e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 944,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 894
+      },
+      "decisions": 12,
+      "propagations": 171,
+      "conflicts": 7,
+      "solve_time": 1.0967254638671875e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 893,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 843
+      },
+      "decisions": 9,
+      "propagations": 199,
+      "conflicts": 9,
+      "solve_time": 2.5033950805664062e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 959,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 909
+      },
+      "decisions": 13,
+      "propagations": 60,
+      "conflicts": 11,
+      "solve_time": 1.8835067749023438e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 923,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 873
+      },
+      "decisions": 15,
+      "propagations": 189,
+      "conflicts": 8,
+      "solve_time": 1.2874603271484375e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 1031,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 981
+      },
+      "decisions": 8,
+      "propagations": 261,
+      "conflicts": 8,
+      "solve_time": 2.5033950805664062e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 950,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 900
+      },
+      "decisions": 18,
+      "propagations": 223,
+      "conflicts": 10,
+      "solve_time": 2.193450927734375e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 896,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 846
+      },
+      "decisions": 28,
+      "propagations": 1042,
+      "conflicts": 21,
+      "solve_time": 4.673004150390625e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 887,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 837
+      },
+      "decisions": 15,
+      "propagations": 364,
+      "conflicts": 13,
+      "solve_time": 3.4809112548828125e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 926,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 876
+      },
+      "decisions": 14,
+      "propagations": 52,
+      "conflicts": 9,
+      "solve_time": 1.4066696166992188e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 902,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 852
+      },
+      "decisions": 15,
+      "propagations": 229,
+      "conflicts": 8,
+      "solve_time": 1.3828277587890625e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 860,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 810
+      },
+      "decisions": 9,
+      "propagations": 345,
+      "conflicts": 10,
+      "solve_time": 2.8133392333984375e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 914,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 864
+      },
+      "decisions": 16,
+      "propagations": 100,
+      "conflicts": 10,
+      "solve_time": 1.4781951904296875e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 887,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 837
+      },
+      "decisions": 15,
+      "propagations": 247,
+      "conflicts": 11,
+      "solve_time": 1.5974044799804688e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "random",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 941,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 891
+      },
+      "decisions": 8,
+      "propagations": 277,
+      "conflicts": 8,
+      "solve_time": 2.09808349609375e-05,
+      "is_sat": false,
+      "is_planted_sat": false
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 695,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 645
+      },
+      "decisions": 18,
+      "propagations": 203,
+      "conflicts": 3,
+      "solve_time": 1.6927719116210938e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 638,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 588
+      },
+      "decisions": 22,
+      "propagations": 299,
+      "conflicts": 3,
+      "solve_time": 1.6927719116210938e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 0,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 686,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 636
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 8.797645568847656e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 683,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 633
+      },
+      "decisions": 23,
+      "propagations": 185,
+      "conflicts": 5,
+      "solve_time": 6.008148193359375e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 635,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 585
+      },
+      "decisions": 18,
+      "propagations": 507,
+      "conflicts": 7,
+      "solve_time": 6.413459777832031e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 1,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 680,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 630
+      },
+      "decisions": 10,
+      "propagations": 186,
+      "conflicts": 2,
+      "solve_time": 6.079673767089844e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 701,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 651
+      },
+      "decisions": 17,
+      "propagations": 327,
+      "conflicts": 5,
+      "solve_time": 5.078315734863281e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 647,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 597
+      },
+      "decisions": 25,
+      "propagations": 712,
+      "conflicts": 10,
+      "solve_time": 7.390975952148438e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 2,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 734,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 684
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 2.288818359375e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 674,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 624
+      },
+      "decisions": 12,
+      "propagations": 161,
+      "conflicts": 1,
+      "solve_time": 3.0040740966796875e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 677,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 627
+      },
+      "decisions": 15,
+      "propagations": 151,
+      "conflicts": 0,
+      "solve_time": 3.0040740966796875e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 3,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 728,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 678
+      },
+      "decisions": 0,
+      "propagations": 0,
+      "conflicts": 0,
+      "solve_time": 3.790855407714844e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "Glucose",
+      "n_vars": 150,
+      "n_clauses": 698,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 648
+      },
+      "decisions": 18,
+      "propagations": 292,
+      "conflicts": 7,
+      "solve_time": 4.410743713378906e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "MiniSat",
+      "n_vars": 150,
+      "n_clauses": 704,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 654
+      },
+      "decisions": 13,
+      "propagations": 237,
+      "conflicts": 3,
+      "solve_time": 1.9788742065429688e-05,
+      "is_sat": true,
+      "is_planted_sat": true
+    },
+    {
+      "n_vertices": 50,
+      "edge_density": 0.2,
+      "graph_type": "planted",
+      "k_colors": 3,
+      "instance_id": 4,
+      "solver_name": "CaDiCaL",
+      "n_vars": 150,
+      "n_clauses": 722,
+      "clause_size_dist": {
+        "3": 50,
+        "2": 672
+      },
+      "decisions": 11,
+      "propagations": 468,
+      "conflicts": 8,
+      "solve_time": 0.0001862049102783203,
+      "is_sat": true,
+      "is_planted_sat": true
+    }
+  ]
+}

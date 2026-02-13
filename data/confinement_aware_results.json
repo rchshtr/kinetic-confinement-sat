@@ -1,0 +1,3540 @@
+{
+  "n=100": {
+    "VSIDS": [
+      {
+        "status": "SAT",
+        "decisions": 543,
+        "conflicts": 443,
+        "restarts": 2,
+        "time": 0.04034900665283203,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 131,
+        "conflicts": 85,
+        "restarts": 0,
+        "time": 0.011178970336914062,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 107,
+        "conflicts": 73,
+        "restarts": 0,
+        "time": 0.004972696304321289,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 7,
+        "restarts": 0,
+        "time": 0.0005550384521484375,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 308,
+        "conflicts": 224,
+        "restarts": 1,
+        "time": 0.02139425277709961,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 186,
+        "conflicts": 142,
+        "restarts": 1,
+        "time": 0.02458810806274414,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 189,
+        "conflicts": 147,
+        "restarts": 1,
+        "time": 0.014929771423339844,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 357,
+        "conflicts": 270,
+        "restarts": 2,
+        "time": 0.028734922409057617,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 6,
+        "restarts": 0,
+        "time": 0.0013010501861572266,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 110,
+        "restarts": 1,
+        "time": 0.010008811950683594,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 66,
+        "conflicts": 37,
+        "restarts": 0,
+        "time": 0.002471923828125,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 1139,
+        "conflicts": 933,
+        "restarts": 4,
+        "time": 0.09056377410888672,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 503,
+        "conflicts": 396,
+        "restarts": 2,
+        "time": 0.035932302474975586,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 464,
+        "conflicts": 363,
+        "restarts": 2,
+        "time": 0.032524824142456055,
+        "escapes": 0,
+        "fixpoint_depth": 0.2
+      },
+      {
+        "status": "SAT",
+        "decisions": 57,
+        "conflicts": 27,
+        "restarts": 0,
+        "time": 0.0022919178009033203,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 708,
+        "conflicts": 573,
+        "restarts": 3,
+        "time": 0.05160880088806152,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 91,
+        "conflicts": 72,
+        "restarts": 0,
+        "time": 0.0049190521240234375,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 13,
+        "restarts": 0,
+        "time": 0.001074075698852539,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 109,
+        "conflicts": 78,
+        "restarts": 0,
+        "time": 0.004684925079345703,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 1070,
+        "conflicts": 883,
+        "restarts": 4,
+        "time": 0.08619308471679688,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 190,
+        "conflicts": 139,
+        "restarts": 1,
+        "time": 0.011948108673095703,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 18,
+        "conflicts": 2,
+        "restarts": 0,
+        "time": 0.00029969215393066406,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 256,
+        "conflicts": 196,
+        "restarts": 1,
+        "time": 0.015931129455566406,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 127,
+        "conflicts": 90,
+        "restarts": 0,
+        "time": 0.007111787796020508,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 297,
+        "conflicts": 225,
+        "restarts": 1,
+        "time": 0.017706871032714844,
+        "escapes": 0,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 589,
+        "conflicts": 443,
+        "restarts": 2,
+        "time": 0.03683900833129883,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 142,
+        "conflicts": 111,
+        "restarts": 1,
+        "time": 0.008546113967895508,
+        "escapes": 0,
+        "fixpoint_depth": 0.37
+      },
+      {
+        "status": "SAT",
+        "decisions": 793,
+        "conflicts": 617,
+        "restarts": 3,
+        "time": 0.05440187454223633,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 400,
+        "conflicts": 301,
+        "restarts": 2,
+        "time": 0.02811598777770996,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 73,
+        "conflicts": 47,
+        "restarts": 0,
+        "time": 0.0033118724822998047,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 793,
+        "conflicts": 612,
+        "restarts": 3,
+        "time": 0.05946087837219238,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 339,
+        "conflicts": 248,
+        "restarts": 1,
+        "time": 0.01748204231262207,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 215,
+        "conflicts": 163,
+        "restarts": 1,
+        "time": 0.01220703125,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 564,
+        "conflicts": 445,
+        "restarts": 2,
+        "time": 0.04502391815185547,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 740,
+        "conflicts": 566,
+        "restarts": 3,
+        "time": 0.06307005882263184,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 383,
+        "conflicts": 303,
+        "restarts": 2,
+        "time": 0.02928304672241211,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 84,
+        "conflicts": 56,
+        "restarts": 0,
+        "time": 0.0033757686614990234,
+        "escapes": 0,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 875,
+        "conflicts": 717,
+        "restarts": 3,
+        "time": 0.0800180435180664,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 15,
+        "conflicts": 0,
+        "restarts": 0,
+        "time": 0.00023102760314941406,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 310,
+        "conflicts": 241,
+        "restarts": 1,
+        "time": 0.016694068908691406,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 41,
+        "restarts": 0,
+        "time": 0.0031571388244628906,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 445,
+        "conflicts": 350,
+        "restarts": 2,
+        "time": 0.02809906005859375,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 711,
+        "conflicts": 546,
+        "restarts": 3,
+        "time": 0.045456886291503906,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 802,
+        "conflicts": 605,
+        "restarts": 3,
+        "time": 0.06376504898071289,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 221,
+        "conflicts": 166,
+        "restarts": 1,
+        "time": 0.013078927993774414,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 323,
+        "conflicts": 264,
+        "restarts": 2,
+        "time": 0.01998615264892578,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 292,
+        "conflicts": 218,
+        "restarts": 1,
+        "time": 0.016151905059814453,
+        "escapes": 0,
+        "fixpoint_depth": 0.37
+      },
+      {
+        "status": "SAT",
+        "decisions": 218,
+        "conflicts": 147,
+        "restarts": 1,
+        "time": 0.0110321044921875,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 744,
+        "conflicts": 617,
+        "restarts": 3,
+        "time": 0.051846981048583984,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 26,
+        "conflicts": 1,
+        "restarts": 0,
+        "time": 0.0003459453582763672,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      }
+    ],
+    "InverseMAB": [
+      {
+        "status": "SAT",
+        "decisions": 629,
+        "conflicts": 454,
+        "restarts": 2,
+        "time": 0.041661977767944336,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 49,
+        "restarts": 0,
+        "time": 0.003397226333618164,
+        "escapes": 0,
+        "fixpoint_depth": 0.4
+      },
+      {
+        "status": "SAT",
+        "decisions": 36,
+        "conflicts": 9,
+        "restarts": 0,
+        "time": 0.0009009838104248047,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 37,
+        "conflicts": 12,
+        "restarts": 0,
+        "time": 0.0009031295776367188,
+        "escapes": 0,
+        "fixpoint_depth": 0.41
+      },
+      {
+        "status": "SAT",
+        "decisions": 138,
+        "conflicts": 89,
+        "restarts": 0,
+        "time": 0.007333040237426758,
+        "escapes": 0,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 101,
+        "conflicts": 64,
+        "restarts": 0,
+        "time": 0.004441022872924805,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 545,
+        "conflicts": 412,
+        "restarts": 2,
+        "time": 0.03447699546813965,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 782,
+        "conflicts": 610,
+        "restarts": 3,
+        "time": 0.05371284484863281,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 13,
+        "restarts": 0,
+        "time": 0.0011029243469238281,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 146,
+        "conflicts": 113,
+        "restarts": 1,
+        "time": 0.008113861083984375,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 241,
+        "conflicts": 172,
+        "restarts": 1,
+        "time": 0.016875743865966797,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 602,
+        "conflicts": 499,
+        "restarts": 3,
+        "time": 0.04172205924987793,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 312,
+        "conflicts": 229,
+        "restarts": 1,
+        "time": 0.017618894577026367,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 838,
+        "conflicts": 695,
+        "restarts": 3,
+        "time": 0.06541609764099121,
+        "escapes": 0,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 148,
+        "conflicts": 98,
+        "restarts": 0,
+        "time": 0.006468057632446289,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "restarts": 0,
+        "time": 0.0004100799560546875,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 113,
+        "conflicts": 79,
+        "restarts": 0,
+        "time": 0.006665229797363281,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 36,
+        "conflicts": 7,
+        "restarts": 0,
+        "time": 0.0007760524749755859,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 400,
+        "conflicts": 327,
+        "restarts": 2,
+        "time": 0.024866104125976562,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 508,
+        "conflicts": 384,
+        "restarts": 2,
+        "time": 0.03057408332824707,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 272,
+        "conflicts": 210,
+        "restarts": 1,
+        "time": 0.015440940856933594,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 817,
+        "conflicts": 612,
+        "restarts": 3,
+        "time": 0.05794572830200195,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 38,
+        "conflicts": 21,
+        "restarts": 0,
+        "time": 0.0013790130615234375,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 47,
+        "conflicts": 23,
+        "restarts": 0,
+        "time": 0.0016160011291503906,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 217,
+        "conflicts": 163,
+        "restarts": 1,
+        "time": 0.01226496696472168,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 86,
+        "restarts": 0,
+        "time": 0.005632877349853516,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 257,
+        "conflicts": 177,
+        "restarts": 1,
+        "time": 0.012398719787597656,
+        "escapes": 0,
+        "fixpoint_depth": 0.41
+      },
+      {
+        "status": "SAT",
+        "decisions": 527,
+        "conflicts": 357,
+        "restarts": 2,
+        "time": 0.027655839920043945,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 105,
+        "conflicts": 64,
+        "restarts": 0,
+        "time": 0.003935098648071289,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "restarts": 0,
+        "time": 0.00037789344787597656,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 2,
+        "restarts": 0,
+        "time": 0.0003609657287597656,
+        "escapes": 0,
+        "fixpoint_depth": 0.38
+      },
+      {
+        "status": "SAT",
+        "decisions": 513,
+        "conflicts": 344,
+        "restarts": 2,
+        "time": 0.03368711471557617,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 79,
+        "conflicts": 38,
+        "restarts": 0,
+        "time": 0.003808736801147461,
+        "escapes": 0,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 763,
+        "conflicts": 563,
+        "restarts": 3,
+        "time": 0.05453324317932129,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 376,
+        "conflicts": 283,
+        "restarts": 2,
+        "time": 0.029565095901489258,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 691,
+        "conflicts": 546,
+        "restarts": 3,
+        "time": 0.046198129653930664,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 25,
+        "conflicts": 3,
+        "restarts": 0,
+        "time": 0.0004367828369140625,
+        "escapes": 0,
+        "fixpoint_depth": 0.37
+      },
+      {
+        "status": "SAT",
+        "decisions": 219,
+        "conflicts": 158,
+        "restarts": 1,
+        "time": 0.013872146606445312,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 83,
+        "conflicts": 51,
+        "restarts": 0,
+        "time": 0.0033342838287353516,
+        "escapes": 0,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 88,
+        "conflicts": 47,
+        "restarts": 0,
+        "time": 0.0031659603118896484,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 206,
+        "conflicts": 139,
+        "restarts": 1,
+        "time": 0.016007184982299805,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 48,
+        "conflicts": 20,
+        "restarts": 0,
+        "time": 0.002686023712158203,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 56,
+        "conflicts": 22,
+        "restarts": 0,
+        "time": 0.0016949176788330078,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 23,
+        "restarts": 0,
+        "time": 0.0018551349639892578,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 51,
+        "conflicts": 28,
+        "restarts": 0,
+        "time": 0.0019500255584716797,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 235,
+        "conflicts": 179,
+        "restarts": 1,
+        "time": 0.01571488380432129,
+        "escapes": 0,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 97,
+        "conflicts": 55,
+        "restarts": 0,
+        "time": 0.0037300586700439453,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 172,
+        "conflicts": 113,
+        "restarts": 1,
+        "time": 0.009832143783569336,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 184,
+        "conflicts": 131,
+        "restarts": 1,
+        "time": 0.011479854583740234,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 89,
+        "conflicts": 52,
+        "restarts": 0,
+        "time": 0.0049932003021240234,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      }
+    ],
+    "InvMAB-VS(0.10)": [
+      {
+        "status": "SAT",
+        "decisions": 484,
+        "conflicts": 362,
+        "restarts": 2,
+        "time": 0.033469200134277344,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 119,
+        "conflicts": 71,
+        "restarts": 0,
+        "time": 0.004745006561279297,
+        "escapes": 0,
+        "fixpoint_depth": 0.39
+      },
+      {
+        "status": "SAT",
+        "decisions": 51,
+        "conflicts": 11,
+        "restarts": 0,
+        "time": 0.0008449554443359375,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 37,
+        "conflicts": 10,
+        "restarts": 0,
+        "time": 0.0007810592651367188,
+        "escapes": 0,
+        "fixpoint_depth": 0.41
+      },
+      {
+        "status": "SAT",
+        "decisions": 222,
+        "conflicts": 137,
+        "restarts": 1,
+        "time": 0.010452985763549805,
+        "escapes": 0,
+        "fixpoint_depth": 0.37
+      },
+      {
+        "status": "SAT",
+        "decisions": 110,
+        "conflicts": 63,
+        "restarts": 0,
+        "time": 0.004369258880615234,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 952,
+        "conflicts": 763,
+        "restarts": 3,
+        "time": 0.07535004615783691,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 657,
+        "conflicts": 486,
+        "restarts": 3,
+        "time": 0.043010711669921875,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 33,
+        "conflicts": 12,
+        "restarts": 0,
+        "time": 0.0014679431915283203,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 183,
+        "conflicts": 145,
+        "restarts": 1,
+        "time": 0.0127410888671875,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 151,
+        "conflicts": 102,
+        "restarts": 1,
+        "time": 0.00783085823059082,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 599,
+        "conflicts": 461,
+        "restarts": 2,
+        "time": 0.04137706756591797,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 423,
+        "conflicts": 320,
+        "restarts": 2,
+        "time": 0.02535223960876465,
+        "escapes": 0,
+        "fixpoint_depth": 0.37
+      },
+      {
+        "status": "SAT",
+        "decisions": 632,
+        "conflicts": 469,
+        "restarts": 2,
+        "time": 0.03673601150512695,
+        "escapes": 0,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 120,
+        "conflicts": 70,
+        "restarts": 0,
+        "time": 0.005280971527099609,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 28,
+        "conflicts": 3,
+        "restarts": 0,
+        "time": 0.0004210472106933594,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 98,
+        "conflicts": 64,
+        "restarts": 0,
+        "time": 0.004537105560302734,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 7,
+        "restarts": 0,
+        "time": 0.0006759166717529297,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 462,
+        "conflicts": 357,
+        "restarts": 2,
+        "time": 0.033187150955200195,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 352,
+        "conflicts": 250,
+        "restarts": 1,
+        "time": 0.018809795379638672,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 191,
+        "conflicts": 134,
+        "restarts": 1,
+        "time": 0.008906841278076172,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 272,
+        "conflicts": 204,
+        "restarts": 1,
+        "time": 0.020441055297851562,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 50,
+        "conflicts": 28,
+        "restarts": 0,
+        "time": 0.0017688274383544922,
+        "escapes": 0,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 62,
+        "conflicts": 31,
+        "restarts": 0,
+        "time": 0.0043621063232421875,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 300,
+        "conflicts": 221,
+        "restarts": 1,
+        "time": 0.01719188690185547,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 92,
+        "conflicts": 57,
+        "restarts": 0,
+        "time": 0.005340099334716797,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 210,
+        "conflicts": 129,
+        "restarts": 1,
+        "time": 0.008027791976928711,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 688,
+        "conflicts": 483,
+        "restarts": 3,
+        "time": 0.041792869567871094,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 100,
+        "conflicts": 53,
+        "restarts": 0,
+        "time": 0.0047969818115234375,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 22,
+        "conflicts": 3,
+        "restarts": 0,
+        "time": 0.0003941059112548828,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 9,
+        "restarts": 0,
+        "time": 0.0007338523864746094,
+        "escapes": 0,
+        "fixpoint_depth": 0.38
+      },
+      {
+        "status": "SAT",
+        "decisions": 164,
+        "conflicts": 114,
+        "restarts": 1,
+        "time": 0.00771784782409668,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 37,
+        "conflicts": 10,
+        "restarts": 0,
+        "time": 0.0009288787841796875,
+        "escapes": 0,
+        "fixpoint_depth": 0.39
+      },
+      {
+        "status": "SAT",
+        "decisions": 229,
+        "conflicts": 150,
+        "restarts": 1,
+        "time": 0.012042999267578125,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 540,
+        "conflicts": 400,
+        "restarts": 2,
+        "time": 0.034458160400390625,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 369,
+        "conflicts": 284,
+        "restarts": 2,
+        "time": 0.027022123336791992,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 39,
+        "conflicts": 11,
+        "restarts": 0,
+        "time": 0.0008080005645751953,
+        "escapes": 0,
+        "fixpoint_depth": 0.41
+      },
+      {
+        "status": "SAT",
+        "decisions": 393,
+        "conflicts": 297,
+        "restarts": 2,
+        "time": 0.02553391456604004,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 57,
+        "restarts": 0,
+        "time": 0.0049479007720947266,
+        "escapes": 0,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 73,
+        "conflicts": 28,
+        "restarts": 0,
+        "time": 0.0021538734436035156,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 301,
+        "conflicts": 218,
+        "restarts": 1,
+        "time": 0.016106843948364258,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 45,
+        "conflicts": 17,
+        "restarts": 0,
+        "time": 0.0012516975402832031,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 59,
+        "conflicts": 19,
+        "restarts": 0,
+        "time": 0.0015139579772949219,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 62,
+        "conflicts": 22,
+        "restarts": 0,
+        "time": 0.001806020736694336,
+        "escapes": 0,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 125,
+        "conflicts": 86,
+        "restarts": 0,
+        "time": 0.007010698318481445,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 504,
+        "conflicts": 369,
+        "restarts": 2,
+        "time": 0.03642392158508301,
+        "escapes": 0,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 82,
+        "conflicts": 46,
+        "restarts": 0,
+        "time": 0.003292083740234375,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 135,
+        "conflicts": 79,
+        "restarts": 0,
+        "time": 0.010186910629272461,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 294,
+        "conflicts": 198,
+        "restarts": 1,
+        "time": 0.01523900032043457,
+        "escapes": 0,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 87,
+        "conflicts": 47,
+        "restarts": 0,
+        "time": 0.0031092166900634766,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      }
+    ],
+    "Conf-Aw(tight)": [
+      {
+        "status": "SAT",
+        "decisions": 566,
+        "conflicts": 406,
+        "restarts": 7,
+        "time": 0.04520988464355469,
+        "escapes": 5,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 204,
+        "conflicts": 126,
+        "restarts": 3,
+        "time": 0.00962209701538086,
+        "escapes": 2,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 71,
+        "conflicts": 39,
+        "restarts": 1,
+        "time": 0.003662109375,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 7,
+        "restarts": 0,
+        "time": 0.0007412433624267578,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 293,
+        "conflicts": 198,
+        "restarts": 4,
+        "time": 0.014861106872558594,
+        "escapes": 3,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 139,
+        "conflicts": 95,
+        "restarts": 1,
+        "time": 0.007014036178588867,
+        "escapes": 1,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 1472,
+        "conflicts": 1114,
+        "restarts": 18,
+        "time": 0.11912894248962402,
+        "escapes": 14,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 966,
+        "conflicts": 746,
+        "restarts": 12,
+        "time": 0.0697941780090332,
+        "escapes": 9,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 6,
+        "restarts": 0,
+        "time": 0.0006098747253417969,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 166,
+        "conflicts": 129,
+        "restarts": 3,
+        "time": 0.008475065231323242,
+        "escapes": 2,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 381,
+        "conflicts": 271,
+        "restarts": 6,
+        "time": 0.024042129516601562,
+        "escapes": 4,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 875,
+        "conflicts": 684,
+        "restarts": 12,
+        "time": 0.0582430362701416,
+        "escapes": 9,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 222,
+        "conflicts": 135,
+        "restarts": 3,
+        "time": 0.008395195007324219,
+        "escapes": 2,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 456,
+        "conflicts": 341,
+        "restarts": 6,
+        "time": 0.033232927322387695,
+        "escapes": 4,
+        "fixpoint_depth": 0.2
+      },
+      {
+        "status": "SAT",
+        "decisions": 57,
+        "conflicts": 27,
+        "restarts": 0,
+        "time": 0.002264738082885742,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 42,
+        "restarts": 1,
+        "time": 0.0029251575469970703,
+        "escapes": 1,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 124,
+        "conflicts": 89,
+        "restarts": 1,
+        "time": 0.005847930908203125,
+        "escapes": 1,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 13,
+        "restarts": 0,
+        "time": 0.0018138885498046875,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 546,
+        "conflicts": 404,
+        "restarts": 7,
+        "time": 0.041976213455200195,
+        "escapes": 5,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 780,
+        "conflicts": 557,
+        "restarts": 10,
+        "time": 0.05102896690368652,
+        "escapes": 7,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 238,
+        "conflicts": 175,
+        "restarts": 3,
+        "time": 0.01572704315185547,
+        "escapes": 2,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 18,
+        "conflicts": 2,
+        "restarts": 0,
+        "time": 0.00042510032653808594,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 132,
+        "conflicts": 78,
+        "restarts": 1,
+        "time": 0.004990816116333008,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 99,
+        "conflicts": 51,
+        "restarts": 1,
+        "time": 0.003398895263671875,
+        "escapes": 1,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 349,
+        "conflicts": 249,
+        "restarts": 4,
+        "time": 0.01850104331970215,
+        "escapes": 3,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 254,
+        "conflicts": 164,
+        "restarts": 3,
+        "time": 0.012353897094726562,
+        "escapes": 2,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 247,
+        "conflicts": 159,
+        "restarts": 3,
+        "time": 0.011705875396728516,
+        "escapes": 2,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 572,
+        "conflicts": 404,
+        "restarts": 7,
+        "time": 0.03286385536193848,
+        "escapes": 5,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 225,
+        "conflicts": 142,
+        "restarts": 3,
+        "time": 0.010125875473022461,
+        "escapes": 2,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 58,
+        "conflicts": 32,
+        "restarts": 1,
+        "time": 0.0019919872283935547,
+        "escapes": 1,
+        "fixpoint_depth": 0.42
+      },
+      {
+        "status": "SAT",
+        "decisions": 102,
+        "conflicts": 51,
+        "restarts": 1,
+        "time": 0.003486156463623047,
+        "escapes": 1,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 463,
+        "conflicts": 323,
+        "restarts": 6,
+        "time": 0.028334617614746094,
+        "escapes": 4,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 93,
+        "conflicts": 47,
+        "restarts": 1,
+        "time": 0.003055095672607422,
+        "escapes": 1,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 391,
+        "conflicts": 270,
+        "restarts": 5,
+        "time": 0.02001786231994629,
+        "escapes": 3,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 644,
+        "conflicts": 493,
+        "restarts": 9,
+        "time": 0.04001617431640625,
+        "escapes": 6,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 279,
+        "conflicts": 202,
+        "restarts": 4,
+        "time": 0.015124797821044922,
+        "escapes": 3,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 67,
+        "conflicts": 35,
+        "restarts": 1,
+        "time": 0.002244710922241211,
+        "escapes": 1,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 359,
+        "conflicts": 257,
+        "restarts": 5,
+        "time": 0.01944589614868164,
+        "escapes": 3,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 15,
+        "conflicts": 0,
+        "restarts": 0,
+        "time": 0.00023698806762695312,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 143,
+        "conflicts": 89,
+        "restarts": 1,
+        "time": 0.006140947341918945,
+        "escapes": 1,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 299,
+        "conflicts": 206,
+        "restarts": 4,
+        "time": 0.0173032283782959,
+        "escapes": 3,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 78,
+        "conflicts": 39,
+        "restarts": 1,
+        "time": 0.0030059814453125,
+        "escapes": 1,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 90,
+        "conflicts": 49,
+        "restarts": 1,
+        "time": 0.004931211471557617,
+        "escapes": 1,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 115,
+        "conflicts": 61,
+        "restarts": 1,
+        "time": 0.00561213493347168,
+        "escapes": 1,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 119,
+        "conflicts": 87,
+        "restarts": 1,
+        "time": 0.005608320236206055,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 436,
+        "conflicts": 332,
+        "restarts": 6,
+        "time": 0.02624368667602539,
+        "escapes": 4,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 123,
+        "conflicts": 79,
+        "restarts": 1,
+        "time": 0.005173921585083008,
+        "escapes": 1,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 131,
+        "conflicts": 83,
+        "restarts": 1,
+        "time": 0.007725715637207031,
+        "escapes": 1,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 407,
+        "conflicts": 283,
+        "restarts": 6,
+        "time": 0.02079606056213379,
+        "escapes": 4,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 26,
+        "conflicts": 1,
+        "restarts": 0,
+        "time": 0.00035309791564941406,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      }
+    ],
+    "Conf-Aw(loose)": [
+      {
+        "status": "SAT",
+        "decisions": 550,
+        "conflicts": 399,
+        "restarts": 9,
+        "time": 0.03815126419067383,
+        "escapes": 7,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 272,
+        "conflicts": 174,
+        "restarts": 4,
+        "time": 0.011931896209716797,
+        "escapes": 3,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 71,
+        "conflicts": 39,
+        "restarts": 1,
+        "time": 0.0032989978790283203,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 7,
+        "restarts": 0,
+        "time": 0.0005700588226318359,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 200,
+        "conflicts": 113,
+        "restarts": 3,
+        "time": 0.0073909759521484375,
+        "escapes": 2,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 143,
+        "conflicts": 94,
+        "restarts": 2,
+        "time": 0.00755000114440918,
+        "escapes": 2,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 182,
+        "conflicts": 112,
+        "restarts": 3,
+        "time": 0.007434844970703125,
+        "escapes": 2,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 799,
+        "conflicts": 621,
+        "restarts": 13,
+        "time": 0.051954030990600586,
+        "escapes": 10,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 6,
+        "restarts": 0,
+        "time": 0.0006110668182373047,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 216,
+        "conflicts": 168,
+        "restarts": 4,
+        "time": 0.011556148529052734,
+        "escapes": 3,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 159,
+        "conflicts": 104,
+        "restarts": 3,
+        "time": 0.0075359344482421875,
+        "escapes": 2,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 777,
+        "conflicts": 612,
+        "restarts": 13,
+        "time": 0.05156993865966797,
+        "escapes": 10,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 322,
+        "conflicts": 206,
+        "restarts": 4,
+        "time": 0.013283967971801758,
+        "escapes": 3,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 193,
+        "conflicts": 132,
+        "restarts": 3,
+        "time": 0.008549213409423828,
+        "escapes": 2,
+        "fixpoint_depth": 0.2
+      },
+      {
+        "status": "SAT",
+        "decisions": 57,
+        "conflicts": 27,
+        "restarts": 0,
+        "time": 0.002892017364501953,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 86,
+        "conflicts": 42,
+        "restarts": 1,
+        "time": 0.0029172897338867188,
+        "escapes": 1,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 124,
+        "conflicts": 89,
+        "restarts": 1,
+        "time": 0.0058438777923583984,
+        "escapes": 1,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 13,
+        "restarts": 0,
+        "time": 0.0010821819305419922,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 548,
+        "conflicts": 419,
+        "restarts": 9,
+        "time": 0.03363680839538574,
+        "escapes": 7,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 661,
+        "conflicts": 452,
+        "restarts": 9,
+        "time": 0.03728199005126953,
+        "escapes": 7,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 210,
+        "conflicts": 126,
+        "restarts": 3,
+        "time": 0.00906515121459961,
+        "escapes": 2,
+        "fixpoint_depth": 0.41
+      },
+      {
+        "status": "SAT",
+        "decisions": 18,
+        "conflicts": 2,
+        "restarts": 0,
+        "time": 0.0010287761688232422,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 132,
+        "conflicts": 78,
+        "restarts": 1,
+        "time": 0.004971981048583984,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 99,
+        "conflicts": 51,
+        "restarts": 1,
+        "time": 0.003422975540161133,
+        "escapes": 1,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 558,
+        "conflicts": 397,
+        "restarts": 9,
+        "time": 0.042973995208740234,
+        "escapes": 7,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 306,
+        "conflicts": 192,
+        "restarts": 4,
+        "time": 0.015291929244995117,
+        "escapes": 3,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 225,
+        "conflicts": 159,
+        "restarts": 4,
+        "time": 0.011781930923461914,
+        "escapes": 3,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 628,
+        "conflicts": 426,
+        "restarts": 9,
+        "time": 0.035494089126586914,
+        "escapes": 7,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 232,
+        "conflicts": 153,
+        "restarts": 4,
+        "time": 0.011467695236206055,
+        "escapes": 3,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 58,
+        "conflicts": 32,
+        "restarts": 1,
+        "time": 0.0019750595092773438,
+        "escapes": 1,
+        "fixpoint_depth": 0.42
+      },
+      {
+        "status": "SAT",
+        "decisions": 102,
+        "conflicts": 51,
+        "restarts": 1,
+        "time": 0.0035500526428222656,
+        "escapes": 1,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 427,
+        "conflicts": 306,
+        "restarts": 7,
+        "time": 0.025894880294799805,
+        "escapes": 5,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 93,
+        "conflicts": 47,
+        "restarts": 1,
+        "time": 0.0030400753021240234,
+        "escapes": 1,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 507,
+        "conflicts": 375,
+        "restarts": 8,
+        "time": 0.030293941497802734,
+        "escapes": 6,
+        "fixpoint_depth": 0.33
+      },
+      {
+        "status": "SAT",
+        "decisions": 688,
+        "conflicts": 506,
+        "restarts": 11,
+        "time": 0.04098081588745117,
+        "escapes": 8,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 411,
+        "conflicts": 307,
+        "restarts": 7,
+        "time": 0.02906322479248047,
+        "escapes": 5,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 67,
+        "conflicts": 35,
+        "restarts": 1,
+        "time": 0.005409955978393555,
+        "escapes": 1,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 387,
+        "conflicts": 276,
+        "restarts": 7,
+        "time": 0.03325009346008301,
+        "escapes": 5,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 15,
+        "conflicts": 0,
+        "restarts": 0,
+        "time": 0.0007901191711425781,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 143,
+        "conflicts": 89,
+        "restarts": 1,
+        "time": 0.014913082122802734,
+        "escapes": 1,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 452,
+        "conflicts": 331,
+        "restarts": 8,
+        "time": 0.051107168197631836,
+        "escapes": 6,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 78,
+        "conflicts": 39,
+        "restarts": 1,
+        "time": 0.0077419281005859375,
+        "escapes": 1,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 90,
+        "conflicts": 49,
+        "restarts": 1,
+        "time": 0.008183002471923828,
+        "escapes": 1,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 115,
+        "conflicts": 61,
+        "restarts": 1,
+        "time": 0.021041154861450195,
+        "escapes": 1,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 119,
+        "conflicts": 87,
+        "restarts": 1,
+        "time": 0.00980997085571289,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 475,
+        "conflicts": 347,
+        "restarts": 8,
+        "time": 0.04857802391052246,
+        "escapes": 6,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 123,
+        "conflicts": 79,
+        "restarts": 1,
+        "time": 0.005321979522705078,
+        "escapes": 1,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 131,
+        "conflicts": 83,
+        "restarts": 1,
+        "time": 0.012093067169189453,
+        "escapes": 1,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 406,
+        "conflicts": 270,
+        "restarts": 6,
+        "time": 0.04397106170654297,
+        "escapes": 4,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 26,
+        "conflicts": 1,
+        "restarts": 0,
+        "time": 0.001024007797241211,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      }
+    ],
+    "Conf-Aw(deep)": [
+      {
+        "status": "SAT",
+        "decisions": 577,
+        "conflicts": 408,
+        "restarts": 7,
+        "time": 0.07802700996398926,
+        "escapes": 5,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 279,
+        "conflicts": 166,
+        "restarts": 3,
+        "time": 0.02596259117126465,
+        "escapes": 2,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 77,
+        "conflicts": 39,
+        "restarts": 1,
+        "time": 0.004857063293457031,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 7,
+        "restarts": 0,
+        "time": 0.0006091594696044922,
+        "escapes": 0,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 179,
+        "conflicts": 116,
+        "restarts": 3,
+        "time": 0.01343989372253418,
+        "escapes": 2,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 172,
+        "conflicts": 110,
+        "restarts": 3,
+        "time": 0.01945805549621582,
+        "escapes": 2,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 1154,
+        "conflicts": 901,
+        "restarts": 15,
+        "time": 0.46747684478759766,
+        "escapes": 11,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 908,
+        "conflicts": 700,
+        "restarts": 12,
+        "time": 0.10878586769104004,
+        "escapes": 9,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 6,
+        "restarts": 0,
+        "time": 0.0011229515075683594,
+        "escapes": 0,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 191,
+        "conflicts": 146,
+        "restarts": 3,
+        "time": 0.020573854446411133,
+        "escapes": 2,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 275,
+        "conflicts": 183,
+        "restarts": 3,
+        "time": 0.020397186279296875,
+        "escapes": 2,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 700,
+        "conflicts": 549,
+        "restarts": 10,
+        "time": 0.08211088180541992,
+        "escapes": 7,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 194,
+        "conflicts": 120,
+        "restarts": 3,
+        "time": 0.01620197296142578,
+        "escapes": 2,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 526,
+        "conflicts": 390,
+        "restarts": 7,
+        "time": 0.04973006248474121,
+        "escapes": 5,
+        "fixpoint_depth": 0.2
+      },
+      {
+        "status": "SAT",
+        "decisions": 57,
+        "conflicts": 27,
+        "restarts": 0,
+        "time": 0.0041980743408203125,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 81,
+        "conflicts": 40,
+        "restarts": 1,
+        "time": 0.0025680065155029297,
+        "escapes": 1,
+        "fixpoint_depth": 0.2
+      },
+      {
+        "status": "SAT",
+        "decisions": 173,
+        "conflicts": 116,
+        "restarts": 3,
+        "time": 0.011787891387939453,
+        "escapes": 2,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 32,
+        "conflicts": 13,
+        "restarts": 0,
+        "time": 0.0011332035064697266,
+        "escapes": 0,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 444,
+        "conflicts": 332,
+        "restarts": 6,
+        "time": 0.042099952697753906,
+        "escapes": 4,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 649,
+        "conflicts": 468,
+        "restarts": 8,
+        "time": 0.039114952087402344,
+        "escapes": 6,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 254,
+        "conflicts": 182,
+        "restarts": 3,
+        "time": 0.021729707717895508,
+        "escapes": 2,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 18,
+        "conflicts": 2,
+        "restarts": 0,
+        "time": 0.0008220672607421875,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 102,
+        "conflicts": 60,
+        "restarts": 1,
+        "time": 0.003728151321411133,
+        "escapes": 1,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 111,
+        "conflicts": 62,
+        "restarts": 1,
+        "time": 0.004166841506958008,
+        "escapes": 1,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 383,
+        "conflicts": 281,
+        "restarts": 6,
+        "time": 0.03018021583557129,
+        "escapes": 4,
+        "fixpoint_depth": 0.19
+      },
+      {
+        "status": "SAT",
+        "decisions": 227,
+        "conflicts": 145,
+        "restarts": 3,
+        "time": 0.013202190399169922,
+        "escapes": 2,
+        "fixpoint_depth": 0.27
+      },
+      {
+        "status": "SAT",
+        "decisions": 267,
+        "conflicts": 187,
+        "restarts": 3,
+        "time": 0.01866292953491211,
+        "escapes": 2,
+        "fixpoint_depth": 0.35
+      },
+      {
+        "status": "SAT",
+        "decisions": 707,
+        "conflicts": 523,
+        "restarts": 10,
+        "time": 0.08382105827331543,
+        "escapes": 7,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 177,
+        "conflicts": 114,
+        "restarts": 3,
+        "time": 0.008468151092529297,
+        "escapes": 2,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 58,
+        "conflicts": 33,
+        "restarts": 1,
+        "time": 0.0019741058349609375,
+        "escapes": 1,
+        "fixpoint_depth": 0.42
+      },
+      {
+        "status": "SAT",
+        "decisions": 123,
+        "conflicts": 67,
+        "restarts": 1,
+        "time": 0.0050201416015625,
+        "escapes": 1,
+        "fixpoint_depth": 0.29
+      },
+      {
+        "status": "SAT",
+        "decisions": 309,
+        "conflicts": 231,
+        "restarts": 4,
+        "time": 0.021557092666625977,
+        "escapes": 3,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 108,
+        "conflicts": 68,
+        "restarts": 1,
+        "time": 0.010586261749267578,
+        "escapes": 1,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 615,
+        "conflicts": 458,
+        "restarts": 8,
+        "time": 0.06970691680908203,
+        "escapes": 6,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 900,
+        "conflicts": 664,
+        "restarts": 11,
+        "time": 0.43311095237731934,
+        "escapes": 8,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 287,
+        "conflicts": 203,
+        "restarts": 4,
+        "time": 0.01626300811767578,
+        "escapes": 3,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 63,
+        "conflicts": 35,
+        "restarts": 1,
+        "time": 0.003383159637451172,
+        "escapes": 1,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 333,
+        "conflicts": 249,
+        "restarts": 4,
+        "time": 0.023207902908325195,
+        "escapes": 3,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 15,
+        "conflicts": 0,
+        "restarts": 0,
+        "time": 0.00024080276489257812,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 118,
+        "conflicts": 73,
+        "restarts": 1,
+        "time": 0.004968881607055664,
+        "escapes": 1,
+        "fixpoint_depth": 0.23
+      },
+      {
+        "status": "SAT",
+        "decisions": 437,
+        "conflicts": 317,
+        "restarts": 6,
+        "time": 0.029963970184326172,
+        "escapes": 4,
+        "fixpoint_depth": 0.25
+      },
+      {
+        "status": "SAT",
+        "decisions": 85,
+        "conflicts": 44,
+        "restarts": 1,
+        "time": 0.002830982208251953,
+        "escapes": 1,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 97,
+        "conflicts": 53,
+        "restarts": 1,
+        "time": 0.0042569637298583984,
+        "escapes": 1,
+        "fixpoint_depth": 0.21
+      },
+      {
+        "status": "SAT",
+        "decisions": 120,
+        "conflicts": 70,
+        "restarts": 1,
+        "time": 0.006981849670410156,
+        "escapes": 1,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 103,
+        "conflicts": 74,
+        "restarts": 1,
+        "time": 0.006966114044189453,
+        "escapes": 1,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 319,
+        "conflicts": 242,
+        "restarts": 4,
+        "time": 0.019414901733398438,
+        "escapes": 3,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 149,
+        "conflicts": 91,
+        "restarts": 1,
+        "time": 0.006114959716796875,
+        "escapes": 1,
+        "fixpoint_depth": 0.2
+      },
+      {
+        "status": "SAT",
+        "decisions": 155,
+        "conflicts": 87,
+        "restarts": 1,
+        "time": 0.007747173309326172,
+        "escapes": 1,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 352,
+        "conflicts": 246,
+        "restarts": 4,
+        "time": 0.024541139602661133,
+        "escapes": 3,
+        "fixpoint_depth": 0.31
+      },
+      {
+        "status": "SAT",
+        "decisions": 26,
+        "conflicts": 1,
+        "restarts": 0,
+        "time": 0.00041985511779785156,
+        "escapes": 0,
+        "fixpoint_depth": 0.34
+      }
+    ]
+  },
+  "n=150": {
+    "VSIDS": [
+      {
+        "status": "SAT",
+        "decisions": 5674,
+        "conflicts": 4631,
+        "restarts": 7,
+        "time": 0.9330360889434814,
+        "escapes": 0,
+        "fixpoint_depth": 0.26666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 1817,
+        "conflicts": 1449,
+        "restarts": 5,
+        "time": 0.1918940544128418,
+        "escapes": 0,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 80,
+        "conflicts": 50,
+        "restarts": 0,
+        "time": 0.004014015197753906,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 1384,
+        "conflicts": 1061,
+        "restarts": 4,
+        "time": 0.14554095268249512,
+        "escapes": 0,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 6407,
+        "conflicts": 5181,
+        "restarts": 8,
+        "time": 1.1357507705688477,
+        "escapes": 0,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 88,
+        "restarts": 0,
+        "time": 0.006664276123046875,
+        "escapes": 0,
+        "fixpoint_depth": 0.20666666666666667
+      },
+      {
+        "status": "SAT",
+        "decisions": 2766,
+        "conflicts": 2110,
+        "restarts": 6,
+        "time": 0.2902989387512207,
+        "escapes": 0,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 3525,
+        "conflicts": 2757,
+        "restarts": 6,
+        "time": 0.5878088474273682,
+        "escapes": 0,
+        "fixpoint_depth": 0.29333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 2208,
+        "conflicts": 1749,
+        "restarts": 5,
+        "time": 0.25272703170776367,
+        "escapes": 0,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 4399,
+        "conflicts": 3540,
+        "restarts": 7,
+        "time": 0.5847640037536621,
+        "escapes": 0,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 2074,
+        "conflicts": 1674,
+        "restarts": 5,
+        "time": 0.2215578556060791,
+        "escapes": 0,
+        "fixpoint_depth": 0.2733333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 3292,
+        "conflicts": 2611,
+        "restarts": 6,
+        "time": 0.42116212844848633,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 1600,
+        "conflicts": 1256,
+        "restarts": 4,
+        "time": 0.1875298023223877,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 2268,
+        "conflicts": 1896,
+        "restarts": 5,
+        "time": 0.302886962890625,
+        "escapes": 0,
+        "fixpoint_depth": 0.31333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 326,
+        "conflicts": 233,
+        "restarts": 1,
+        "time": 0.021716833114624023,
+        "escapes": 0,
+        "fixpoint_depth": 0.25333333333333335
+      }
+    ],
+    "InverseMAB": [
+      {
+        "status": "SAT",
+        "decisions": 126,
+        "conflicts": 76,
+        "restarts": 0,
+        "time": 0.00680088996887207,
+        "escapes": 0,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 4716,
+        "conflicts": 3749,
+        "restarts": 7,
+        "time": 0.7035038471221924,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 306,
+        "conflicts": 229,
+        "restarts": 1,
+        "time": 0.024802207946777344,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 3277,
+        "conflicts": 2542,
+        "restarts": 6,
+        "time": 0.44510507583618164,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 880,
+        "conflicts": 588,
+        "restarts": 3,
+        "time": 0.28920722007751465,
+        "escapes": 0,
+        "fixpoint_depth": 0.23333333333333334
+      },
+      {
+        "status": "SAT",
+        "decisions": 1415,
+        "conflicts": 1045,
+        "restarts": 4,
+        "time": 0.20652198791503906,
+        "escapes": 0,
+        "fixpoint_depth": 0.37333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 52,
+        "conflicts": 10,
+        "restarts": 0,
+        "time": 0.0013110637664794922,
+        "escapes": 0,
+        "fixpoint_depth": 0.36666666666666664
+      },
+      {
+        "status": "SAT",
+        "decisions": 961,
+        "conflicts": 665,
+        "restarts": 3,
+        "time": 0.07849717140197754,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 3109,
+        "conflicts": 2405,
+        "restarts": 6,
+        "time": 0.6044878959655762,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 623,
+        "conflicts": 470,
+        "restarts": 2,
+        "time": 0.08303093910217285,
+        "escapes": 0,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 4831,
+        "conflicts": 3878,
+        "restarts": 7,
+        "time": 0.8457987308502197,
+        "escapes": 0,
+        "fixpoint_depth": 0.29333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 142,
+        "conflicts": 66,
+        "restarts": 0,
+        "time": 0.011689186096191406,
+        "escapes": 0,
+        "fixpoint_depth": 0.3333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 828,
+        "conflicts": 589,
+        "restarts": 3,
+        "time": 0.08414793014526367,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 1157,
+        "conflicts": 841,
+        "restarts": 4,
+        "time": 0.10931205749511719,
+        "escapes": 0,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 585,
+        "conflicts": 410,
+        "restarts": 2,
+        "time": 0.056581735610961914,
+        "escapes": 0,
+        "fixpoint_depth": 0.26
+      }
+    ],
+    "InvMAB-VS(0.10)": [
+      {
+        "status": "SAT",
+        "decisions": 169,
+        "conflicts": 114,
+        "restarts": 1,
+        "time": 0.012156009674072266,
+        "escapes": 0,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 3450,
+        "conflicts": 2639,
+        "restarts": 6,
+        "time": 0.4654550552368164,
+        "escapes": 0,
+        "fixpoint_depth": 0.29333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 576,
+        "conflicts": 386,
+        "restarts": 2,
+        "time": 0.04706096649169922,
+        "escapes": 0,
+        "fixpoint_depth": 0.36666666666666664
+      },
+      {
+        "status": "SAT",
+        "decisions": 2271,
+        "conflicts": 1731,
+        "restarts": 5,
+        "time": 0.2656691074371338,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 190,
+        "conflicts": 114,
+        "restarts": 1,
+        "time": 0.011147022247314453,
+        "escapes": 0,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 4311,
+        "conflicts": 3398,
+        "restarts": 7,
+        "time": 0.6622700691223145,
+        "escapes": 0,
+        "fixpoint_depth": 0.37333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 548,
+        "conflicts": 354,
+        "restarts": 2,
+        "time": 0.03813982009887695,
+        "escapes": 0,
+        "fixpoint_depth": 0.36666666666666664
+      },
+      {
+        "status": "SAT",
+        "decisions": 3517,
+        "conflicts": 2686,
+        "restarts": 6,
+        "time": 0.42800283432006836,
+        "escapes": 0,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 1181,
+        "conflicts": 860,
+        "restarts": 4,
+        "time": 0.1037602424621582,
+        "escapes": 0,
+        "fixpoint_depth": 0.29333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 3712,
+        "conflicts": 2911,
+        "restarts": 6,
+        "time": 0.5132148265838623,
+        "escapes": 0,
+        "fixpoint_depth": 0.22
+      },
+      {
+        "status": "SAT",
+        "decisions": 1358,
+        "conflicts": 1020,
+        "restarts": 4,
+        "time": 0.1268937587738037,
+        "escapes": 0,
+        "fixpoint_depth": 0.3333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 100,
+        "conflicts": 48,
+        "restarts": 0,
+        "time": 0.005989789962768555,
+        "escapes": 0,
+        "fixpoint_depth": 0.3333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 98,
+        "conflicts": 43,
+        "restarts": 0,
+        "time": 0.0040149688720703125,
+        "escapes": 0,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 2594,
+        "conflicts": 2053,
+        "restarts": 5,
+        "time": 0.36737489700317383,
+        "escapes": 0,
+        "fixpoint_depth": 0.35333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 770,
+        "conflicts": 543,
+        "restarts": 3,
+        "time": 0.07535982131958008,
+        "escapes": 0,
+        "fixpoint_depth": 0.23333333333333334
+      }
+    ],
+    "Conf-Aw(tight)": [
+      {
+        "status": "SAT",
+        "decisions": 199,
+        "conflicts": 110,
+        "restarts": 3,
+        "time": 0.016490936279296875,
+        "escapes": 2,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 3204,
+        "conflicts": 2322,
+        "restarts": 35,
+        "time": 0.4052622318267822,
+        "escapes": 29,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 477,
+        "conflicts": 312,
+        "restarts": 6,
+        "time": 0.03739595413208008,
+        "escapes": 4,
+        "fixpoint_depth": 0.21333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 2167,
+        "conflicts": 1518,
+        "restarts": 24,
+        "time": 0.21506905555725098,
+        "escapes": 19,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 336,
+        "conflicts": 205,
+        "restarts": 4,
+        "time": 0.02262282371520996,
+        "escapes": 3,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 755,
+        "conflicts": 488,
+        "restarts": 9,
+        "time": 0.06320619583129883,
+        "escapes": 6,
+        "fixpoint_depth": 0.3333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 227,
+        "conflicts": 116,
+        "restarts": 3,
+        "time": 0.011555194854736328,
+        "escapes": 2,
+        "fixpoint_depth": 0.31333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 4738,
+        "conflicts": 3565,
+        "restarts": 51,
+        "time": 0.6858251094818115,
+        "escapes": 44,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 1188,
+        "conflicts": 762,
+        "restarts": 13,
+        "time": 0.09151005744934082,
+        "escapes": 10,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 6376,
+        "conflicts": 4749,
+        "restarts": 66,
+        "time": 0.9612340927124023,
+        "escapes": 59,
+        "fixpoint_depth": 0.23333333333333334
+      },
+      {
+        "status": "SAT",
+        "decisions": 2091,
+        "conflicts": 1523,
+        "restarts": 24,
+        "time": 0.2387080192565918,
+        "escapes": 19,
+        "fixpoint_depth": 0.32666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 312,
+        "conflicts": 173,
+        "restarts": 3,
+        "time": 0.021405935287475586,
+        "escapes": 2,
+        "fixpoint_depth": 0.35333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 237,
+        "conflicts": 135,
+        "restarts": 3,
+        "time": 0.011991024017333984,
+        "escapes": 2,
+        "fixpoint_depth": 0.26666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 5379,
+        "conflicts": 4072,
+        "restarts": 58,
+        "time": 0.8550601005554199,
+        "escapes": 51,
+        "fixpoint_depth": 0.35333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 897,
+        "conflicts": 599,
+        "restarts": 11,
+        "time": 0.0814208984375,
+        "escapes": 8,
+        "fixpoint_depth": 0.25333333333333335
+      }
+    ],
+    "Conf-Aw(loose)": [
+      {
+        "status": "SAT",
+        "decisions": 162,
+        "conflicts": 93,
+        "restarts": 2,
+        "time": 0.01737809181213379,
+        "escapes": 2,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 3342,
+        "conflicts": 2346,
+        "restarts": 45,
+        "time": 0.4690282344818115,
+        "escapes": 39,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 459,
+        "conflicts": 296,
+        "restarts": 7,
+        "time": 0.04609990119934082,
+        "escapes": 5,
+        "fixpoint_depth": 0.19333333333333333
+      },
+      {
+        "status": "SAT",
+        "decisions": 2773,
+        "conflicts": 1880,
+        "restarts": 36,
+        "time": 0.30234479904174805,
+        "escapes": 31,
+        "fixpoint_depth": 0.24
+      },
+      {
+        "status": "SAT",
+        "decisions": 220,
+        "conflicts": 119,
+        "restarts": 3,
+        "time": 0.011219978332519531,
+        "escapes": 2,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 2858,
+        "conflicts": 2079,
+        "restarts": 40,
+        "time": 0.32735180854797363,
+        "escapes": 34,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 299,
+        "conflicts": 153,
+        "restarts": 4,
+        "time": 0.01434016227722168,
+        "escapes": 3,
+        "fixpoint_depth": 0.38
+      },
+      {
+        "status": "SAT",
+        "decisions": 4283,
+        "conflicts": 3108,
+        "restarts": 57,
+        "time": 0.621638298034668,
+        "escapes": 51,
+        "fixpoint_depth": 0.26
+      },
+      {
+        "status": "SAT",
+        "decisions": 1610,
+        "conflicts": 1062,
+        "restarts": 21,
+        "time": 0.14167380332946777,
+        "escapes": 17,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 6940,
+        "conflicts": 5140,
+        "restarts": 93,
+        "time": 1.1310348510742188,
+        "escapes": 85,
+        "fixpoint_depth": 0.21333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 2463,
+        "conflicts": 1690,
+        "restarts": 33,
+        "time": 0.26351428031921387,
+        "escapes": 28,
+        "fixpoint_depth": 0.32666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 340,
+        "conflicts": 200,
+        "restarts": 4,
+        "time": 0.018916845321655273,
+        "escapes": 3,
+        "fixpoint_depth": 0.32
+      },
+      {
+        "status": "SAT",
+        "decisions": 317,
+        "conflicts": 197,
+        "restarts": 4,
+        "time": 0.0183107852935791,
+        "escapes": 3,
+        "fixpoint_depth": 0.26666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 5239,
+        "conflicts": 3883,
+        "restarts": 71,
+        "time": 0.8767931461334229,
+        "escapes": 64,
+        "fixpoint_depth": 0.36666666666666664
+      },
+      {
+        "status": "SAT",
+        "decisions": 1299,
+        "conflicts": 830,
+        "restarts": 18,
+        "time": 0.10607099533081055,
+        "escapes": 14,
+        "fixpoint_depth": 0.26
+      }
+    ],
+    "Conf-Aw(deep)": [
+      {
+        "status": "SAT",
+        "decisions": 313,
+        "conflicts": 195,
+        "restarts": 4,
+        "time": 0.026508092880249023,
+        "escapes": 3,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 3454,
+        "conflicts": 2488,
+        "restarts": 37,
+        "time": 0.40161585807800293,
+        "escapes": 31,
+        "fixpoint_depth": 0.3
+      },
+      {
+        "status": "SAT",
+        "decisions": 554,
+        "conflicts": 377,
+        "restarts": 7,
+        "time": 0.04205894470214844,
+        "escapes": 5,
+        "fixpoint_depth": 0.21333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 2527,
+        "conflicts": 1758,
+        "restarts": 27,
+        "time": 0.26616811752319336,
+        "escapes": 22,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 323,
+        "conflicts": 192,
+        "restarts": 4,
+        "time": 0.0194852352142334,
+        "escapes": 3,
+        "fixpoint_depth": 0.25333333333333335
+      },
+      {
+        "status": "SAT",
+        "decisions": 8202,
+        "conflicts": 6096,
+        "restarts": 84,
+        "time": 1.5491080284118652,
+        "escapes": 76,
+        "fixpoint_depth": 0.36
+      },
+      {
+        "status": "SAT",
+        "decisions": 137,
+        "conflicts": 61,
+        "restarts": 1,
+        "time": 0.005754232406616211,
+        "escapes": 1,
+        "fixpoint_depth": 0.34
+      },
+      {
+        "status": "SAT",
+        "decisions": 4841,
+        "conflicts": 3534,
+        "restarts": 51,
+        "time": 0.6857130527496338,
+        "escapes": 44,
+        "fixpoint_depth": 0.24666666666666667
+      },
+      {
+        "status": "SAT",
+        "decisions": 689,
+        "conflicts": 437,
+        "restarts": 7,
+        "time": 0.04280400276184082,
+        "escapes": 5,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 8071,
+        "conflicts": 6023,
+        "restarts": 83,
+        "time": 1.441023826599121,
+        "escapes": 75,
+        "fixpoint_depth": 0.22666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 2367,
+        "conflicts": 1648,
+        "restarts": 25,
+        "time": 0.3126220703125,
+        "escapes": 20,
+        "fixpoint_depth": 0.32666666666666666
+      },
+      {
+        "status": "SAT",
+        "decisions": 303,
+        "conflicts": 172,
+        "restarts": 3,
+        "time": 0.03683614730834961,
+        "escapes": 2,
+        "fixpoint_depth": 0.28
+      },
+      {
+        "status": "SAT",
+        "decisions": 245,
+        "conflicts": 160,
+        "restarts": 3,
+        "time": 0.018477201461791992,
+        "escapes": 2,
+        "fixpoint_depth": 0.30666666666666664
+      },
+      {
+        "status": "SAT",
+        "decisions": 5045,
+        "conflicts": 3761,
+        "restarts": 54,
+        "time": 0.7988278865814209,
+        "escapes": 47,
+        "fixpoint_depth": 0.2866666666666667
+      },
+      {
+        "status": "SAT",
+        "decisions": 926,
+        "conflicts": 616,
+        "restarts": 11,
+        "time": 0.07619690895080566,
+        "escapes": 8,
+        "fixpoint_depth": 0.25333333333333335
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "n_vars": 50,
+  "alpha": 4.26,
+  "n_instances": 50,
+  "note": "Small n due to solution enumeration cost. May not reflect large-n behavior.",
+  "data": [
+    {
+      "epsilon": 0.0,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.1,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.2,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.3,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.4,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.5,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.6,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.65,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.67,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.7,
+      "backbone_size_mean": NaN,
+      "backbone_size_std": NaN,
+      "backbone_fraction_mean": NaN,
+      "backbone_fraction_std": NaN,
+      "n_solutions_mean": 0.0,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.75,
+      "backbone_size_mean": 38.0,
+      "backbone_size_std": 0.0,
+      "backbone_fraction_mean": 0.76,
+      "backbone_fraction_std": 0.0,
+      "n_solutions_mean": 101.0,
+      "n_instances_sat": 1,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.8,
+      "backbone_size_mean": 45.0,
+      "backbone_size_std": 1.0,
+      "backbone_fraction_mean": 0.9,
+      "backbone_fraction_std": 0.020000000000000018,
+      "n_solutions_mean": 6.5,
+      "n_instances_sat": 2,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.85,
+      "backbone_size_mean": 40.666666666666664,
+      "backbone_size_std": 7.93025150224688,
+      "backbone_fraction_mean": 0.8133333333333334,
+      "backbone_fraction_std": 0.1586050300449376,
+      "n_solutions_mean": 5.0,
+      "n_instances_sat": 3,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.9,
+      "backbone_size_mean": 41.142857142857146,
+      "backbone_size_std": 6.663945022680344,
+      "backbone_fraction_mean": 0.8228571428571428,
+      "backbone_fraction_std": 0.13327890045360682,
+      "n_solutions_mean": 45.57142857142857,
+      "n_instances_sat": 7,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 0.95,
+      "backbone_size_mean": 34.642857142857146,
+      "backbone_size_std": 11.859939429242718,
+      "backbone_fraction_mean": 0.692857142857143,
+      "backbone_fraction_std": 0.2371987885848544,
+      "n_solutions_mean": 45.714285714285715,
+      "n_instances_sat": 14,
+      "n_instances": 50
+    },
+    {
+      "epsilon": 1.0,
+      "backbone_size_mean": 33.193548387096776,
+      "backbone_size_std": 11.88769858852123,
+      "backbone_fraction_mean": 0.6638709677419357,
+      "backbone_fraction_std": 0.2377539717704246,
+      "n_solutions_mean": 84.74193548387096,
+      "n_instances_sat": 31,
+      "n_instances": 50
+    }
+  ]
+}

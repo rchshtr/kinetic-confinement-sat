@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "analysis": "thermodynamic_energy_dissipation",
+    "method": "landauer_bound",
+    "temperature": 300.0,
+    "date": "2026-02-08"
+  },
+  "energy_cliff": {
+    "E_epsilon_0": 0.0,
+    "E_epsilon_1": 0.0,
+    "Delta_E": 0.0,
+    "interpretation": "Crossing P\u2192NP dissipates ~0 k_BT per instance"
+  },
+  "raw_data": {
+    "0.0": {
+      "epsilon": 0.0,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.62,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.3": {
+      "epsilon": 0.3,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.8,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.5": {
+      "epsilon": 0.5,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.94,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.6": {
+      "epsilon": 0.6,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.82,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.65": {
+      "epsilon": 0.65,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.74,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.67": {
+      "epsilon": 0.67,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.74,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.7": {
+      "epsilon": 0.7,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.66,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.75": {
+      "epsilon": 0.75,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.94,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.8": {
+      "epsilon": 0.8,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 2.0,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "0.9": {
+      "epsilon": 0.9,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 1.6,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    },
+    "1.0": {
+      "epsilon": 1.0,
+      "backtracks_mean": 0.0,
+      "backtracks_std": 0.0,
+      "decisions_mean": 5.66,
+      "R_mean": 0.0,
+      "R_std": 0.0,
+      "energy_landauer_J": 0.0,
+      "energy_thermal_kBT": 0.0
+    }
+  }
+}

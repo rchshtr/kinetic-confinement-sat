@@ -1,0 +1,88 @@
+{
+  "solver": "Glucose3",
+  "n_vars": 100,
+  "n_instances": 250,
+  "alpha": 4.26,
+  "data": [
+    {
+      "epsilon": 0.0,
+      "decisions_mean": 2.016,
+      "decisions_std": 0.125475097130865,
+      "decisions_median": 2.0,
+      "time_ms_mean": 0.12154293060302734,
+      "time_ms_std": 0.02158438970272011,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.2,
+      "decisions_mean": 2.048,
+      "decisions_std": 0.21376622745419818,
+      "decisions_median": 2.0,
+      "time_ms_mean": 0.13548660278320312,
+      "time_ms_std": 0.04010316590795838,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.4,
+      "decisions_mean": 2.128,
+      "decisions_std": 0.368260777167485,
+      "decisions_median": 2.0,
+      "time_ms_mean": 0.1681375503540039,
+      "time_ms_std": 0.09578209955476964,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.6,
+      "decisions_mean": 2.612,
+      "decisions_std": 0.8470277445278874,
+      "decisions_median": 2.0,
+      "time_ms_mean": 0.14342689514160156,
+      "time_ms_std": 0.02195357994656251,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.7,
+      "decisions_mean": 3.576,
+      "decisions_std": 1.6817324400748177,
+      "decisions_median": 3.0,
+      "time_ms_mean": 0.14455795288085938,
+      "time_ms_std": 0.019612263044818966,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.8,
+      "decisions_mean": 8.316,
+      "decisions_std": 4.67248798821356,
+      "decisions_median": 7.0,
+      "time_ms_mean": 0.1562051773071289,
+      "time_ms_std": 0.020470845256546265,
+      "sat_percent": 0.0,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.9,
+      "decisions_mean": 48.052,
+      "decisions_std": 25.99617848838556,
+      "decisions_median": 42.0,
+      "time_ms_mean": 0.2358865737915039,
+      "time_ms_std": 0.06054854670845404,
+      "sat_percent": 0.4,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 1.0,
+      "decisions_mean": 481.712,
+      "decisions_std": 305.79085181868993,
+      "decisions_median": 475.5,
+      "time_ms_mean": 1.3058109283447266,
+      "time_ms_std": 0.8366907442124385,
+      "sat_percent": 61.2,
+      "n_instances": 250
+    }
+  ]
+}

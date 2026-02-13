@@ -1,0 +1,135 @@
+{
+  "n_vars": 100,
+  "alpha": 4.26,
+  "n_instances": 250,
+  "data": [
+    {
+      "epsilon": 0.0,
+      "mean_chain_length": 9.845,
+      "mean_chain_length_std": 3.528865492855553,
+      "propagations_per_decision": 19.534,
+      "propagations_per_decision_std": 7.102946149310157,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.1,
+      "mean_chain_length": 10.328333333333333,
+      "mean_chain_length_std": 3.832406047264709,
+      "propagations_per_decision": 20.378,
+      "propagations_per_decision_std": 7.687920134860923,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.2,
+      "mean_chain_length": 11.144333333333332,
+      "mean_chain_length_std": 4.076753351490483,
+      "propagations_per_decision": 21.906666666666663,
+      "propagations_per_decision_std": 8.147130374146062,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.3,
+      "mean_chain_length": 12.277333333333333,
+      "mean_chain_length_std": 4.383919808674526,
+      "propagations_per_decision": 23.950666666666667,
+      "propagations_per_decision_std": 8.837157008902807,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.4,
+      "mean_chain_length": 13.729666666666668,
+      "mean_chain_length_std": 4.9679587692867715,
+      "propagations_per_decision": 26.7,
+      "propagations_per_decision_std": 10.065728433098565,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.5,
+      "mean_chain_length": 14.699122222222224,
+      "mean_chain_length_std": 4.835606668553901,
+      "propagations_per_decision": 27.751800000000003,
+      "propagations_per_decision_std": 9.88557793982954,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.6,
+      "mean_chain_length": 16.03546389166389,
+      "mean_chain_length_std": 6.048761787365899,
+      "propagations_per_decision": 29.080176556776557,
+      "propagations_per_decision_std": 12.159195607100598,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.65,
+      "mean_chain_length": 17.7860144842086,
+      "mean_chain_length_std": 6.574003499680509,
+      "propagations_per_decision": 31.395683176593522,
+      "propagations_per_decision_std": 13.428102072179293,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.67,
+      "mean_chain_length": 17.859129141120317,
+      "mean_chain_length_std": 6.290426079908794,
+      "propagations_per_decision": 31.133185395830225,
+      "propagations_per_decision_std": 13.133404405884152,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.7,
+      "mean_chain_length": 17.72806993136446,
+      "mean_chain_length_std": 6.488324754522167,
+      "propagations_per_decision": 30.153150689212612,
+      "propagations_per_decision_std": 13.374315253943141,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.75,
+      "mean_chain_length": 16.894312453389837,
+      "mean_chain_length_std": 5.907318998477359,
+      "propagations_per_decision": 27.275204397415052,
+      "propagations_per_decision_std": 11.689812982246318,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.8,
+      "mean_chain_length": 15.77521234768226,
+      "mean_chain_length_std": 4.894975494915964,
+      "propagations_per_decision": 24.435182652113827,
+      "propagations_per_decision_std": 8.439253881674814,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.85,
+      "mean_chain_length": 14.490373839768374,
+      "mean_chain_length_std": 2.6541980605367788,
+      "propagations_per_decision": 21.691235915571955,
+      "propagations_per_decision_std": 3.871312251458905,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.9,
+      "mean_chain_length": 13.467239167966314,
+      "mean_chain_length_std": 1.6303599538763962,
+      "propagations_per_decision": 19.970301996601965,
+      "propagations_per_decision_std": 2.3866210375981205,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 0.95,
+      "mean_chain_length": 13.16466855758807,
+      "mean_chain_length_std": 1.1419227204496747,
+      "propagations_per_decision": 19.359027794166636,
+      "propagations_per_decision_std": 1.6718797218760093,
+      "n_instances": 250
+    },
+    {
+      "epsilon": 1.0,
+      "mean_chain_length": 12.78962407059113,
+      "mean_chain_length_std": 0.9354957534863189,
+      "propagations_per_decision": 18.766971957233537,
+      "propagations_per_decision_std": 1.4139873959430171,
+      "n_instances": 250
+    }
+  ]
+}

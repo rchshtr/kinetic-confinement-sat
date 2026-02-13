@@ -1,0 +1,77 @@
+{
+  "data": {
+    "sizes": [
+      100,
+      100,
+      200
+    ],
+    "decisions_mean": [
+      11605.0875,
+      398.5522222222222,
+      16022.468888888889
+    ],
+    "decisions_std": [
+      16558.795533864886,
+      244.62700074820384,
+      12448.379608881223
+    ]
+  },
+  "models": [
+    {
+      "name": "Polynomial",
+      "formula": "a \u00d7 n^\u03b3",
+      "params": {
+        "a": 9.171130218107745e-09,
+        "\u03b3": 5.320359404117603
+      },
+      "r_squared": 0.032403232047615194,
+      "aic": 65.16199948974719,
+      "bic": 63.3592240670834,
+      "delta_aic": 0.0
+    },
+    {
+      "name": "Exponential",
+      "formula": "a \u00d7 2^(c \u00d7 n)",
+      "params": {
+        "a": 10.035843813734688,
+        "c": 0.05320359412681703
+      },
+      "r_squared": 0.032403231509913644,
+      "aic": 65.16199949141432,
+      "bic": 63.359224068750535,
+      "delta_aic": 1.6671322100592079e-09
+    },
+    {
+      "name": "Double Exponential",
+      "formula": "exp(exp(c \u00d7 n + d))",
+      "params": {
+        "c": 0.004794909006498021,
+        "d": 1.3112605922772371
+      },
+      "r_squared": 0.03240323130016165,
+      "aic": 65.16199949206464,
+      "bic": 63.35922406940086,
+      "delta_aic": 2.317449343536282e-09
+    },
+    {
+      "name": "Stretched Exponential",
+      "formula": "a \u00d7 exp(c \u00d7 n^\u03b2)",
+      "params": {
+        "a": 6.9975788868030335,
+        "c": 0.05479435421233887,
+        "\u03b2": 0.9342733174260954
+      },
+      "r_squared": 0.032403231210787364,
+      "aic": 67.16199949234175,
+      "bic": 64.45783635834607,
+      "delta_aic": 2.000000002594561
+    }
+  ],
+  "best_model": "Polynomial",
+  "competitive_models": [
+    "Polynomial",
+    "Exponential",
+    "Double Exponential"
+  ],
+  "conclusion": "multiple_competitive"
+}

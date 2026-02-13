@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "n_datasets": 4,
+    "alpha": 0.05,
+    "input_files": [
+      "multi_solver_complete.json",
+      "propagation_peak_complete_n100.json",
+      "propagation_peak_complete_n200.json",
+      "industrial_complete.json",
+      "cdcl_ablation.json"
+    ]
+  },
+  "summaries": [
+    {
+      "dataset_name": "multi_solver_complete",
+      "n_experiments": 9000,
+      "epsilon_c_estimate": 1.01,
+      "epsilon_c_ci": {
+        "parameter": "epsilon_c",
+        "point_estimate": 1.0023199999999999,
+        "ci_lower": 1.00172,
+        "ci_upper": 1.00292,
+        "confidence_level": 0.95,
+        "n_resamples": 10000
+      },
+      "cliff_test": {
+        "test_name": "Welch's t-test (cliff)",
+        "null_hypothesis": "\u03bc(1.06) = \u03bc(0.96)",
+        "statistic": 0,
+        "p_value": 1.0,
+        "significant": false,
+        "effect_size": 0,
+        "interpretation": "Insufficient data"
+      },
+      "solver_agreement_test": {
+        "test_name": "One-way ANOVA (solver agreement)",
+        "null_hypothesis": "All solvers show same mean decisions at \u03b5c",
+        "statistic": 52.3611549023425,
+        "p_value": 1.0828599696521984e-42,
+        "significant": true,
+        "effect_size": 0.06536066135382453,
+        "interpretation": "\u03b7\u00b2 = 0.065 (solvers differ)"
+      },
+      "scaling_exponent": 4.543902698468969,
+      "scaling_r_squared": 0.7409629330242762,
+      "n_tests": 2,
+      "bonferroni_alpha": 0.025,
+      "fdr_threshold": 1.0828599696521984e-42,
+      "statistical_power": 0.024999999999999904,
+      "required_sample_size": 200
+    },
+    {
+      "dataset_name": "propagation_peak_complete_n100",
+      "n_experiments": 4800,
+      "epsilon_c_estimate": 1.0,
+      "epsilon_c_ci": {
+        "parameter": "epsilon_c",
+        "point_estimate": 0.99278,
+        "ci_lower": 0.99225,
+        "ci_upper": 0.9933000000000002,
+        "confidence_level": 0.95,
+        "n_resamples": 10000
+      },
+      "cliff_test": {
+        "test_name": "Welch's t-test (cliff)",
+        "null_hypothesis": "\u03bc(1.05) = \u03bc(0.95)",
+        "statistic": 0,
+        "p_value": 1.0,
+        "significant": false,
+        "effect_size": 0,
+        "interpretation": "Insufficient data"
+      },
+      "solver_agreement_test": {
+        "test_name": "One-way ANOVA (solver agreement)",
+        "null_hypothesis": "All solvers show same mean decisions at \u03b5c",
+        "statistic": 17.993688167427297,
+        "p_value": 1.8308799987546463e-08,
+        "significant": true,
+        "effect_size": 0.019633182857381762,
+        "interpretation": "\u03b7\u00b2 = 0.020 (solvers differ)"
+      },
+      "scaling_exponent": 0.5930115042467896,
+      "scaling_r_squared": -2.220446049250313e-16,
+      "n_tests": 2,
+      "bonferroni_alpha": 0.025,
+      "fdr_threshold": 1.8308799987546463e-08,
+      "statistical_power": 0.024999999999999904,
+      "required_sample_size": 200
+    },
+    {
+      "dataset_name": "propagation_peak_complete_n200",
+      "n_experiments": 4800,
+      "epsilon_c_estimate": 1.0,
+      "epsilon_c_ci": {
+        "parameter": "epsilon_c",
+        "point_estimate": 0.9991500000000001,
+        "ci_lower": 0.99897,
+        "ci_upper": 0.99932,
+        "confidence_level": 0.95,
+        "n_resamples": 10000
+      },
+      "cliff_test": {
+        "test_name": "Welch's t-test (cliff)",
+        "null_hypothesis": "\u03bc(1.05) = \u03bc(0.95)",
+        "statistic": 0,
+        "p_value": 1.0,
+        "significant": false,
+        "effect_size": 0,
+        "interpretation": "Insufficient data"
+      },
+      "solver_agreement_test": {
+        "test_name": "One-way ANOVA (solver agreement)",
+        "null_hypothesis": "All solvers show same mean decisions at \u03b5c",
+        "statistic": 0.8993827785992556,
+        "p_value": 0.40700372325068346,
+        "significant": false,
+        "effect_size": 0.000999981538591578,
+        "interpretation": "\u03b7\u00b2 = 0.001 (strong agreement)"
+      },
+      "scaling_exponent": 0.8145971208427795,
+      "scaling_r_squared": 0.0,
+      "n_tests": 2,
+      "bonferroni_alpha": 0.025,
+      "fdr_threshold": 0.05,
+      "statistical_power": 0.024999999999999904,
+      "required_sample_size": 200
+    },
+    {
+      "dataset_name": "cdcl_ablation",
+      "n_experiments": 2700,
+      "epsilon_c_estimate": 1.0,
+      "epsilon_c_ci": {
+        "parameter": "epsilon_c",
+        "point_estimate": 1.0,
+        "ci_lower": 1.0,
+        "ci_upper": 1.0,
+        "confidence_level": 0.95,
+        "n_resamples": 10000
+      },
+      "cliff_test": {
+        "test_name": "Welch's t-test (cliff)",
+        "null_hypothesis": "\u03bc(1.05) = \u03bc(0.95)",
+        "statistic": 0,
+        "p_value": 1.0,
+        "significant": false,
+        "effect_size": 0,
+        "interpretation": "Insufficient data"
+      },
+      "solver_agreement_test": {
+        "test_name": "One-way ANOVA (solver agreement)",
+        "null_hypothesis": "All solvers show same mean decisions at \u03b5c",
+        "statistic": 16.007382014839227,
+        "p_value": 1.3471342987813567e-07,
+        "significant": true,
+        "effect_size": 0.023215678950475282,
+        "interpretation": "\u03b7\u00b2 = 0.023 (solvers differ)"
+      },
+      "scaling_exponent": 0.5923583449801743,
+      "scaling_r_squared": 0.0,
+      "n_tests": 2,
+      "bonferroni_alpha": 0.025,
+      "fdr_threshold": 1.3471342987813567e-07,
+      "statistical_power": 0.024999999999999904,
+      "required_sample_size": 200
+    }
+  ]
+}
