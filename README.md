@@ -3,7 +3,7 @@
 **Propagation Fixpoint Depth at the 3-SAT Phase Transition**
 
 Code repository for: *Propagation Fixpoint Depth Reveals Kinetic Confinement at the 3-SAT Phase Transition*  
-A. Recheshter and Entelec AI Protocol (2026)
+A. Recheshter (2026)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18476562.svg)](https://doi.org/10.5281/zenodo.18476562)
 
@@ -40,18 +40,13 @@ kinetic-confinement-sat/
 │   ├── fixpoint_depth/               # Core fixpoint depth measurements
 │   ├── benchmarks/                   # Benchmark runners (paired comparisons)
 │   ├── reviewer_response/            # Experiments addressing reviewer questions
-│   ├── mechanism_tests/              # 22 causal mechanism hypothesis tests
-│   ├── solver_comparison/            # Cross-solver universality tests
-│   ├── structured_instances/         # Non-random SAT instance tests
-│   └── thermodynamic/                # Landauer bound / energy analysis
+│   ├── mechanism_tests/              # Causal mechanism hypothesis tests
+│   └── solver_comparison/            # Cross-solver universality tests
 │
 ├── analysis/                         # Statistical analysis & verification
 ├── figures/                          # Publication figure generation
 ├── data/                             # Raw experimental data (JSON)
-├── utils/                            # Monitoring & utility scripts
-└── exploratory/                      # Exploratory analyses (not in paper)
-    ├── physics_analogies/            # Black hole / condensed matter analogies
-    └── quantum/                      # Quantum algorithm simulations
+└── utils/                            # Monitoring & utility scripts
 ```
 
 ---
@@ -240,19 +235,15 @@ The native CDCL engine providing the solver infrastructure (two-watched-literal 
 
 ### Mechanism Tests (`experiments/mechanism_tests/`)
 
-22 hypothesis tests probing causal mechanisms for the computational cliff:
+Hypothesis tests probing causal mechanisms for the computational cliff:
 
 | Test | Script | What It Tests |
 |------|--------|---------------|
 | Backbone emergence | `backbone_analysis.py` | Frozen variables in all solutions |
-| Branching factor | `branching_factor_analysis.py` | Search tree branching b(ε) transition |
-| Cluster shattering | `cluster_shattering_analysis.py` | Solution space fragmentation |
-| Core-periphery | `core_periphery_analysis.py` | Constraint graph heterogeneity |
-| Frustration cycles | `frustration_analysis.py` | Locally unsatisfiable constraint cycles |
-| Ghost funnels | `ghost_funnel_analysis.py` | Failed branch Hamming distance |
-| Propagation velocity | `logical_propagation_velocity_test.py` | BCP cascade length degradation |
-| Percolation | `percolation_analysis.py` | Giant component threshold |
-| Proof divergence | `proof_divergence_test.py` | Hamming distance between failed branches |
+| Backbone size | `backbone_size_test.py` | Backbone fraction vs ε |
+| Branching entropy | `branching_entropy_test.py` | Search tree branching entropy |
+| CDCL amplification | `cdcl_amplification_test.py` | BCP amplification factor |
+| Search tree depth | `search_tree_depth_test.py` | Shallow vs deep search trees |
 | Unit propagation | `unit_propagation_test.py` | UP chain length vs ε |
 
 ### Solver Comparison (`experiments/solver_comparison/`)
@@ -261,9 +252,9 @@ The native CDCL engine providing the solver infrastructure (two-watched-literal 
 |--------|-------------|
 | `multi_solver_extended_test.py` | 5+ solvers including WalkSAT, ProbSAT |
 | `walksat_comparison.py` | WalkSAT vs CDCL universality |
-| `survey_propagation_comparison.py` | SP vs CDCL — message-passing comparison |
 | `test_cdcl_ablation.py` | CDCL feature ablation (DPLL → full CDCL) |
-| `planted_sat_test.py` | Planted-SAT control experiment |
+| `create_minisat_ablations.py` | MiniSat ablation configurations |
+| `run_minisat_ablation.py` | Run MiniSat ablation experiments |
 
 ---
 
@@ -341,7 +332,7 @@ python figures/generate_kinetic_confinement_figure.py
 ```bibtex
 @article{recheshter2026kinetic,
   title={Propagation Fixpoint Depth Reveals Kinetic Confinement at the 3-SAT Phase Transition},
-  author={Recheshter, A. and {Entelec AI Protocol}},
+  author={Recheshter, Alfred},
   year={2026},
   note={Preprint: \url{https://doi.org/10.5281/zenodo.18476562}}
 }
